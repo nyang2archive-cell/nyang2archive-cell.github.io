@@ -1,0 +1,1528 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>이채연 | 뷰티 콘텐츠 마케터 포트폴리오</title>
+<meta name="claude:search" content="A Korean beauty content marketer's portfolio website in soft pink and black poster type, with tabbed project panels, image galleries, phone mockups of two web pages, reels and an about section. Visitors browse brand projects, AI-made images, a scrolling product detail page preview and campaign results. Similar to a designer's personal portfolio site.">
+<meta name="description" content="트렌드를 빠르게 포착해, 저장하고 공유하고 싶은 콘텐츠로 만드는 뷰티 콘텐츠 마케터 이채연의 포트폴리오">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FFFFFF;
+    --ink:#161314;
+    --ink-2:#55494D;
+    --ink-3:#9A8E92;
+    --line:#EDE3E6;
+    --pink-50:#FFF6F8;
+    --pink-100:#FCEDF1;
+    --pink-200:#F7DCE4;
+    --pink-300:#EFC3D0;
+    --rose:#D9839C;
+    --rose-deep:#B04A6A;
+    --display:"Anton","Impact","Arial Narrow",sans-serif;
+    --sans:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:64px}
+  html,body{overflow-x:clip}
+  body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;word-break:keep-all;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  button{font:inherit;color:inherit;cursor:pointer}
+  .wrap{width:min(1200px,92vw);margin:0 auto}
+  .display{font-family:var(--display);font-weight:400;letter-spacing:-.005em;line-height:.95;text-transform:uppercase}
+
+  /* ===== HEADER ===== */
+  .hdr{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .hdr .wrap{height:60px;display:flex;align-items:center;justify-content:space-between}
+  .logo{display:flex;align-items:center;gap:8px;text-decoration:none;font-family:var(--display);font-size:19px;letter-spacing:.01em}
+  .folder-ic{width:20px;height:15px;position:relative;background:var(--pink-200);border-radius:2px 3px 3px 3px}
+  .folder-ic::before{content:"";position:absolute;left:0;top:-4px;width:9px;height:5px;background:var(--pink-200);border-radius:2px 2px 0 0}
+  .hdr nav{display:flex;gap:30px}
+  .hdr nav a{text-decoration:none;font-size:12.5px;font-weight:600;letter-spacing:.06em;color:var(--ink-2);transition:color .15s}
+  .hdr nav a:hover,.hdr nav a.active{color:var(--ink);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1.5px}
+
+  /* ===== HERO ===== */
+  .hero{min-height:calc(100vh - 60px);display:flex;align-items:center;padding:56px 0}
+  .hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center}
+  .kicker{font-size:12.5px;font-weight:600;letter-spacing:.14em;color:var(--ink-3)}
+  .hero h1{font-size:clamp(76px,10.5vw,150px);margin:14px 0 26px}
+  .hero .intro{font-size:clamp(20px,2.3vw,29px);color:var(--ink-2);line-height:1.5;letter-spacing:-.01em}
+  .hero .intro b{color:var(--rose-deep);font-weight:800}
+  .sel-btn{position:relative;display:inline-flex;align-items:center;gap:8px;margin-top:34px;padding:12px 20px;border:1.5px solid var(--ink);background:#fff;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-decoration:none;transition:background .15s,color .15s}
+  .sel-btn i{position:absolute;width:7px;height:7px;background:#fff;border:1.5px solid var(--ink);border-radius:50%}
+  .sel-btn i:nth-child(1){left:-4.5px;top:-4.5px}.sel-btn i:nth-child(2){right:-4.5px;top:-4.5px}
+  .sel-btn i:nth-child(3){left:-4.5px;bottom:-4.5px}.sel-btn i:nth-child(4){right:-4.5px;bottom:-4.5px}
+  .sel-btn:hover{background:var(--ink);color:#fff}
+  .hero-btns{display:flex;flex-wrap:wrap;gap:14px 16px;margin-top:34px}
+  .hero-btns .sel-btn{margin-top:0}
+  .sel-btn.sub{border-color:var(--rose-deep);color:var(--rose-deep)}
+  .sel-btn.sub i{border-color:var(--rose-deep)}
+  .sel-btn.sub:hover{background:var(--rose-deep);color:#fff}
+  .stage{position:relative;height:min(78vh,640px);min-height:480px}
+  .stage .person{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:96%;width:auto;max-width:none;filter:drop-shadow(0 18px 30px rgba(120,60,80,.12))}
+  .stage::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22%;background:linear-gradient(transparent,#fff);pointer-events:none}
+  .fold{position:absolute;z-index:3;width:84px;text-align:center;text-decoration:none;background:none;border:0;transition:transform .25s}
+  .fold .f{position:relative;display:block;width:84px;height:64px;background:var(--pink-200);border-radius:4px 6px 6px 6px;box-shadow:0 6px 14px rgba(176,74,106,.14);transition:background .2s}
+  .fold .f::before{content:"";position:absolute;left:0;top:-9px;width:36px;height:11px;background:var(--pink-300);border-radius:4px 6px 0 0}
+  .fold .f::after{content:"";position:absolute;left:5px;right:5px;top:6px;height:22px;background:rgba(255,255,255,.55);border-radius:2px}
+  .fold .f b{position:absolute;left:10px;bottom:6px;font-family:var(--display);font-size:22px;font-weight:400;color:var(--rose-deep);z-index:1}
+  .fold span{display:block;margin-top:6px;font-size:11.5px;font-weight:600;color:var(--ink-2);white-space:nowrap}
+  .fold>span:last-child{display:inline-block;background:rgba(255,255,255,.88);border-radius:999px;padding:1px 9px;box-shadow:0 2px 6px rgba(120,60,80,.08)}
+  .fold:hover{transform:translateY(-6px) rotate(0deg)!important}
+  .fold:hover .f{background:var(--pink-300)}
+  .fold.f1{left:4%;top:2%;transform:rotate(-6deg)}
+  .fold.f2{left:0;top:27%;transform:rotate(4deg)}
+  .fold.f3{left:6%;top:52%;transform:rotate(-3deg)}
+  .fold.f4{left:1%;top:77%;transform:rotate(3deg)}
+  .fold.f5{right:4%;top:6%;transform:rotate(6deg)}
+  .fold.f6{right:0;top:38%;transform:rotate(-4deg)}
+  .fold.f7{right:6%;top:70%;transform:rotate(3deg)}
+
+  /* ===== PROJECTS ===== */
+  .projects{padding:56px 0 96px}
+  .tabs{display:flex;gap:2px;overflow-x:auto;padding-top:4px;scrollbar-width:none}
+  .tabs::-webkit-scrollbar{display:none}
+  .tab{flex:0 0 auto;position:relative;border:0;background:var(--pink-200);padding:9px 30px 9px 16px;font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--ink-2);clip-path:polygon(0 0,calc(100% - 14px) 0,100% 100%,0 100%);border-radius:6px 0 0 0;transition:background .15s}
+  .tab em{font-style:normal;color:var(--rose-deep);margin-right:6px;font-weight:600}
+  .tab:hover{background:var(--pink-300)}
+  .tab.on{background:var(--pink-50);color:var(--ink)}
+  .tab .arr{margin-left:6px}
+  .panel{background:var(--pink-50);border-radius:0 14px 14px 14px;padding:44px 44px 52px;min-height:560px}
+  .pane{display:none;animation:fade .35s ease}
+  .pane.on{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .p-head{display:grid;grid-template-columns:minmax(260px,.9fr) 1.6fr;gap:40px;margin-bottom:34px}
+  .p-head h2{font-size:clamp(44px,5vw,64px)}
+  .p-head .sub{margin-top:8px;font-size:14px;color:var(--ink-2);font-weight:500}
+  .tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+  .tag{font-size:13.5px;font-weight:600;padding:4px 11px;border:1px solid var(--line);background:#fff;border-radius:999px;color:var(--ink-2)}
+  .p-head .desc{font-size:17px;color:var(--ink-2)}
+  .p-head .meta{margin-top:12px;font-size:15.5px;color:var(--ink-3)}
+  .p-head .meta b{color:var(--ink-2);font-weight:600;margin-right:6px}
+
+  .img{border-radius:10px;overflow:hidden;background:#EFE8EA;border:1px solid var(--line);cursor:zoom-in;position:relative}
+  .img img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+  .img:hover img{transform:scale(1.03)}
+  .img.top img{object-position:top}
+  .img.fit img{object-fit:contain;background:#fff}
+  .cap{font-size:12.5px;color:var(--ink-3);margin-top:8px}
+  .g2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .g2 .img{aspect-ratio:4/3}
+  .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+
+  /* timeline (P1) */
+  .tl{margin-top:30px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px 28px}
+  .box-title{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1.5px solid var(--ink);padding-bottom:10px;margin-bottom:16px}
+  .box-title h3{font-family:var(--display);font-weight:400;font-size:22px;letter-spacing:.01em}
+  .box-title small{font-size:14.5px;color:var(--ink-3);font-weight:600;letter-spacing:.05em}
+  .tl-row{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:10px 0;border-bottom:1px dashed var(--line);font-size:14.5px}
+  .tl-row:last-child{border-bottom:0}
+  .tl-row b{font-family:var(--display);font-weight:400;font-size:18px;color:var(--rose-deep)}
+
+  /* works table (P2) */
+  .works{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px 28px;margin-bottom:22px}
+  .works-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .wc-head{display:flex;align-items:baseline;gap:8px;margin-bottom:10px}
+  .wc-head b{font-family:var(--display);font-weight:400;font-size:30px;color:var(--pink-300);line-height:1}
+  .wc-head span{font-size:13px;font-weight:700}
+  .wc-item{padding:8px 0;border-bottom:1px solid var(--line)}
+  .wc-item:last-child{border-bottom:0}
+  .wc-item strong{display:block;font-size:13.5px;font-weight:700}
+  .wc-item p{font-size:12.5px;color:var(--ink-3);line-height:1.5}
+  .p2-media{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .p2-media .img{aspect-ratio:3/4}
+  .view-all{display:flex;justify-content:flex-end;margin-top:20px}
+  .pill{display:inline-flex;align-items:center;gap:6px;border:0;background:var(--pink-200);color:var(--rose-deep);font-size:12px;font-weight:700;letter-spacing:.06em;padding:9px 16px;border-radius:999px;transition:background .15s}
+  .pill:hover{background:var(--pink-300)}
+  .results{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:#fff;border:1px solid var(--line);border-radius:12px;margin-top:22px}
+  .res{text-align:center;padding:22px 12px;font-size:12.5px;line-height:1.45;color:var(--ink-3)}
+  .res+.res{border-left:1px solid var(--line)}
+  .res b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(28px,3vw,38px);line-height:1.1;letter-spacing:.01em;color:var(--rose-deep);margin-bottom:4px}
+
+  /* grids */
+  .g4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .g4 .img,.g3.tall .img{aspect-ratio:3/4}
+  .g3.wide .img{aspect-ratio:4/3}
+  .g2.doc .img{aspect-ratio:16/11}
+  .g3.portrait .img{aspect-ratio:4/5}
+  .g2.prod .img{aspect-ratio:4/5}
+  .row-title.sec{margin-top:34px}
+  .prods{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .prod-card{display:grid;grid-template-columns:minmax(0,190px) 1fr;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px}
+  .prod-card .img{aspect-ratio:4/5}
+  .prod-card h4{font-family:var(--display);font-weight:400;font-size:24px;letter-spacing:.01em}
+  .prod-card small{display:block;font-size:12.5px;font-weight:700;color:var(--rose-deep);margin:2px 0 8px}
+  .prod-card p{font-size:13px;color:var(--ink-2);line-height:1.6}
+  .prod-card .cap{display:block;margin-top:10px}
+  .reels.four{grid-template-columns:repeat(4,1fr)}
+  .img.vid.fit{background:#fff}
+  .img.vid.fit video{object-fit:contain}
+  .m-vids .reel .img.vid{aspect-ratio:4/5}
+  .m-vids .img.vid video{object-fit:contain}
+  .note{margin-top:16px;font-size:12px;color:var(--ink-3);line-height:1.6}
+  .quote{margin-top:16px;padding:16px 18px;border-left:3px solid var(--rose);background:#fff;border-radius:0 10px 10px 0;font-size:14px;color:var(--ink-2)}
+  .tl.ins .tl-row{grid-template-columns:120px 1fr}
+  .tl.ins .tl-row b{font-family:var(--sans);font-weight:800;font-size:13.5px}
+
+  /* cards (P4) */
+  .card .img{aspect-ratio:4/5}
+  .card h4{display:flex;align-items:baseline;gap:8px;margin-top:14px;font-size:15px;font-weight:700}
+  .card h4 b{font-family:var(--display);font-weight:400;font-size:24px;color:var(--rose)}
+  .card p{font-size:13px;color:var(--ink-2);margin-top:4px}
+  .dots{display:flex;gap:6px;margin-top:12px}
+  .dots i{width:18px;height:18px;border-radius:50%;border:1px solid rgba(0,0,0,.06)}
+  .card .lnk{margin-top:14px}
+
+  /* slides (P5) */
+  .row-title{display:flex;align-items:baseline;gap:10px;margin:6px 0 12px}
+  .row-title b{font-family:var(--display);font-weight:400;font-size:20px;color:var(--rose)}
+  .row-title span{font-size:14px;font-weight:700}
+  .row-title small{color:var(--ink-3);font-size:15px}
+  .slider{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;margin-bottom:24px;scrollbar-width:thin;scrollbar-color:var(--pink-300) transparent}
+  .slider .img{flex:0 0 clamp(170px,21%,230px);aspect-ratio:3/4;scroll-snap-align:start}
+  /* flowing marquee (Contents) */
+  .slider.marquee{overflow:hidden;scroll-snap-type:none;padding-bottom:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+  .mq-track{display:flex;gap:14px;width:max-content;animation:mq var(--dur,45s) linear infinite}
+  .slider.marquee.rev .mq-track{animation-duration:var(--dur,50s)}
+  .slider.marquee:hover .mq-track{animation-play-state:paused}
+  .slider.marquee .img{flex:0 0 220px}
+  @keyframes mq{to{transform:translateX(calc(-50% - 7px))}}
+  @media (max-width:720px){.slider.marquee .img{flex-basis:150px}}
+  @media (prefers-reduced-motion:reduce){.slider.marquee{overflow-x:auto}.mq-track{animation:none}}
+
+  /* stats + reels (P6) */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border:1px solid var(--line);border-radius:12px}
+  .stats div{text-align:center;padding:22px 10px}
+  .stats div+div{border-left:1px solid var(--line)}
+  .stats b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(28px,3vw,38px);letter-spacing:.01em;color:var(--rose-deep)}
+  .stats span{font-size:12.5px;color:var(--ink-3)}
+  .basis{text-align:right;font-size:11.5px;color:var(--ink-3);margin:8px 0 22px}
+  .reel .img{aspect-ratio:9/14}
+  .badge{position:absolute;top:10px;left:10px;z-index:1;background:#fff;font-size:10.5px;font-weight:800;letter-spacing:.06em;padding:4px 9px;border-radius:999px}
+  .badge.r{left:auto;right:10px;background:rgba(22,19,20,.72);color:#fff}
+  .reel .img.vid{aspect-ratio:9/16;cursor:default;background:#161314}
+  .img.vid video{width:100%;height:100%;object-fit:cover;display:block}
+  .reels{row-gap:26px}
+  .reel h4{margin-top:12px;font-size:14.5px;font-weight:700}
+  .reel p{font-size:13px;color:var(--ink-2)}
+
+  /* link buttons */
+  .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .lnk{display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border:1.5px solid var(--ink);background:#fff;border-radius:999px;font-size:13.5px;font-weight:700;letter-spacing:.01em;text-decoration:none;transition:background .15s,color .15s}
+  .lnk:hover{background:var(--ink);color:#fff}
+  .results.top{margin:0 0 26px}
+
+  /* instagram carousel (peek next on right hover) */
+  .g3.ig .img{aspect-ratio:3/4}
+  .car .track{display:flex;width:100%;height:100%;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+  .car .track img{flex:0 0 100%;min-width:0}
+  .car .track img+img{border-left:3px solid #fff}
+  .car:hover img{transform:none}
+  .car .zone{position:absolute;top:0;bottom:0;width:32%;z-index:2}
+  .car .zone.r{right:0;cursor:e-resize}
+  .car .zone.l{left:0;cursor:w-resize;display:none}
+  .car.moved .zone.l{display:block}
+  .car .zone.r::after{content:"›";position:absolute;right:10px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center;font-size:20px;line-height:1;color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.12);opacity:0;transition:opacity .2s}
+  .car .zone.l::after{content:"‹";position:absolute;left:10px;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.9);display:grid;place-items:center;font-size:20px;line-height:1;color:var(--ink);box-shadow:0 2px 8px rgba(0,0,0,.12);opacity:0;transition:opacity .2s}
+  .car .zone:hover::after{opacity:1}
+  .car .cnt{position:absolute;top:10px;right:10px;z-index:3;background:rgba(22,19,20,.7);color:#fff;font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;pointer-events:none}
+
+  /* AI brand row */
+  .brands{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .brand{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px}
+  .brand .b-head{display:flex;align-items:baseline;gap:8px}
+  .brand .b-head b{font-family:var(--display);font-weight:400;font-size:22px;color:var(--rose)}
+  .brand h4{font-family:var(--display);font-weight:400;font-size:24px;letter-spacing:.01em}
+  .brand small{display:block;font-size:13px;font-weight:700;color:var(--rose-deep);margin:2px 0 12px}
+  .brand p{font-size:13.5px;color:var(--ink-2);line-height:1.6;margin-top:14px}
+  .b-vis{aspect-ratio:1/1;background:var(--pink-50);border-radius:10px;display:grid;place-items:center;overflow:hidden}
+  .b-vis>.img{width:62%;aspect-ratio:4/5}
+  .deck{position:relative;width:62%;aspect-ratio:4/5}
+  .deck .img{position:absolute;inset:0;transition:transform .55s cubic-bezier(.2,.7,.2,1),box-shadow .3s;box-shadow:0 8px 20px rgba(80,40,55,.14)}
+  .deck .img:hover img{transform:none}
+  .deck .img[data-pos="0"]{z-index:3;transform:none}
+  .deck .img[data-pos="1"]{z-index:2;transform:translate(18%,3%) rotate(6deg) scale(.92)}
+  .deck .img[data-pos="2"]{z-index:1;transform:translate(-18%,5%) rotate(-6deg) scale(.88)}
+  .hint{font-size:12px;color:var(--ink-3);margin-top:8px;text-align:center}
+
+  /* ===== ABOUT ===== */
+  .about{padding:96px 0}
+  .about h2.display{font-size:clamp(64px,9vw,120px);margin-bottom:34px}
+  .a-card{border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 10px 30px rgba(80,40,55,.05)}
+  .a-profile{display:grid;grid-template-columns:200px 1fr;gap:36px;padding:28px;align-items:end;margin-bottom:20px}
+  .a-profile .photo{aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:var(--pink-100)}
+  .a-profile .photo img{width:100%;height:100%;object-fit:cover}
+  .a-profile h3{font-size:22px;font-weight:800}
+  .a-profile h3 small{font-size:12.5px;font-weight:500;color:var(--ink-3);margin-left:8px}
+  .a-profile p{margin-top:10px;font-size:14.5px;color:var(--ink-2);max-width:640px}
+  .contact-mini{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:13px;color:var(--ink-2)}
+  .contact-mini a{text-decoration:none;border-bottom:1px solid var(--line)}
+  .a-grid{display:grid;grid-template-columns:340px 1fr;gap:20px;align-items:start}
+  .a-side{display:grid;gap:16px}
+  .a-box{padding:20px 22px}
+  .a-box h4{font-size:11.5px;font-weight:800;letter-spacing:.12em;color:var(--ink-3);margin-bottom:12px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+  .chips span{font-size:12.5px;padding:3px 10px;border-radius:6px;background:var(--pink-50);border:1px solid var(--line);color:var(--ink-2)}
+  .skill-g+.skill-g{margin-top:14px}
+  .tools{display:grid;grid-template-columns:repeat(4,1fr);gap:12px 6px}
+  .tools figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:6px;min-width:0}
+  .tools img{width:42px;height:42px;border-radius:11px;border:1px solid var(--line);background:#fff;object-fit:cover;box-shadow:0 2px 6px rgba(80,40,55,.06)}
+  .tools figcaption{font-size:11px;line-height:1.25;color:var(--ink-2);text-align:center;letter-spacing:-.01em;word-break:keep-all;max-width:100%}
+  .skill-g small{display:block;font-size:12px;font-weight:700;color:var(--ink);margin-bottom:6px}
+  .lic{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:13.5px}
+  .lic:last-child{border-bottom:0}
+  .lic span:last-child{color:var(--ink-3);white-space:nowrap;font-variant-numeric:tabular-nums}
+  .career .item{display:grid;grid-template-columns:150px 1fr;gap:20px;padding:22px 26px;border-bottom:1px solid var(--line)}
+  .career .item:last-child{border-bottom:0}
+  .career .when{font-size:12.5px;color:var(--ink-3);font-variant-numeric:tabular-nums;padding-top:3px}
+  .career h5{font-size:16px;font-weight:800}
+  .career h5 small{font-size:12px;font-weight:500;color:var(--ink-3);margin-left:6px}
+  .career ul{list-style:none;margin-top:8px;display:grid;gap:4px}
+  .career li{position:relative;padding-left:14px;font-size:13.5px;color:var(--ink-2)}
+  .career li::before{content:"";position:absolute;left:2px;top:.7em;width:5px;height:5px;border-radius:50%;background:var(--rose)}
+  .career .pill{margin-top:12px}
+
+  /* strengths (horizontal) */
+  .strengths{padding:24px 26px;margin-bottom:20px}
+  .strengths>h4{font-size:11.5px;font-weight:800;letter-spacing:.12em;color:var(--ink-3);margin-bottom:16px}
+  .st-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+  .st{background:var(--pink-50);border:1px solid var(--line);border-radius:12px;padding:18px 16px}
+  .st b{display:block;font-family:var(--display);font-weight:400;font-size:26px;line-height:1;color:var(--rose)}
+  .st h5{margin-top:10px;font-size:15.5px;font-weight:800;color:var(--rose-deep);letter-spacing:-.01em}
+  .st small{display:block;margin-top:2px;font-size:12.5px;font-weight:600;color:var(--ink-2)}
+  .st p{margin-top:10px;font-size:13px;line-height:1.6;color:var(--ink-2)}
+  .private{display:flex;align-items:center;gap:8px;padding:12px 14px;border-radius:10px;background:repeating-linear-gradient(135deg,var(--pink-50) 0 8px,#fff 8px 16px);border:1px dashed var(--pink-300);font-size:13px;font-weight:700;color:var(--ink-3)}
+  .priv{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;color:var(--ink-3);background:var(--pink-50);border:1px dashed var(--pink-300);border-radius:6px;padding:2px 10px;vertical-align:middle}
+
+  /* core competencies */
+  .core{padding:24px 26px;margin-bottom:20px}
+  .core>h4{font-size:11.5px;font-weight:800;letter-spacing:.12em;color:var(--ink-3);margin-bottom:16px}
+  .core-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .cc{border:1px solid var(--line);border-radius:12px;padding:20px 22px;background:#fff}
+  .cc-h{display:flex;align-items:baseline;gap:10px;padding-bottom:10px;border-bottom:1.5px solid var(--pink-200);margin-bottom:12px}
+  .cc-h b{font-family:var(--display);font-weight:400;font-size:26px;line-height:1;color:var(--rose)}
+  .cc-h h5{font-size:16px;font-weight:800;color:var(--rose-deep);letter-spacing:-.01em}
+  .cc ul{list-style:none;display:grid;gap:8px}
+  .cc li{position:relative;padding-left:14px;font-size:13.5px;line-height:1.6;color:var(--ink-2)}
+  .cc li::before{content:"";position:absolute;left:2px;top:.68em;width:5px;height:5px;border-radius:50%;background:var(--rose)}
+
+  /* screenshot deterrents */
+  img,video{-webkit-user-drag:none;user-select:none;-webkit-touch-callout:none}
+  body.shield .projects,body.shield .about,body.shield .hero{filter:blur(18px);transition:filter .1s}
+  .shield-note{position:fixed;inset:0;z-index:200;display:none;align-items:center;justify-content:center;background:rgba(255,246,248,.7);font-size:15px;font-weight:700;color:var(--rose-deep);text-align:center;padding:20px}
+  body.shield .shield-note{display:flex}
+  @media print{body *{visibility:hidden!important}body::after{content:"이 포트폴리오는 인쇄·저장할 수 없습니다.";visibility:visible;position:fixed;top:40%;left:0;right:0;text-align:center;font-size:18px}}
+
+  /* letters */
+  .letters{margin-top:20px}
+  .letter{border-bottom:1px solid var(--line)}
+  .letter:last-child{border-bottom:0}
+  .letter summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:44px 1fr 28px;gap:12px;align-items:center;padding:18px 26px}
+  .letter summary::-webkit-details-marker{display:none}
+  .letter .q{font-family:var(--display);font-size:22px;color:var(--rose)}
+  .letter .t small{display:block;font-size:12px;color:var(--ink-3)}
+  .letter .t b{font-size:14.5px;line-height:1.5}
+  .letter .pm{width:26px;height:26px;border-radius:50%;background:var(--pink-100);color:var(--rose-deep);display:grid;place-items:center;transition:transform .2s}
+  .letter[open] .pm{transform:rotate(45deg)}
+  .letter .body{padding:0 26px 22px 82px;font-size:14px;color:var(--ink-2)}
+  .letter .body p+p,.letter .body ul{margin-top:10px}
+  .letter .body ul{list-style:none;display:grid;gap:4px}
+  .letter .body strong{color:var(--ink)}
+
+  /* ===== CONTACT ===== */
+  .contact{background:var(--pink-50);padding:96px 0 36px;border-top:1px solid var(--line)}
+  .contact h2{font-size:clamp(56px,8vw,110px)}
+  .contact p.msg{margin-top:18px;font-size:17px;color:var(--ink-2)}
+  .c-list{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+  .c-list a,.c-list span{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border:1.5px solid var(--ink);background:#fff;text-decoration:none;font-size:14px;font-weight:600;transition:background .15s,color .15s}
+  .c-list a:hover{background:var(--ink);color:#fff}
+  footer{margin-top:72px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--ink-3)}
+
+  /* number highlight */
+  .hl{font-weight:700;color:var(--rose-deep);background:linear-gradient(transparent 58%,var(--pink-200) 58%);padding:0 2px;border-radius:2px;white-space:nowrap}
+
+  /* ===== MODAL & LIGHTBOX ===== */
+  .modal{position:fixed;inset:0;z-index:90;background:rgba(22,19,20,.5);display:none;align-items:center;justify-content:center;padding:4vh 3vw}
+  .modal.open{display:flex}
+  .m-box{background:#FAF7F8;border-radius:14px;width:min(1100px,100%);max-height:92vh;display:flex;flex-direction:column;overflow:hidden}
+  .m-top{display:flex;align-items:center;justify-content:space-between;padding:16px 22px;border-bottom:1px solid var(--line);background:#fff}
+  .m-top h3{font-family:var(--display);font-weight:400;font-size:24px}
+  .m-top h3 small{font-family:var(--sans);font-size:12px;color:var(--ink-3);margin-left:8px;font-weight:500}
+  .x{border:0;background:none;font-size:22px;width:36px;height:36px;border-radius:50%}
+  .x:hover{background:var(--pink-100)}
+  .m-body{padding:22px;overflow:auto}
+  .m-sec+.m-sec{margin-top:30px}
+  .m-sets{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .m-sets .img,.m-g6 .img,.m-g4 .img{aspect-ratio:3/4;background:#fff}
+  .m-g6{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+  .m-g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .m-g4 .img.fit img{object-fit:contain}
+  .m-vids{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  .dp{width:min(400px,100%);max-height:640px;overflow-y:auto;margin:0 auto;border:1px solid var(--line);border-radius:12px;background:#fff;scrollbar-width:thin;scrollbar-color:var(--pink-300) transparent}
+  .dp .img{border:0;border-radius:0}
+  .dp .img img{height:auto}
+  .dp .img:hover img{transform:none}
+  .lb{position:fixed;inset:0;z-index:100;background:rgba(18,12,14,.92);display:none;overflow-y:auto;padding:5vh 0}
+  .lb.open{display:flex}
+  .lb-in{margin:auto;text-align:center}
+  .lb img{max-width:min(92vw,1000px);max-height:84vh;border-radius:8px;margin:0 auto}
+  .lb.tall img{max-height:none;width:min(92vw,560px)}
+  .lb p{color:rgba(255,255,255,.8);font-size:13.5px;margin-top:12px}
+  .lb button{position:fixed;width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:22px}
+  .lb button:hover{background:rgba(255,255,255,.26)}
+  .lb .c{top:18px;right:18px}.lb .p{left:18px;top:50%}.lb .n{right:18px;top:50%}
+
+  /* ===== RESPONSIVE ===== */
+  @media (max-width:1000px){
+    .hero .wrap{grid-template-columns:1fr}
+    .stage{height:520px;max-width:560px;width:100%;margin:0 auto}
+    .p-head{grid-template-columns:1fr;gap:16px}
+    .works-cols{grid-template-columns:1fr;gap:18px}
+    .p2-media{grid-template-columns:repeat(2,1fr)}
+    .a-grid{grid-template-columns:1fr}
+    .core-grid{grid-template-columns:1fr}
+    .st-row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(230px,1fr);overflow-x:auto;padding-bottom:6px;scrollbar-width:thin}
+  }
+  @media (max-width:720px){
+    .hdr nav{gap:12px}
+    .hdr nav a{font-size:10.5px;letter-spacing:.03em;white-space:nowrap}
+    .logo{font-size:16px;white-space:nowrap}
+    .hero{padding:36px 0 20px;min-height:auto}
+    .stage{height:430px;min-height:0}
+    .fold,.fold .f{width:66px}.fold .f{height:50px}.fold .f b{font-size:18px}
+    .panel{padding:26px 18px 32px}
+    .g2,.g3{grid-template-columns:1fr}
+    .g2.keep,.g3.reels,.g3.keep,.g4,.m-sets,.m-g4,.m-vids{grid-template-columns:1fr 1fr}
+    .m-g6{grid-template-columns:repeat(3,1fr)}
+    .prods,.brands{grid-template-columns:1fr}
+    .prod-card{grid-template-columns:120px 1fr;gap:14px}
+    .tl.ins .tl-row{grid-template-columns:1fr;gap:2px}
+    .g3.reels{gap:18px 12px}
+    .reel h4{font-size:13.5px}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .results{grid-auto-flow:row;grid-template-columns:repeat(2,1fr)}
+    .res+.res{border-left:0}
+    .res:nth-child(even){border-left:1px solid var(--line)}
+    .res:nth-child(n+3){border-top:1px solid var(--line)}
+    .stats div:nth-child(3){border-left:0}
+    .stats div:nth-child(n+3){border-top:1px solid var(--line)}
+    .a-profile{grid-template-columns:1fr;gap:18px}
+    .a-profile .photo{width:150px}
+    .career .item{grid-template-columns:1fr;gap:4px;padding:18px}
+    .letter summary{padding:16px 18px}
+    .letter .body{padding:0 18px 18px}
+    .m-grid{grid-template-columns:repeat(2,1fr)}
+    .tl-row{grid-template-columns:80px 1fr}
+    .lb .p,.lb .n{top:auto;bottom:18px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pane{animation:none}}
+
+  /* ===== PLATFORM ===== */
+  .hdr nav a.nav-pf{color:var(--rose-deep);display:inline-flex;align-items:center;gap:5px}
+  .hdr nav a.nav-pf::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--rose);animation:pfPulse 1.8s infinite}
+  @keyframes pfPulse{0%,100%{opacity:1}50%{opacity:.25}}
+  .contact{padding-bottom:84px}
+  .platform{background:var(--ink);color:#fff;padding:96px 0 36px}
+  .platform footer{color:rgba(255,255,255,.45)}
+  .platform footer a{color:rgba(255,255,255,.7)}
+  .pf-head{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap}
+  .pf-badge{display:inline-flex;align-items:center;gap:7px;font-size:11.5px;font-weight:700;letter-spacing:.12em;color:var(--pink-300);border:1px solid rgba(239,195,208,.4);border-radius:99px;padding:6px 12px;margin-bottom:18px}
+  .pf-badge i{width:7px;height:7px;border-radius:50%;background:var(--rose);animation:pfPulse 1.8s infinite}
+  .platform h2{font-size:clamp(56px,8vw,110px)}
+  .pf-lead{margin-top:16px;font-size:16px;line-height:1.7;color:rgba(255,255,255,.72);word-break:keep-all}
+  .pf-lead strong{display:inline-block;color:#fff;font-size:19px;margin-bottom:4px}
+  .pf-cta{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+  .pf-btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:99px;background:var(--pink-200);color:var(--ink);font-weight:800;font-size:15px;text-decoration:none;transition:transform .15s,background .15s}
+  .pf-btn span{transition:transform .15s}
+  .pf-btn:hover{background:#fff}.pf-btn:hover span{transform:translateX(4px)}
+  .pf-btn[aria-disabled="true"]{background:rgba(255,255,255,.1);color:rgba(255,255,255,.6);border:1.5px dashed rgba(255,255,255,.35);cursor:default}
+  .pf-btn[aria-disabled="true"]:hover{background:rgba(255,255,255,.1)}.pf-btn[aria-disabled="true"]:hover span{transform:none}
+  .pf-cta small{font-size:12px;color:rgba(255,255,255,.5)}
+  .pf-window{margin-top:40px;border-radius:14px;overflow:hidden;background:#fff;color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.45);position:relative}
+  .pf-bar{display:flex;align-items:center;gap:7px;padding:11px 16px;background:#F3EEF0;border-bottom:1px solid var(--line)}
+  .pf-bar>span{width:11px;height:11px;border-radius:50%;background:#E8C9D2}.pf-bar>span:nth-child(2){background:#F2DDA8}.pf-bar>span:nth-child(3){background:#C9E3CF}
+  .pf-bar em{flex:1;margin:0 10px;font-style:normal;font-size:12px;color:var(--ink-3);background:#fff;border-radius:6px;padding:5px 12px;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .pf-ribbon{position:absolute;top:58px;right:18px;z-index:2;background:var(--ink);color:#fff;font-size:11px;font-weight:700;letter-spacing:.1em;padding:6px 11px;border-radius:6px}
+  .pf-app{display:grid;grid-template-columns:230px 1fr;min-height:440px}
+  .pf-side{background:var(--pink-50);border-right:1px solid var(--line);padding:18px 12px;display:flex;flex-direction:column;gap:4px}
+  .pf-side b{font-size:10.5px;letter-spacing:.14em;color:var(--ink-3);padding:0 10px 8px}
+  .pf-side button{all:unset;cursor:pointer;display:flex;align-items:center;gap:9px;padding:10px 12px;border-radius:9px;font-size:13.5px;font-weight:600;color:var(--ink-2);transition:background .15s,color .15s}
+  .pf-side button:hover{background:var(--pink-100)}
+  .pf-side button.on{background:#fff;color:var(--ink);box-shadow:0 1px 0 var(--line),0 4px 14px rgba(176,74,106,.1)}
+  .pf-side button:focus-visible{outline:2px solid var(--rose)}
+  .pf-main{padding:28px 30px;min-width:0}
+  .pf-view{animation:pfIn .35s ease}
+  @keyframes pfIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  .pf-num{font-family:var(--display);font-size:15px;color:var(--rose)}
+  .pf-view h3{font-family:var(--display);font-weight:400;font-size:34px;line-height:1;margin:4px 0 10px;text-transform:uppercase}
+  .pf-view p{font-size:14.5px;line-height:1.7;color:var(--ink-2);max-width:620px;word-break:keep-all}
+  .pf-view p mark{background:linear-gradient(transparent 55%,var(--pink-200) 55%);color:var(--ink);font-weight:700}
+  .pf-mock{margin-top:22px;border:1px solid var(--line);border-radius:12px;padding:16px;background:#FCFAFB}
+  .pf-mock .pf-cap{font-size:10.5px;letter-spacing:.12em;color:var(--ink-3);font-weight:700;margin-bottom:12px}
+  .mk-row{display:grid;gap:10px}
+  .mk-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px}
+  .mk-card small{display:block;font-size:11.5px;color:var(--ink-3);margin-bottom:8px;font-weight:600}
+  .sk{display:block;height:8px;border-radius:9px;background:var(--pink-100)}
+  .sk+.sk{margin-top:6px}.sk.w6{width:60%}.sk.w4{width:40%}.sk.w8{width:80%}
+  .mk-chip{display:inline-block;font-size:11px;font-weight:700;padding:3px 9px;border-radius:99px;background:var(--pink-100);color:var(--rose-deep);margin:0 4px 4px 0}
+  .mk-chip.ok{background:#E3F1E6;color:#2F7A45}.mk-chip.hold{background:#F1ECE3;color:#8A6B2F}.mk-chip.dark{background:var(--ink);color:#fff}
+  .mk-bars{display:flex;align-items:flex-end;gap:6px;height:64px}
+  .mk-bars i{flex:1;border-radius:4px 4px 0 0;background:var(--pink-300)}
+  .mk-bars i:nth-child(even){background:var(--pink-200)}
+  .mk-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+  .mk-cal span{aspect-ratio:2.3;border-radius:6px;background:#fff;border:1px solid var(--line);font-size:10px;color:var(--ink-3);padding:3px 5px;position:relative}
+  .mk-cal span.ev::after{content:"";position:absolute;left:5px;right:5px;bottom:4px;height:4px;border-radius:4px;background:var(--rose)}
+  .mk-cal span.ev2::after{content:"";position:absolute;left:5px;right:5px;bottom:4px;height:4px;border-radius:4px;background:#E9B949}
+  .mk-frames{display:flex;gap:8px}
+  .mk-frames span{flex:1;aspect-ratio:4/5;border-radius:8px;background:linear-gradient(160deg,var(--pink-100),var(--pink-300));display:grid;place-items:center;font-size:11px;font-weight:800;color:#fff}
+  .mk-frames span.reel{aspect-ratio:9/16;flex:.7;background:linear-gradient(160deg,#3B3033,#161314)}
+  .mk-sw{display:flex;gap:6px}.mk-sw i{width:30px;height:30px;border-radius:50%}
+  .pf-flow{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:34px;counter-reset:pf}
+  .pf-flow li{counter-increment:pf;border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:16px 14px;font-size:14px;font-weight:700;line-height:1.4;word-break:keep-all;position:relative}
+  .pf-flow li::before{content:counter(pf,decimal-leading-zero);display:block;font-family:var(--display);font-weight:400;font-size:13px;color:var(--rose);margin-bottom:6px}
+  .pf-flow li small{display:block;margin-top:6px;font-size:12px;font-weight:500;color:rgba(255,255,255,.55)}
+  .pf-for{margin-top:26px;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13px;color:rgba(255,255,255,.6)}
+  .pf-for b{color:#fff;letter-spacing:.1em;font-size:11.5px;margin-right:6px}
+  .pf-for span{border:1px solid rgba(255,255,255,.2);border-radius:99px;padding:5px 12px}
+  @media (max-width:1000px){.pf-flow{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:720px){
+    .platform{padding:72px 0 30px}
+    .pf-cta{align-items:flex-start}
+    .pf-app{grid-template-columns:1fr;min-height:0}
+    .pf-side{flex-direction:row;overflow-x:auto;padding:10px;border-right:0;border-bottom:1px solid var(--line);scrollbar-width:none}
+    .pf-side::-webkit-scrollbar{display:none}
+    .pf-side b{display:none}
+    .pf-side button{white-space:nowrap;font-size:12.5px;padding:8px 11px}
+    .pf-main{padding:20px 16px}
+    .pf-view h3{font-size:27px}
+    .pf-ribbon{display:none}
+    .mk-cal span{aspect-ratio:1.2}
+    .pf-flow{grid-template-columns:1fr 1fr}
+    .hdr .wrap{gap:10px}
+    .hdr .logo{font-size:14px;gap:6px}
+    .hdr nav{gap:9px;min-width:0;overflow-x:auto;scrollbar-width:none}
+    .hdr nav::-webkit-scrollbar{display:none}
+    .hdr nav a{font-size:10px;letter-spacing:.02em}
+    .hdr nav a.nav-pf::before{display:none}
+  }
+  @media (max-width:400px){.hdr .folder-ic{display:none}.hdr nav{gap:8px}.hdr nav a{font-size:9.5px;letter-spacing:0}}
+  @media (prefers-reduced-motion:reduce){.pf-view{animation:none}.pf-badge i,.hdr nav a.nav-pf::before{animation:none}}
+
+  .career .item{grid-template-columns:1fr}
+  .career .private{margin-top:10px}
+</style>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="folder-ic"></span>LEE CHAEYEON</a>
+    <nav>
+      <a href="#projects">PROJECTS</a>
+      <a href="#about">ABOUT ME</a>
+      <a href="#contact">CONTACT</a>
+      <a href="#platform" class="nav-pf">PLATFORM</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="kicker">LEE CHAEYEON — 2026</div>
+      <h1 class="display">Portfolio</h1>
+      <p class="intro">트렌드를 빠르게 포착해, 저장하고 공유하고 싶은 콘텐츠로 만드는<br><b>뷰티 콘텐츠 마케터 이채연</b>입니다.</p>
+      <div class="hero-btns">
+        <a class="sel-btn" href="#projects"><i></i><i></i><i></i><i></i>VIEW PROJECTS ↓</a>
+        <a class="sel-btn sub" href="#about"><i></i><i></i><i></i><i></i>이력서 ↓</a>
+        <a class="sel-btn sub" href="#letters"><i></i><i></i><i></i><i></i>자기소개서 ↓</a>
+      </div>
+    </div>
+    <div class="stage">
+      <img class="person" src="images/profile_cutout2.webp" alt="이채연 프로필 사진">
+      <button class="fold f1" data-go="0"><span class="f"><b>01</b></span><span>Instagram</span></button>
+      <button class="fold f2" data-go="1"><span class="f"><b>02</b></span><span>Reels</span></button>
+      <button class="fold f3" data-go="2"><span class="f"><b>03</b></span><span>Rapha&amp;Co</span></button>
+      <button class="fold f4" data-go="3"><span class="f"><b>04</b></span><span>Cafe Menu</span></button>
+      <button class="fold f5" data-go="4"><span class="f"><b>05</b></span><span>Web Page</span></button>
+      <button class="fold f6" data-go="5"><span class="f"><b>06</b></span><span>AI Brand</span></button>
+      <button class="fold f7" data-go="6"><span class="f"><b>07</b></span><span>Contents</span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section class="projects" id="projects">
+  <div class="wrap">
+    <div class="tabs" role="tablist">
+      <button class="tab on" role="tab"><em>01</em>INSTAGRAM<span class="arr">→</span></button>
+      <button class="tab" role="tab"><em>02</em>REELS<span class="arr">→</span></button>
+      <button class="tab" role="tab"><em>03</em>RAPHA&amp;CO<span class="arr">→</span></button>
+      <button class="tab" role="tab"><em>04</em>CAFE MENU<span class="arr">→</span></button>
+      <button class="tab" role="tab"><em>05</em>WEB PAGE<span class="arr">→</span></button>
+      <button class="tab" role="tab"><em>06</em>AI BRAND<span class="arr">→</span></button>
+      <button class="tab" role="tab"><em>07</em>CONTENTS<span class="arr">→</span></button>
+    </div>
+    <div class="panel">
+
+      <!-- P1 -->
+      <div class="pane on" role="tabpanel">
+        <div class="p-head">
+          <div><h2 class="display">Instagram</h2><div class="sub">개인 인스타그램 채널 운영 · 브랜드 협찬 콘텐츠</div></div>
+          <div>
+            <div class="tags"><span class="tag">채널 운영</span><span class="tag">브랜드 협찬</span><span class="tag">콘텐츠 기획</span><span class="tag">촬영·편집·게시</span></div>
+            <p class="desc">뷰티와 자기관리 분야에 대한 관심을 바탕으로 직접 콘텐츠를 기획·제작하고, 주제와 포맷에 따른 이용자 반응을 확인하며 채널을 운영했습니다. 뷰티·건강기능식품 중심의 정보 공유형·트렌드형 콘텐츠를 기획하고, 브랜드 제품의 특징과 핵심 소구점을 파악해 타깃 관점의 협찬 콘텐츠를 만들었습니다. 반응이 좋은 주제와 포맷은 후속 기획에 반영했습니다.</p>
+            <p class="meta"><b>기간</b>2025년 – 현재　<b>역할</b>채널 운영 · 콘텐츠 기획 · 촬영 · 편집 · 게시</p>
+            <div class="links"><a class="lnk" href="https://www.instagram.com/chaenyzzi/reels/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@chaenyzzi</a></div>
+          </div>
+        </div>
+        <div class="results top">
+          <div class="res"><b>15건</b>브랜드 협찬 콘텐츠 (14개 브랜드)</div>
+          <div class="res"><b>25만 회</b>대표 릴스 최대 조회수</div>
+          <div class="res"><b>1.1만 회</b>대표 릴스 보내기 · 저장 약 1천 회</div>
+          <div class="res"><b>1,500명</b>인스타그램 팔로워</div>
+        </div>
+        <div class="g3 ig keep" data-gallery>
+          <div><div class="img"><img src="images/ig_lip.jpg" alt="립 제품 협찬 콘텐츠" loading="lazy"></div><p class="cap">립 제품 협찬 콘텐츠</p></div>
+          <div><div class="img car"><div class="track"><img src="images/ig_liner1.jpg" alt="아이라이너 협찬 콘텐츠 1" loading="lazy"><img src="images/ig_liner2.jpg" alt="아이라이너 협찬 콘텐츠 2" loading="lazy"><img src="images/ig_liner3.jpg" alt="아이라이너 협찬 콘텐츠 3" loading="lazy"></div><span class="zone l" aria-label="이전 사진"></span><span class="zone r" aria-label="다음 사진"></span><span class="cnt">1/3</span></div><p class="cap">아이라이너 협찬 콘텐츠</p></div>
+          <div><div class="img"><img src="images/ig_mascara.jpg" alt="마스카라 협찬 콘텐츠" loading="lazy"></div><p class="cap">마스카라 협찬 콘텐츠</p></div>
+          <div><div class="img car"><div class="track"><img src="images/ig_health1.jpg" alt="건강기능식품 협찬 콘텐츠 1" loading="lazy"><img src="images/ig_health2.jpg" alt="건강기능식품 협찬 콘텐츠 2" loading="lazy"></div><span class="zone l" aria-label="이전 사진"></span><span class="zone r" aria-label="다음 사진"></span><span class="cnt">1/2</span></div><p class="cap">건강기능식품 협찬 콘텐츠</p></div>
+          <div><div class="img car"><div class="track"><img src="images/ig_lens1.jpg" alt="컬러렌즈 협찬 콘텐츠 1" loading="lazy"><img src="images/ig_lens2.jpg" alt="컬러렌즈 협찬 콘텐츠 2" loading="lazy"></div><span class="zone l" aria-label="이전 사진"></span><span class="zone r" aria-label="다음 사진"></span><span class="cnt">1/2</span></div><p class="cap">컬러렌즈 협찬 콘텐츠</p></div>
+          <div><div class="img car"><div class="track"><img src="images/ig_arte1.jpg" alt="아이팔레트·틴트 협찬 콘텐츠 1" loading="lazy"><img src="images/ig_arte2.jpg" alt="아이팔레트·틴트 협찬 콘텐츠 2" loading="lazy"></div><span class="zone l" aria-label="이전 사진"></span><span class="zone r" aria-label="다음 사진"></span><span class="cnt">1/2</span></div><p class="cap">아이팔레트·틴트 협찬 콘텐츠</p></div>
+        </div>
+      </div>
+
+      <!-- REELS -->
+      <div class="pane" role="tabpanel">
+        <div class="p-head">
+          <div><h2 class="display">Reels</h2><div class="sub">숏폼 콘텐츠 성과</div></div>
+          <div>
+            <div class="tags"><span class="tag">트렌드형 릴스</span><span class="tag">정보형 릴스</span><span class="tag">성과 분석</span></div>
+            <p class="desc">화제가 가장 뜨거운 시점에 10초 내외 트렌드형 릴스를 빠르게 올려 도달과 확산을 만들고, 정보형 릴스로 저장과 재방문을 늘렸습니다. 게시물 15건의 조회·평균 시청 시간·공유·저장 데이터를 비교해 운영 기준을 세웠습니다.</p>
+            <div class="links"><a class="lnk" href="https://www.instagram.com/chaenyzzi/reels/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@chaenyzzi</a></div>
+          </div>
+        </div>
+        <div class="stats">
+          <div><b>25만</b><span>최대 조회수</span></div>
+          <div><b>1.1만</b><span>보내기(공유)</span></div>
+          <div><b>1.2만</b><span>좋아요</span></div>
+          <div><b>1,000</b><span>저장</span></div>
+        </div>
+        <p class="basis">대표 릴스 1편 · 인스타그램 인사이트 기준</p>
+        <div class="g3 reels">
+          <div class="reel"><div class="img vid"><span class="badge">REELS 01</span><video src="videos/reels01.mp4" poster="videos/reels01.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="챌린지 유행의 시작"></video></div><h4>챌린지 유행의 시작</h4><p>인형 키링으로 풀어낸 10초 트렌드형 숏폼</p></div>
+          <div class="reel"><div class="img vid"><span class="badge">REELS 02</span><video src="videos/reels02.mp4" poster="images/rl_poster2.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="10초 립 추천 릴스"></video></div><h4>10초 립 추천 릴스</h4><p>뷰티 제품 추천 숏폼</p></div>
+          <div class="reel"><div class="img vid"><span class="badge">REELS 03</span><video src="videos/reels04.mp4" poster="images/rl_poster4.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="아이폰 음성 촬영 꿀팁 릴스"></video></div><h4>아이폰 음성 촬영 꿀팁</h4><p>저장을 부르는 정보형 숏폼</p></div>
+          <div class="reel"><div class="img vid"><span class="badge">REELS 04</span><video src="videos/reels03.mp4" poster="images/rl_poster3.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="무쌍 메이크업 POV 릴스"></video></div><h4>무쌍 메이크업 POV 릴스</h4><p>트렌드 밈을 활용한 뷰티 숏폼</p></div>
+          <div class="reel"><div class="img vid"><span class="badge">REELS 05</span><video src="videos/reels05.mp4" poster="images/rl_poster5.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="이디야 X 리락쿠마 굿즈 언박싱 릴스"></video></div><h4>이디야 X 리락쿠마 굿즈 언박싱</h4><p>출시 당일 정보 전달형 숏폼</p></div>
+          <div class="reel"><div class="img vid"><span class="badge">REELS 06</span><video src="videos/reels06.mp4" poster="videos/reels06.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="카피바라 체험 정보 릴스"></video></div><h4>3,500원 카피바라 체험</h4><p>가성비 나들이 정보형 숏폼</p></div>
+        </div>
+        <div class="row-title sec"><b>+</b><span>릴스 인사이트</span><small>트렌드형은 보내기, 정보형은 저장</small></div>
+        <div class="g3 tall keep" data-gallery>
+          <div><div class="img fit"><img src="images/rl_ins_viral.jpg" alt="바이럴된 트렌드형 릴스 인사이트 (11.30 기준)" loading="lazy"></div><p class="cap">바이럴된 트렌드형 릴스 인사이트 (11.30 기준)</p></div>
+          <div><div class="img fit"><img src="images/rl_ins_goods.jpg" alt="트렌드형 릴스 인사이트" loading="lazy"></div><p class="cap">트렌드형 릴스 인사이트</p></div>
+          <div><div class="img fit"><img src="images/rl_ins_info.jpg" alt="정보형 릴스 인사이트 · 평균 시청 13.63초" loading="lazy"></div><p class="cap">정보형 릴스 인사이트 · 평균 시청 13.63초</p></div>
+        </div>
+      </div>
+      <!-- P2 -->
+      <div class="pane" role="tabpanel">
+        <div class="p-head">
+          <div><h2 class="display">Rapha&amp;Co</h2><div class="sub">더마 스킨케어 브랜드 인스타그램 콘텐츠 기획·운영</div></div>
+          <div>
+            <div class="tags"><span class="tag">브랜드 SNS</span><span class="tag">메타 광고</span><span class="tag">상세페이지</span><span class="tag">Higgsfield·Claude</span></div>
+            <p class="desc">암환자의 삶의 질과 회복을 지향하는 더마 스킨케어 브랜드 라파앤코의 브랜드 철학과 제품 가치를 고객에게 효과적으로 전달하기 위한 콘텐츠 마케팅 프로젝트입니다. 타깃 고객의 고민과 정보 탐색 맥락을 고려해 콘텐츠를 구성하고, AI로 마케팅 업무를 효율화했습니다.</p>
+            <p class="meta"><b>기간</b>2026.10 – 2026.12</p>
+            <p class="meta"><b>단독</b>인스타그램 기획안 · Higgsfield·Claude 캐러셀 제작·게시 · 메타 광고 소재 제작 · 단상자 디자인 기획<br><b>공동</b>브랜드 메시지·타깃 재정립 · 상세페이지 제작 · 블로그 운영 · 카카오톡 선물하기 입점 기획안</p>
+            <div class="links"><a class="lnk" href="https://www.instagram.com/rapha.n.co/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@rapha.n.co</a></div>
+          </div>
+        </div>
+        <div class="results top">
+          <div class="res"><b>68건</b>카드뉴스·캐러셀·광고 소재·릴스</div>
+          <div class="res"><b>32건</b>생성형 AI 이미지·영상</div>
+          <div class="res"><b>19건</b>상세페이지 리뉴얼 섹션</div>
+          <div class="res"><b>6건</b>단상자·패키지 디자인</div>
+          <div class="res"><b>1건</b>메타 광고 집행</div>
+        </div>
+        <div class="works">
+          <div class="box-title"><h3>PROJECTS &amp; WORK</h3><small>2026.10 — 2026.12</small></div>
+          <div class="works-cols">
+            <div>
+              <div class="wc-head"><b>01</b><span>콘텐츠 기획 · 단독</span></div>
+              <div class="wc-item"><strong>인스타그램 기획안</strong><p>타깃 고객의 고민과 정보 탐색 맥락을 고려한 콘텐츠 구성</p></div>
+              <div class="wc-item"><strong>AI 캐러셀 제작·게시</strong><p>Higgsfield·Claude로 이미지·캐러셀 제작, 대표 검토 후 게시</p></div>
+              <div class="wc-item"><strong>카드뉴스</strong><p>브랜드 인스타그램 카드뉴스 콘텐츠 제작</p></div>
+            </div>
+            <div>
+              <div class="wc-head"><b>02</b><span>광고 · 디자인 · 단독</span></div>
+              <div class="wc-item"><strong>메타 광고 소재</strong><p>실제 메타 광고 운영 및 결과 도출</p></div>
+              <div class="wc-item"><strong>단상자 디자인</strong><p>타깃 특성상 단점을 보완한 단상자 디자인 고안</p></div>
+              <div class="wc-item"><strong>AI 업무 효율화</strong><p>생성형 AI 기반 마케팅 업무 효율화</p></div>
+            </div>
+            <div>
+              <div class="wc-head"><b>03</b><span>브랜드 · 채널 · 공동</span></div>
+              <div class="wc-item"><strong>브랜드 메시지 재정립</strong><p>브랜드 철학과 제품 특성을 바탕으로 메시지·타깃 재정립</p></div>
+              <div class="wc-item"><strong>상세페이지 · 블로그</strong><p>상세페이지 리뉴얼, 암환자 타깃 특성을 고려한 블로그 운영</p></div>
+              <div class="wc-item"><strong>카카오톡 선물하기</strong><p>카카오톡 선물하기 입점 기획안 작성</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="row-title"><b>01</b><span>광고 · 릴스 영상</span><small>메타 광고 1건 · 브랜드 릴스 · 패키지 모션</small></div>
+        <div class="g3 reels four">
+          <div class="reel"><div class="img vid"><span class="badge">META AD</span><video src="videos/rp_meta_ad.mp4" poster="videos/rp_meta_ad.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="메타 광고 영상"></video></div><h4>메타 광고 영상</h4><p>‘한 겹으로 보습 잠금’ 제형 소구 광고</p></div>
+          <div class="reel"><div class="img vid"><span class="badge">REELS</span><video src="videos/rp_reel_review.mp4" poster="videos/rp_reel_review.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="실제 후기 릴스"></video></div><h4>실제 후기 릴스</h4><p>스마트스토어 후기를 활용한 숏폼</p></div>
+          <div class="reel"><div class="img vid fit"><span class="badge">PACKAGE</span><video src="videos/rp_box_unfold.mp4" poster="videos/rp_box_unfold.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="단상자 펼침 영상"></video></div><h4>단상자 펼침 영상</h4><p>전개도와 메시지를 보여주는 패키지 모션</p></div>
+          <div class="reel"><div class="img vid dpr" data-dpv role="button" tabindex="0" aria-label="라파앤코 상세페이지 미리보기. 스크롤해서 보고, 클릭하면 설명과 전체 페이지가 열려요"><span class="badge">DETAIL PAGE</span><span class="badge r">SCROLL ↕</span><div class="dpr-scroll"><img src="images/rp_detail_strip.jpg" alt="라파앤코 상세페이지 전체 미리보기" loading="lazy"></div></div><h4>상세페이지 리뉴얼</h4><p>스크롤해서 보고, 클릭하면 설명이 열려요</p></div>
+        </div>
+        <div class="row-title sec"><b>02</b><span>주요 작업물</span><small>광고 소재 · 단상자 · 채널 리뉴얼</small></div>
+        <div class="p2-media" data-gallery>
+          <div><div class="img"><img src="images/rp_ad_magnifier.jpg" alt="메타 광고 소재" loading="lazy"></div><p class="cap">메타 광고 소재 · 성분 소구</p></div>
+          <div><div class="img fit"><img src="images/rp_box_board.jpg" alt="타깃을 고려한 단상자 디자인" loading="lazy"></div><p class="cap">타깃을 고려한 단상자 디자인</p></div>
+          <div><div class="img top"><img src="images/rp_before.jpg" alt="기존 인스타그램" loading="lazy"></div><p class="cap">Before · 기존 인스타그램</p></div>
+          <div><div class="img top"><img src="images/rp_after.jpg" alt="운영 후 인스타그램" loading="lazy"></div><p class="cap">After · 운영 후 인스타그램</p></div>
+        </div>
+        <style>
+          .reel .img.vid.dpr{background:#fff;cursor:pointer}
+          .dpr-scroll{position:absolute;inset:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--pink-300) transparent}
+          .img.dpr .dpr-scroll img{width:100%;height:auto;object-fit:initial;transform:none}
+          .dpr:focus-visible{outline:2px solid var(--rose-deep);outline-offset:2px}
+          .dpv-info{padding:26px 28px 24px;background:var(--pink-50);border-bottom:1px solid var(--line)}
+          .dpv-info .k{font-family:var(--display);font-size:18px;color:var(--rose);letter-spacing:.02em}
+          .dpv-info h4{font-size:20px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+          .dpv-info p{font-size:14.5px;color:var(--ink-2);margin-top:8px}
+          .dpv-info .tags{margin:12px 0 0}
+          .dpv{position:fixed;inset:0;z-index:300;background:rgba(22,19,20,.78);overflow-y:auto;padding:0 16px 48px;overscroll-behavior:contain}
+          .dpv[hidden]{display:none}
+          .dpv-bar{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:12px;max-width:860px;margin:0 auto;padding:12px 2px;color:#fff;background:rgba(22,19,20,.9)}
+          .dpv-bar b{flex:1;min-width:0;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+          .dpv-x{width:40px;height:40px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:16px;font-weight:700;flex:none}
+          .dpv-page{max-width:860px;margin:0 auto;background:#fff}
+          .dpv-page img{display:block;width:100%;height:auto}
+        </style>
+        <div class="dpv" id="dpv" role="dialog" aria-modal="true" aria-label="라파앤코 상세페이지 전체 보기" hidden>
+          <div class="dpv-bar"><b>라파앤코 온코 베리어 크림 상세페이지</b><button class="dpv-x" type="button" aria-label="닫기">✕</button></div>
+          <div class="dpv-page"><div class="dpv-info"><span class="k">DETAIL PAGE</span><h4>라파앤코 온코 베리어 크림 상세페이지</h4><p>평점과 실구매 후기로 신뢰를 먼저 보여준 뒤, 제품 소개와 5가지 맞춤 포인트, 인증·판매처·FAQ로 이어지도록 구성한 상세페이지입니다. 움직이는 GIF 3개를 포함해 19개 섹션이 하나의 페이지로 이어집니다.</p><div class="tags"><span class="tag">상세페이지 리뉴얼</span><span class="tag">GIF 모션</span><span class="tag">공동 작업</span></div></div><img loading="lazy" src="images/rp_detail/01.gif" alt="상세페이지 01 평점"><img loading="lazy" src="images/rp_detail/02.jpg" alt="상세페이지 02 리얼 리뷰"><img loading="lazy" src="images/rp_detail/03.jpg" alt="상세페이지 03 추천 대상"><img loading="lazy" src="images/rp_detail/04.jpg" alt="상세페이지 04 히어로 제품"><img loading="lazy" src="images/rp_detail/05.gif" alt="상세페이지 05 피부 고민"><img loading="lazy" src="images/rp_detail/06.jpg" alt="상세페이지 06 브랜드 메시지"><img loading="lazy" src="images/rp_detail/07.jpg" alt="상세페이지 07 5가지 맞춤"><img loading="lazy" src="images/rp_detail/08.gif" alt="상세페이지 08 필요한 것만"><img loading="lazy" src="images/rp_detail/09.jpg" alt="상세페이지 09 전성분·특허"><img loading="lazy" src="images/rp_detail/10.jpg" alt="상세페이지 10 제형 맞춤"><img loading="lazy" src="images/rp_detail/11.jpg" alt="상세페이지 11 사용 컷"><img loading="lazy" src="images/rp_detail/12.jpg" alt="상세페이지 12 사용법·만족도"><img loading="lazy" src="images/rp_detail/13.jpg" alt="상세페이지 13 용기 맞춤"><img loading="lazy" src="images/rp_detail/14.jpg" alt="상세페이지 14 안심 맞춤"><img loading="lazy" src="images/rp_detail/15.jpg" alt="상세페이지 15 마음 맞춤·스토리"><img loading="lazy" src="images/rp_detail/16.jpg" alt="상세페이지 16 판매처"><img loading="lazy" src="images/rp_detail/17.jpg" alt="상세페이지 17 제품 정보·FAQ"><img loading="lazy" src="images/rp_detail/18.jpg" alt="상세페이지 18 사용 시 주의사항"><img loading="lazy" src="images/rp_detail/19.jpg" alt="상세페이지 19 아웃트로"></div>
+        </div>
+        <div class="view-all"><button class="pill" data-modal="m-rapha">PROPOSAL · 작업물 전체 보기 (카드뉴스 · AI 이미지 · 상세페이지) →</button></div>
+      </div>
+
+      <!-- P3 -->
+      <div class="pane" role="tabpanel">
+        <div class="p-head">
+          <div><h2 class="display">Cafe Menu</h2><div class="sub">고객 수요 기반 신메뉴 기획 및 홍보</div></div>
+          <div>
+            <div class="tags"><span class="tag">고객 수요 관찰</span><span class="tag">메뉴 기획</span><span class="tag">AI 홍보물</span></div>
+            <p class="desc">큰 사이즈 커피를 찾는 고객과 근무 중 반복 구매하는 고객의 이용 패턴을 관찰해 사이즈업 메뉴를 제안했습니다. 디저트 트렌드를 반영한 신메뉴를 기획하고, 생성형 AI로 매장 내 홍보물을 제작해 고객의 메뉴 인지와 구매를 유도했습니다.</p>
+            <p class="meta"><b>기간</b>2025.09 – 2026.05　<b>역할</b>고객 수요 관찰 · 메뉴 아이디어 제안 · 홍보물 제작</p>
+          </div>
+        </div>
+        <div class="row-title"><b>01</b><span>AI 홍보물</span><small>신메뉴 · 시즌 메뉴 · 안내물</small></div>
+        <div class="results top">
+          <div class="res"><b>500개</b>디저트 신메뉴 판매</div>
+          <div class="res"><b>375만 원</b>총매출 (개당 7,500원)</div>
+          <div class="res"><b>최대 60%</b>일매출 상승 기여 (약 50만 → 70~80만 원)</div>
+        </div>
+        <div class="g3 tall keep" data-gallery>
+          <div><div class="img"><img src="images/cafe_donut.jpg" alt="크림도넛 AI 홍보물" loading="lazy"></div><p class="cap">크림도넛 AI 홍보물</p></div>
+          <div><div class="img"><img src="images/cafe_size.jpg" alt="구매 유형 파악 후 사이즈업 메뉴 AI 홍보물" loading="lazy"></div><p class="cap">구매 유형 파악 후 사이즈업 메뉴 AI 홍보물</p></div>
+          <div><div class="img"><img src="images/cafe_castella.jpg" alt="생크림 카스테라 AI 홍보물" loading="lazy"></div><p class="cap">생크림 카스테라 AI 홍보물</p></div>
+          <div><div class="img"><img src="images/cafe_toffee.jpg" alt="토피넛라떼 시즌 메뉴 AI 홍보물" loading="lazy"></div><p class="cap">토피넛라떼 시즌 메뉴 AI 홍보물</p></div>
+          <div><div class="img fit"><img src="images/cafe_decaf.jpg" alt="디카페인 원두·샷 추가 안내물" loading="lazy"></div><p class="cap">디카페인 원두·샷 추가 안내물</p></div>
+          <div><div class="img fit"><img src="images/cafe_menu.jpg" alt="분기 보고회 메뉴판" loading="lazy"></div><p class="cap">분기 보고회 메뉴판</p></div>
+        </div>
+        <div class="row-title sec"><b>02</b><span>매장 적용</span><small>주문 동선에 붙인 실제 홍보물</small></div>
+        <div class="g3 wide keep" data-gallery>
+          <div><div class="img"><img src="images/cafe_store1.jpg" alt="매장 내 신메뉴 홍보물 적용" loading="lazy"></div><p class="cap">매장 내 신메뉴 홍보물 적용</p></div>
+          <div><div class="img"><img src="images/cafe_store2.jpg" alt="메뉴보드 옆 홍보물 적용" loading="lazy"></div><p class="cap">메뉴보드 옆 홍보물 적용</p></div>
+          <div><div class="img"><img src="images/cafe_store3.jpg" alt="키오스크 옆 안내물 적용" loading="lazy"></div><p class="cap">키오스크 옆 안내물 적용</p></div>
+        </div>
+        <div class="row-title sec"><b>03</b><span>레시피 · 매뉴얼 문서화</span><small>직원 6명의 업무 기준 통일</small></div>
+        <div class="g2 doc keep" data-gallery>
+          <div><div class="img fit"><img src="images/cafe_jm1.jpg" alt="레시피 정량화 · 문서화" loading="lazy"></div><p class="cap">레시피 정량화 · 문서화</p></div>
+          <div><div class="img fit"><img src="images/cafe_jm4.jpg" alt="카페 근무 매뉴얼 · 문서화" loading="lazy"></div><p class="cap">카페 근무 매뉴얼 · 문서화</p></div>
+        </div>
+      </div>
+
+      <!-- P4 -->
+      <div class="pane" role="tabpanel">
+        <div class="p-head">
+          <div><h2 class="display">Web Page</h2><div class="sub">Lovable AI 기반 뷰티 추천 웹페이지 기획·제작</div></div>
+          <div>
+            <div class="tags"><span class="tag">서비스 기획</span><span class="tag">노코드 웹</span><span class="tag">Lovable AI</span></div>
+            <p class="desc">소비자의 취향과 ‘추구미’에 맞춰 메이크업 제품과 향수를 탐색할 수 있도록 추천형 웹 경험을 기획하고, Lovable AI로 노코드 웹페이지 2종을 구현했습니다. 소비자 관점에서 제품을 직관적으로 탐색할 수 있는 화면으로 구성했습니다.</p>
+            <p class="meta"><b>기간</b>2026　<b>역할</b>서비스 아이디어 기획 · 노코드 웹페이지 구현</p>
+            <div class="links"><a class="lnk" href="https://angel-glow-muse.lovable.app" target="_blank" rel="noopener">추구미 알아보기 <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a><a class="lnk" href="https://angel-scent-palette.lovable.app" target="_blank" rel="noopener">추구미 찾아보기 <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a></div>
+          </div>
+        </div>
+        <style>
+          .wph{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px;justify-items:center;background:#fff;border:1px solid var(--line);border-radius:12px;padding:36px 20px 30px}
+          .ph{width:min(310px,100%);text-align:center}
+          .ph-frame{position:relative;padding:10px;border-radius:44px;background:#161314;box-shadow:0 24px 48px -22px rgba(120,60,80,.42)}
+          .ph-frame::before{content:"";position:absolute;top:17px;left:50%;transform:translateX(-50%);width:82px;height:22px;border-radius:12px;background:#161314;z-index:2;pointer-events:none}
+          .ph-scr{height:600px;border-radius:34px;overflow-y:auto;overscroll-behavior:contain;background:#FFF8F5;scrollbar-width:none;padding-top:36px}
+          .ph-scr::-webkit-scrollbar{display:none}
+          .ph-scr img{display:block;width:100%;height:auto}
+          .ph h4{display:flex;justify-content:center;align-items:baseline;gap:8px;margin-top:18px;font-size:15px;font-weight:700}
+          .ph h4 b{font-family:var(--display);font-weight:400;font-size:24px;color:var(--rose)}
+          .ph p{font-size:13px;color:var(--ink-2);margin-top:4px}
+          .ph .dots{justify-content:center}
+          .ph-frame[data-href]{cursor:pointer;transition:transform .2s}
+          .ph-frame[data-href]:hover{transform:translateY(-4px)}
+          .ph-go{position:absolute;left:50%;bottom:24px;transform:translateX(-50%);z-index:3;background:rgba(22,19,20,.82);color:#fff;font-size:12px;font-weight:700;padding:7px 14px;border-radius:999px;white-space:nowrap;opacity:0;transition:opacity .2s;pointer-events:none}
+          .ph-frame:hover .ph-go{opacity:1}
+          @media (hover:none){.ph-go{opacity:1}}
+          .wph-hint{grid-column:1/-1;font-size:12.5px;color:var(--ink-3);text-align:center}
+          @media (max-width:720px){.wph{grid-template-columns:1fr;gap:36px;padding:26px 14px}.ph-scr{height:540px}}
+        </style>
+        <div class="wph">
+          <div class="ph">
+            <div class="ph-frame" data-href="https://angel-glow-muse.lovable.app"><span class="ph-go">사이트 열기 ↗</span><div class="ph-scr" tabindex="0" role="link" aria-label="추구미 인터뷰 화면, 스크롤해서 볼 수 있고 누르면 사이트가 열려요"><img src="images/web_phone_glow.webp" alt="추구미 인터뷰 화면 전체" loading="lazy"></div></div>
+            <h4><b>01</b>추구미 인터뷰</h4>
+            <p>질문에 답하며 내 취향을 찾아가는 추천 흐름</p>
+            <div class="dots"><i style="background:#ae6e91"></i><i style="background:#c59db0"></i><i style="background:#f4e2db"></i></div>
+          </div>
+          <div class="ph">
+            <div class="ph-frame" data-href="https://angel-scent-palette.lovable.app"><span class="ph-go">사이트 열기 ↗</span><div class="ph-scr" tabindex="0" role="link" aria-label="추구미 향수 추천 화면, 스크롤해서 볼 수 있고 누르면 사이트가 열려요"><img src="images/web_phone_scent.webp" alt="추구미 향수 추천 메인 화면 전체" loading="lazy"></div></div>
+            <h4><b>02</b>추구미 향수 추천</h4>
+            <p>추구미에 맞는 향수를 온보딩 질문으로 추천</p>
+            <div class="dots"><i style="background:#fee6d9"></i><i style="background:#e5a1a1"></i><i style="background:#caa4a2"></i></div>
+          </div>
+          <p class="wph-hint">핸드폰 화면 안에서 스크롤해 보고, 누르면 실제 사이트로 이동해요</p>
+        </div>
+      </div>
+
+      <!-- P5 AI BRAND -->
+      <div class="pane" role="tabpanel">
+        <div class="p-head">
+          <div><h2 class="display">AI Brand</h2><div class="sub">상상을 이미지로 구체화하다 · 가상 뷰티 브랜드·제품 기획</div></div>
+          <div>
+            <div class="tags"><span class="tag">BM 기획</span><span class="tag">제품 콘셉트</span><span class="tag">AI 비주얼</span><span class="tag">Higgsfield·ChatGPT</span></div>
+            <p class="desc">일상 속 불편과 고객의 사용 상황을 제품 아이디어로 발전시킨 개인 프로젝트 및 교육과정 팀 프로젝트입니다. 타깃·페르소나 설정부터 시장·경쟁 제품 비교, 제품 USP와 제형 구체화, 원료·광고 표현 검토, AI 제품컷과 패키지 시안 제작까지 진행해 가상 뷰티 브랜드 1종과 제품 콘셉트 4종을 기획했습니다.</p>
+            <p class="meta"><b>기간</b>2026.10 – 2026.12　<b>역할</b>브랜드·제품 콘셉트 기획 · BM 분석 · AI 이미지 제작 · 콘텐츠 활용안 기획</p>
+          </div>
+        </div>
+        <div class="results top">
+          <div class="res"><b>1종</b>가상 뷰티 브랜드</div>
+          <div class="res"><b>4종</b>제품 콘셉트</div>
+          <div class="res"><b>12종</b>로고 시안 중 최종 워드마크 1종</div>
+          <div class="res"><b>2건</b>가상 신제품 기획안</div>
+          <div class="res"><b>2종</b>발표 장표</div>
+        </div>
+        <div class="works">
+          <div class="box-title"><h3>PROJECTS &amp; WORK</h3><small>2026.10 — 2026.12</small></div>
+          <div class="works-cols">
+            <div>
+              <div class="wc-head"><b>01</b><span>WITHOUT · 개인 · 단독</span></div>
+              <div class="wc-item"><strong>사용 장면으로 타깃 정의</strong><p>‘바쁜 아침 출근 준비’, ‘점심 후 수정 화장’ 등 20대 초중반 사회초년생의 구체적 장면</p></div>
+              <div class="wc-item"><strong>브랜드 · 제품 2종</strong><p>브랜드명·슬로건·로고·콘셉트를 하나의 메시지로 연결, 컨투어 스틱·듀얼 립 스틱 기획</p></div>
+              <div class="wc-item"><strong>AI 비주얼 V1–V3</strong><p>사양서 정리 → 레퍼런스 기반 프롬프트 설계 → 생성 결과 반복 수정</p></div>
+            </div>
+            <div>
+              <div class="wc-head"><b>02</b><span>RE-LAYER · BM·제품기획</span></div>
+              <div class="wc-item"><strong>탄력보습 크림 콘셉트</strong><p>30–45세 민감 피부 고객의 탄력 관리 니즈 · 펩타이드·세라마이드·아데노신 조합</p></div>
+              <div class="wc-item"><strong>경쟁 제품 3종 비교</strong><p>Medik8 · The Ordinary · 코스알엑스 비교, Medik8을 주요 벤치마크로 선정</p></div>
+              <div class="wc-item"><strong>원료 · 표현 리스크 검토</strong><p>인체 유래 원료 사용 불가 확인, 오인 소지가 있는 광고 표현 제외</p></div>
+            </div>
+            <div>
+              <div class="wc-head"><b>03</b><span>PURE-ZERO · BM·제품기획</span></div>
+              <div class="wc-item"><strong>쿨링 프렙밤 콘셉트</strong><p>‘수분 프렙은 금방 건조, 크림은 무겁다’는 28세 사무직 페르소나에서 출발한 젤 밤 하이브리드</p></div>
+              <div class="wc-item"><strong>경쟁 제품 3종 비교</strong><p>빌리프 · 믹순 · 메이블린 비교, 60mL·29,000원 기획안</p></div>
+              <div class="wc-item"><strong>사용성 검증 항목</strong><p>피부 온도 · 보습 지속 · 끈적임 등 검증 항목 정리</p></div>
+            </div>
+          </div>
+        </div>
+        <div class="row-title sec"><b>+</b><span>브랜드 · 제품 비주얼</span><small>AI 제품컷 · 패키지 시안</small></div>
+        <div class="brands" data-gallery>
+          <div class="brand">
+            <div class="b-head"><b>01</b><h4>WITHOUT</h4></div><small>나만의 메이크업 브랜드 · 2026.11.30 – 12.01</small>
+            <div class="b-vis"><div class="deck">
+              <div class="img"><img src="images/ai_w_contour.jpg" alt="WITHOUT 컨투어 스틱" loading="lazy"></div>
+              <div class="img"><img src="images/ai_w_textures.jpg" alt="WITHOUT 듀얼 립 스틱 제형 비교" loading="lazy"></div>
+              <div class="img"><img src="images/ai_w_lineup.jpg" alt="WITHOUT 듀얼 립 스틱 4컬러 라인업" loading="lazy"></div>
+            </div></div>
+            <p class="hint">마우스를 올리면 다음 장으로 넘어가요</p>
+            <p>사회초년생의 출근 준비·수정 화장 장면에서 출발한 컨투어 스틱과 듀얼 립 스틱. 사양서 → 프롬프트 설계 → 반복 수정으로 V1–V3 비주얼을 만들었습니다.</p>
+          </div>
+          <div class="brand">
+            <div class="b-head"><b>02</b><h4>RE-LAYER</h4></div><small>탄력보습 크림 · 30–45세 민감 피부</small>
+            <div class="b-vis"><div class="img"><img src="images/ai_relayer.jpg" alt="RE-LAYER 탄력보습 크림 AI 제품컷" loading="lazy"></div></div>
+            <p>스킵케어 흐름에 맞춘 펩타이드·세라마이드·아데노신 조합. 주사 대체·무자극 보장처럼 오인 소지가 있는 표현은 뺐습니다.</p>
+          </div>
+          <div class="brand">
+            <div class="b-head"><b>03</b><h4>PURE-ZERO</h4></div><small>쿨링 프렙밤 · 28세 사무직 페르소나</small>
+            <div class="b-vis"><div class="img fit"><img src="images/ai_purezero.jpg" alt="PURE-ZERO 쿨링 프렙밤 AI 제품컷" loading="lazy"></div></div>
+            <p>수분 프렙의 빠른 건조와 크림의 무거움 사이를 메우는 젤 밤 하이브리드. 제형·원료 근거와 함께 USP와 패키지 방향을 구체화했습니다.</p>
+          </div>
+        </div>
+        <div class="tl ins">
+          <div class="box-title"><h3>INSIGHT</h3><small>고객 불편 → 타깃 → 경쟁 비교 → 콘셉트·근거 → 표현 원칙</small></div>
+          <div class="tl-row"><b>아이디어 발굴</b><span>일상 속 불편과 고객의 구체적인 사용 장면을 제품·콘텐츠 아이디어로 전환</span></div>
+          <div class="tl-row"><b>BM·제품 기획</b><span>타깃, 페르소나, 경쟁 제품, USP, 제형 및 원료 근거를 연결해 제품 콘셉트 구체화</span></div>
+          <div class="tl-row"><b>실행력</b><span>기획안에서 멈추지 않고 로고·패키지·제품 이미지와 발표 자료까지 제작</span></div>
+          <div class="tl-row"><b>AI 활용</b><span>제품 사양과 레퍼런스로 프롬프트를 설계하고, 생성 결과의 형태·색상·디테일을 검토·수정</span></div>
+          <div class="tl-row"><b>콘텐츠 확장</b><span>숏폼 비포·애프터, 출근 준비 GRWM, 30초 립 수정 등 사용 장면 기반 콘텐츠 기획</span></div>
+        </div>
+        <p class="quote">AI 이미지의 완성도는 프롬프트 자체보다 무엇을 유지하고 무엇을 바꿀지 결정하는 기획력에서 시작된다는 점을 배웠습니다.</p>
+        <p class="note">※ WITHOUT, RE-LAYER, PURE-ZERO는 실제 출시·판매 제품이 아닌 가상 브랜드 및 제품 콘셉트 프로젝트입니다. 제품컷과 패키지는 AI로 제작한 시안이며, 시제품·소비자 검증 및 판매 성과는 포함하지 않습니다. RE-LAYER·PURE-ZERO의 사용성 검증은 계획 수립 단계입니다.</p>
+      </div>
+
+      <!-- CONTENTS -->
+      <div class="pane" role="tabpanel">
+        <div class="p-head">
+          <div><h2 class="display">Contents</h2><div class="sub">AI·디자인 도구로 만든 콘텐츠 모음</div></div>
+          <div>
+            <div class="tags"><span class="tag">카드뉴스</span><span class="tag">캐러셀</span><span class="tag">AI 이미지</span></div>
+            <p class="desc">AI와 디자인·편집 도구를 활용해 브랜드 SNS 콘텐츠와 광고 콘텐츠 50건을 제작했습니다. 옆으로 넘기며 브랜드 콘텐츠와 개인 계정 콘텐츠를 확인해 보세요.</p>
+          </div>
+        </div>
+        <div class="row-title"><b>01</b><span>브랜드 콘텐츠</span><small>라파앤코 · 카드뉴스 · 광고 · AI 이미지</small></div>
+        <div class="slider marquee" data-gallery>
+          <div class="img"><img src="images/rp_rev1.jpg" alt="실제 후기 기반 캐러셀" loading="lazy"></div>
+          <div class="img"><img src="images/rp_ai03.jpg" alt="Higgsfield 나노바나나 AI 활용 이미지" loading="lazy"></div>
+          <div class="img"><img src="images/rp_ad_magnifier.jpg" alt="메타 광고 소재" loading="lazy"></div>
+          <div class="img"><img src="images/rp_msg2.jpg" alt="브랜드 메시지 카드뉴스" loading="lazy"></div>
+          <div class="img"><img src="images/rp_ing1.jpg" alt="성분 이야기 카드뉴스" loading="lazy"></div>
+          <div class="img"><img src="images/rp_lab1.jpg" alt="임상시험 리포트 카드뉴스" loading="lazy"></div>
+          <div class="img"><img src="images/rp_ba1.jpg" alt="비포·애프터 광고 소재" loading="lazy"></div>
+          <div class="img"><img src="images/rp_ai01.jpg" alt="AI 모델 이미지" loading="lazy"></div>
+          <div class="img"><img src="images/rp_gift3.jpg" alt="선물 스토리 광고" loading="lazy"></div>
+          <div class="img"><img src="images/ai_w_lineup.jpg" alt="WITHOUT 듀얼 립 스틱 AI 비주얼" loading="lazy"></div>
+        </div>
+        <div class="row-title"><b>02</b><span>개인 계정 콘텐츠</span><small>릴스 · 협찬 · 카페 홍보물</small></div>
+        <div class="slider marquee" data-gallery>
+          <div class="img top"><img src="images/rl_poster2.jpg" alt="뷰티 계정 릴스" loading="lazy"></div>
+          <div class="img top"><img src="images/rl_poster4.jpg" alt="정보 공유형 릴스" loading="lazy"></div>
+          <div class="img"><img src="images/ig1.jpg" alt="립 제품 협찬 콘텐츠" loading="lazy"></div>
+          <div class="img"><img src="images/ig2.jpg" alt="아이라이너 협찬 콘텐츠" loading="lazy"></div>
+          <div class="img"><img src="images/ig3.jpg" alt="마스카라 협찬 콘텐츠" loading="lazy"></div>
+          <div class="img top"><img src="images/rl_poster5.jpg" alt="콜라보 굿즈 릴스" loading="lazy"></div>
+          <div class="img"><img src="images/cafe_donut.jpg" alt="크림도넛 AI 홍보물" loading="lazy"></div>
+          <div class="img"><img src="images/cafe_castella.jpg" alt="생크림 카스테라 AI 홍보물" loading="lazy"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="wrap">
+    <h2 class="display">About Me</h2>
+
+    <div class="a-card a-profile">
+      <div class="photo"><img src="images/profile2.jpg" alt="이채연 프로필 사진"></div>
+      <div>
+        <h3>이채연<small>Lee Chaeyeon · Content Marketer</small></h3>
+        <p>고객이 이미 하고 있는 행동을 먼저 보고, 그 순간에 맞는 콘텐츠를 빠르게 내놓습니다. 인스타그램 뷰티 계정 운영과 브랜드 협찬 콘텐츠 15건, 릴스 최대 조회수 25만 회·보내기 1.1만 회를 기록했고, 고객 구매 패턴 기반 신메뉴 기획으로 일매출을 최대 60% 끌어올렸습니다. AI와 디자인·편집 도구로 브랜드 SNS·광고 콘텐츠 50건을 제작했습니다.</p>
+        <div class="contact-mini"><a href="mailto:nyang2archive@gmail.com">nyang2archive@gmail.com</a></div>
+      </div>
+    </div>
+
+    <div class="a-card strengths">
+      <h4>STRENGTHS</h4>
+      <div class="st-row">
+        <div class="st"><b>01</b><h5>트렌드 캐치력</h5><small>변화를 빠르게 발견하는 관찰력</small><p>뷰티 신제품, 메이크업 트렌드, SNS 숏폼 콘텐츠의 흐름을 빠르게 파악하고 브랜드에 활용할 만한 콘텐츠 소재와 기획 아이디어를 발굴</p></div>
+        <div class="st"><b>02</b><h5>아이디어 발상력</h5><small>트렌드를 새로운 콘텐츠로 연결하는 기획력</small><p>다양한 관점에서 아이디어를 제안하고, 유행하는 포맷을 그대로 따라 하기보다 브랜드와 타깃에 맞는 콘텐츠 콘셉트로 발전</p></div>
+        <div class="st"><b>03</b><h5>비주얼 감각</h5><small>시선을 사로잡는 콘텐츠 구현력</small><p>색감과 이미지의 조화를 고려해 콘텐츠의 완성도를 높이고, 시각적 요소를 세밀하게 수정해 브랜드의 매력과 제품의 핵심 특징을 효과적으로 전달</p></div>
+        <div class="st"><b>04</b><h5>실행력과 몰입도</h5><small>아이디어를 결과물로 완성하는 추진력</small><p>새로운 시도를 주저하지 않고 기획부터 제작·수정·발행까지 주도적으로 진행하며, 원하는 결과가 나올 때까지 집요하게 개선</p></div>
+        <div class="st"><b>05</b><h5>소통과 유연성</h5><small>피드백을 성장과 협업의 기회로 전환</small><p>적극적으로 의견을 나누고 피드백을 빠르게 반영하며, 다양한 사람과의 협업 속에서 분위기를 긍정적으로 이끌고 문제 해결 방안을 함께 찾음</p></div>
+      </div>
+    </div>
+
+    <div class="a-card core">
+      <h4>CORE COMPETENCIES · 핵심역량</h4>
+      <div class="core-grid">
+        <div class="cc"><div class="cc-h"><b>01</b><h5>트렌드를 빠르게 포착해 바로 만드는 실행력</h5></div><ul><li>화제성 있는 캐릭터와 음원을 조합해 직접 음원 챌린지를 만들었고, 10초 릴스가 조회 24만 회, 보내기 1.1만 회, 저장 1천 회를 기록함</li><li>화제가 된 캐릭터 굿즈 재고 현황을 바로 다룬 릴스로 하루 만에 조회 1.2만 회, 공유 167회를 기록함</li><li>카페에서 트렌드 디저트를 신메뉴로 들여 약 30일 동안 500개를 팔아 매출 375만 원을 기록함</li></ul></div>
+        <div class="cc"><div class="cc-h"><b>02</b><h5>데이터로 콘텐츠를 분석하고 개선하는 힘</h5></div><ul><li>게시물 15건의 조회·좋아요·공유·저장을 비교해, 트렌드형은 확산(보내기), 정보형은 저장으로 역할을 나눈 운영 기준을 세움</li><li>릴스 평균 시청 시간을 분석함: 10초 트렌드형은 평균 6.11초로 60% 이상 시청됐고, 41초 정보형은 평균 13.63초를 머묾</li><li>앰플 검색어 39,798개를 6,951개로 정제하고, 고민별·성분별로 콘텐츠 주제의 우선순위를 정함</li></ul></div>
+        <div class="cc"><div class="cc-h"><b>03</b><h5>고객의 고민을 브랜드 메시지로 바꾸는 기획력</h5></div><ul><li>라파앤코 후기 182건을 분석해 선물 구매 37.4%를 발견하고, 구매자(선물러)와 사용자(당사자)를 나눠 메시지를 설계함</li><li>고객이 구매 전에 멈추는 질문(“치료 중에 써도 괜찮을까?”)에 먼저 답하는 FAQ 카드뉴스 7편을 기획함</li><li>14개 브랜드의 협찬 콘텐츠 약 15건에서 제품의 핵심 소구점을 실제 사용 후기와 활용 팁으로 바꿔 전달함</li></ul></div>
+        <div class="cc"><div class="cc-h"><b>04</b><h5>AI를 활용해 기획부터 게시까지 혼자 해내는 제작력</h5></div><ul><li>디자인 예산 0원 상황에서 생성형 AI로 포스터와 안내물을 직접 만들었고, 일매출이 약 50만 원에서 70~80만 원으로 오르는 데 기여함</li><li>라파앤코에서 Higgsfield와 Claude로 카드뉴스·캐러셀 18건, 릴스 3건, 메타 광고 소재를 만들었고, 일부는 공식 계정에 실제로 게시됨</li><li>Lovable AI로 추구미 기반 뷰티 추천 웹페이지 2종을 코딩 없이 기획하고 구현함</li></ul></div>
+      </div>
+    </div>
+
+    <div class="a-grid">
+      <div class="a-side">
+        <div class="a-card a-box">
+          <h4>SKILLS</h4>
+          <div class="skill-g"><small>콘텐츠 기획·운영</small><div class="chips"><span>SNS 채널 운영</span><span>콘텐츠 주제 기획</span><span>카드뉴스</span><span>릴스 기획·촬영·편집</span></div></div>
+          <div class="skill-g"><small>AI·디자인 제작</small><div class="tools"><figure><img src="images/tools/claude.webp" alt="Claude 아이콘" loading="lazy"><figcaption>Claude</figcaption></figure><figure><img src="images/tools/higgsfield.webp" alt="Higgsfield 아이콘" loading="lazy"><figcaption>Higgsfield</figcaption></figure><figure><img src="images/tools/chatgpt.webp" alt="ChatGPT 아이콘" loading="lazy"><figcaption>ChatGPT</figcaption></figure><figure><img src="images/tools/gemini.webp" alt="Gemini 아이콘" loading="lazy"><figcaption>Gemini</figcaption></figure><figure><img src="images/tools/canva.webp" alt="Canva 아이콘" loading="lazy"><figcaption>Canva</figcaption></figure><figure><img src="images/tools/lovable.webp" alt="Lovable AI 아이콘" loading="lazy"><figcaption>Lovable AI</figcaption></figure><figure><img src="images/tools/miricanvas.webp" alt="미리캔버스 아이콘" loading="lazy"><figcaption>미리캔버스</figcaption></figure></div></div>
+          <div class="skill-g"><small>데이터·리서치</small><div class="tools"><figure><img src="images/tools/excel.webp" alt="Excel 아이콘" loading="lazy"><figcaption>Excel</figcaption></figure><figure><img src="images/tools/blackkiwi.webp" alt="Blackkiwi 아이콘" loading="lazy"><figcaption>Blackkiwi</figcaption></figure><figure><img src="images/tools/listeningmind.webp" alt="ListeningMind 아이콘" loading="lazy"><figcaption>ListeningMind</figcaption></figure></div></div>
+          <div class="skill-g"><small>영상·문서 제작</small><div class="tools"><figure><img src="images/tools/capcut.webp" alt="CapCut 아이콘" loading="lazy"><figcaption>CapCut</figcaption></figure><figure><img src="images/tools/vllo.webp" alt="VLLO 아이콘" loading="lazy"><figcaption>VLLO</figcaption></figure><figure><img src="images/tools/edits.webp" alt="Edits 아이콘" loading="lazy"><figcaption>Edits</figcaption></figure><figure><img src="images/tools/powerpoint.webp" alt="PowerPoint 아이콘" loading="lazy"><figcaption>PowerPoint</figcaption></figure><figure><img src="images/tools/notion.webp" alt="Notion 아이콘" loading="lazy"><figcaption>Notion</figcaption></figure></div></div>
+        </div>
+        <div class="a-card a-box">
+          <h4>EDUCATION</h4>
+          <div class="private">🔒 비공개</div></div>
+        </div>
+      </div>
+
+      <div>
+        <div class="a-card career">
+          <div class="item">
+            <div>
+              <h5>라파앤코 기업 프로젝트</h5>
+              <div class="private">🔒 비공개</div>
+            </div>
+          </div>
+          <div class="item">
+            <div>
+              <h5>가상 뷰티 브랜드 · 제품 기획</h5>
+              <div class="private">🔒 비공개</div>
+            </div>
+          </div>
+          <div class="item">
+            <div>
+              <h5>씨젠의료재단 사내카페</h5>
+              <div class="private">🔒 비공개</div>
+            </div>
+          </div>
+          <div class="item">
+            <div>
+              <h5>개인 인스타그램 뷰티 계정</h5>
+              <div class="private">🔒 비공개</div>
+            </div>
+          </div>
+          <div class="item">
+            <div>
+              <h5>이디야커피</h5>
+              <div class="private">🔒 비공개</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="a-card letters" id="letters">
+          <details class="letter">
+            <summary><span class="q">Q1</span><span class="t"><small>지원 동기 및 입사 포부</small><b>[고객 관찰력] 매장에선 일매출 최대 60%, SNS에선 조회 25만·보내기 1.1만 — 고객이 멈추는 순간을 뷰티 콘텐츠로 만들겠습니다</b></span><span class="pm">+</span></summary>
+            <div class="body"><div class="private">🔒 비공개</div></div>
+          </details>
+          <details class="letter">
+            <summary><span class="q">Q2</span><span class="t"><small>성과를 낸 경험</small><b>[트렌드 실행력] 화제가 가장 뜨거운 시점에 올린 10초 릴스 1편, 조회 25만·보내기 1.1만 회</b></span><span class="pm">+</span></summary>
+            <div class="body"><div class="private">🔒 비공개</div></div>
+          </details>
+          <details class="letter">
+            <summary><span class="q">Q3</span><span class="t"><small>갈등을 해결한 경험</small><b>[조율·문제해결력] 직원 6명의 제각각이던 업무 방식, 문서 4종으로 하나의 기준을 만들었습니다</b></span><span class="pm">+</span></summary>
+            <div class="body"><div class="private">🔒 비공개</div></div>
+          </details>
+          <details class="letter">
+            <summary><span class="q">Q4</span><span class="t"><small>성격의 단점과 극복</small><b>[데이터로 판단하는 습관] 호불호가 강한 성격, 게시물 15건의 반응을 비교하며 '내 취향' 대신 '고객 반응'으로 판단합니다</b></span><span class="pm">+</span></summary>
+            <div class="body"><div class="private">🔒 비공개</div></div>
+          </details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2 class="display">Contact</h2>
+    <p class="msg">트렌드를 콘텐츠로, 함께 연결하고 싶습니다.</p>
+    <div class="c-list">
+      <a href="mailto:nyang2archive@gmail.com">✉ nyang2archive@gmail.com</a>
+      <a href="https://www.instagram.com/chaenyzzi/reels/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg> @chaenyzzi</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PLATFORM ===== -->
+<section class="platform" id="platform">
+  <div class="wrap">
+    <div class="pf-head">
+      <div>
+        <span class="pf-badge"><i></i>NOW BUILDING</span>
+        <h2 class="display">Platform</h2>
+        <p class="pf-lead"><strong>AI 기반 뷰티 브랜드 마케팅 통합 플랫폼</strong><br>시장 조사부터 콘텐츠 기획 · 제작 · 일정 관리까지,<br>뷰티 브랜드 마케팅팀의 업무를 한곳에서 관리하는 플랫폼을 만들고 있어요.</p>
+      </div>
+      <div class="pf-cta">
+        <a class="pf-btn" id="pf-enter" aria-disabled="true" role="link">플랫폼 들어가기 <span>→</span></a>
+        <small id="pf-note">오픈 준비 중이에요 · COMING SOON</small>
+      </div>
+    </div>
+
+    <div class="pf-window" aria-label="플랫폼 미리보기">
+      <div class="pf-bar"><span></span><span></span><span></span><em>AI Beauty Marketing Platform · Preview</em></div>
+      <div class="pf-ribbon">PREVIEW</div>
+      <div class="pf-app">
+        <nav class="pf-side" aria-label="플랫폼 메뉴">
+          <b>MENU</b>
+          <button type="button" class="on">📊 Dashboard</button>
+          <button type="button">🔎 Market Intelligence</button>
+          <button type="button">🗓️ Marketing Calendar</button>
+          <button type="button">📥 Topic Inbox</button>
+          <button type="button">✨ Content Studio</button>
+          <button type="button">✅ Approval &amp; Production</button>
+          <button type="button">💗 Brand Workspace</button>
+        </nav>
+        <div class="pf-main" id="pf-main" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <ol class="pf-flow">
+      <li>시장 정보 자동 수집<small>트렌드 · 뉴스 · 경쟁사 · 소비자 관심사</small></li>
+      <li>마케팅 소재 선정<small>브랜드에 맞는 소재 채택</small></li>
+      <li>AI 콘텐츠 기획<small>캐러셀 · 릴스 · 블로그 기획안</small></li>
+      <li>팀 검토 및 승인<small>수정 · 협업 · 최종 승인</small></li>
+      <li>디자인 · 영상 제작<small>Figma · CapCut 연동</small></li>
+      <li>발행 · 일정 관리<small>콘텐츠 발행과 일정 통합</small></li>
+    </ol>
+
+    <div class="pf-for"><b>FOR</b><span>콘텐츠 마케터</span><span>브랜드 · 디지털 마케터</span><span>SNS 채널 운영자</span><span>콘텐츠 기획자 · 디자이너</span><span>소규모 브랜드 마케팅팀</span></div>
+
+    <footer><span>© 2026 LEE CHAEYEON · Beauty Content Marketer</span><a href="#top" style="text-decoration:none">TOP ↑</a></footer>
+  </div>
+</section>
+<script>
+(()=>{
+  // 플랫폼이 열리면 여기에 주소만 넣으면 버튼이 바로 연결돼요.
+  const PLATFORM_URL='';
+  const sk=(n,w)=>Array.from({length:n},(_,i)=>'<i class="sk '+(w[i]||'')+'"></i>').join('');
+  const card=(t,body)=>'<div class="mk-card"><small>'+t+'</small>'+body+'</div>';
+  const V=[
+    {t:'Dashboard',p:'브랜드의 전체 마케팅 현황을 <mark>한눈에</mark> 확인해요. 주요 이슈, 진행 중인 콘텐츠, 캠페인과 업무 현황을 한 화면에 모아 보여줘요.',
+     m:'<div class="mk-row" style="grid-template-columns:repeat(3,1fr)">'+card('오늘의 이슈',sk(3,['w8','w6','w4']))+card('진행 중인 콘텐츠',sk(3,['w6','w8','w4']))+card('캠페인 현황','<div class="mk-bars"><i style="height:40%"></i><i style="height:65%"></i><i style="height:50%"></i><i style="height:85%"></i><i style="height:70%"></i></div>')+'</div>'},
+    {t:'Market Intelligence',p:'뷰티 뉴스, 신제품, 셀럽 메이크업, SNS 트렌드, 검색 키워드, 경쟁 브랜드 동향까지 마케팅에 필요한 시장 정보를 <mark>자동으로 수집</mark>해요.',
+     m:'<div class="mk-row">'+['뷰티 뉴스','SNS 트렌드','경쟁 브랜드'].map((c,i)=>card('<span class="mk-chip">'+c+'</span>',sk(2,[i%2?'w6':'w8','w4']))).join('')+'</div>'},
+    {t:'Marketing Calendar',p:'올리브영 세일과 기획전, 커머스 프로모션, 브랜드 행사, 시즌 일정과 월간 콘텐츠 발행 계획을 <mark>한 캘린더</mark>에서 관리해요.',
+     m:'<div class="mk-cal">'+Array.from({length:28},(_,i)=>'<span class="'+([3,4,5,6].includes(i)?'ev':[12,19,24].includes(i)?'ev2':'')+'">'+(i+1)+'</span>').join('')+'</div><div style="margin-top:10px"><span class="mk-chip">커머스 행사</span><span class="mk-chip hold">콘텐츠 발행</span></div>'},
+    {t:'Topic Inbox',p:'자동 수집된 정보 중 실제 마케팅에 쓸 소재를 골라요. 팀원들이 소재를 검토하고 <mark>채택하거나 보류</mark>할 수 있어요.',
+     m:'<div class="mk-row" style="grid-template-columns:repeat(3,1fr)">'+[['ok','채택'],['hold','보류'],['','검토 중']].map(([c,l])=>card('<span class="mk-chip '+c+'">'+l+'</span>',sk(3,['w8','w6','w4']))).join('')+'</div>'},
+    {t:'Content Studio',p:'채택한 소재로 AI가 인스타그램 캐러셀, 릴스, 블로그 아이디어와 <mark>카피 · 구성 · 제작 방향</mark>을 만들어 줘요.',
+     m:'<div class="mk-frames"><span>1</span><span>2</span><span>3</span><span class="reel">REELS</span></div><div style="margin-top:12px">'+sk(2,['w8','w6'])+'</div>'},
+    {t:'Approval & Production',p:'기획안을 팀원들과 공유하고 <mark>검토 · 승인</mark>해요. 승인된 기획은 Figma, CapCut 같은 디자인 · 영상 제작 도구로 이어지는 게 목표예요.',
+     m:'<div class="mk-row" style="grid-template-columns:repeat(3,1fr)">'+[['','기획'],['hold','검토'],['ok','승인 → 제작']].map(([c,l])=>card('<span class="mk-chip '+c+'">'+l+'</span>',sk(2,['w8','w6'])+'<div style="height:8px"></div>'+sk(2,['w6','w4']))).join('')+'</div>'},
+    {t:'Brand Workspace',p:'브랜드 철학, 타깃 고객, 제품 정보, 경쟁사, 디자인 가이드, 브랜드 말투를 저장해 <mark>AI가 브랜드답게 기획</mark>하도록 도와요.',
+     m:'<div class="mk-row" style="grid-template-columns:1fr 1fr">'+card('디자인 가이드','<div class="mk-sw"><i style="background:#161314"></i><i style="background:#B04A6A"></i><i style="background:#EFC3D0"></i><i style="background:#FFF6F8;border:1px solid #EDE3E6"></i></div>')+card('브랜드 말투','<span class="mk-chip">다정한</span><span class="mk-chip">솔직한</span><span class="mk-chip dark">트렌디한</span>')+'</div>'}
+  ];
+  const main=document.getElementById('pf-main'),btns=[...document.querySelectorAll('.pf-side button')];
+  const show=i=>{btns.forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-pressed',k===i)});const v=V[i];
+    main.innerHTML='<div class="pf-view"><span class="pf-num">'+String(i+1).padStart(2,'0')+' / 07</span><h3>'+v.t+'</h3><p>'+v.p+'</p><div class="pf-mock"><div class="pf-cap">예시 화면 · SAMPLE</div>'+v.m+'</div></div>'};
+  btns.forEach((b,i)=>b.addEventListener('click',()=>show(i)));show(0);
+  if(PLATFORM_URL){const a=document.getElementById('pf-enter');a.href=PLATFORM_URL;a.target='_blank';a.rel='noopener';a.removeAttribute('aria-disabled');document.getElementById('pf-note').textContent='새 창에서 열려요'}
+})();
+</script>
+
+<!-- PROPOSAL MODAL -->
+<div class="modal" id="m-rapha" role="dialog" aria-modal="true" aria-label="라파앤코 작업물">
+  <div class="m-box">
+    <div class="m-top"><h3>PROPOSAL<small>라파앤코 · 작업물 전체</small></h3><button class="x" aria-label="닫기">✕</button></div>
+    <div class="m-body">
+      <div class="m-sec">
+        <div class="row-title"><b>01</b><span>카드뉴스 · 캐러셀</span><small>세트를 누르면 한 장씩 넘겨 볼 수 있어요</small></div>
+        <div class="m-sets">
+          <div class="set" data-gallery><div class="img"><img src="images/rp_rev1.jpg" alt="실제 후기 캐러셀 1" loading="lazy"><span class="badge r">8장</span></div><div class="img" hidden><img src="images/rp_rev2.jpg" alt="실제 후기 캐러셀 2" loading="lazy"></div><div class="img" hidden><img src="images/rp_rev3.jpg" alt="실제 후기 캐러셀 3" loading="lazy"></div><div class="img" hidden><img src="images/rp_rev4.jpg" alt="실제 후기 캐러셀 4" loading="lazy"></div><div class="img" hidden><img src="images/rp_rev5.jpg" alt="실제 후기 캐러셀 5" loading="lazy"></div><div class="img" hidden><img src="images/rp_rev6.jpg" alt="실제 후기 캐러셀 6" loading="lazy"></div><div class="img" hidden><img src="images/rp_rev7.jpg" alt="실제 후기 캐러셀 7" loading="lazy"></div><div class="img" hidden><img src="images/rp_rev8.jpg" alt="실제 후기 캐러셀 8" loading="lazy"></div><p class="cap">실제 후기 기반 캐러셀</p></div>
+          <div class="set" data-gallery><div class="img"><img src="images/rp_msg1.jpg" alt="브랜드 메시지 1" loading="lazy"><span class="badge r">9장</span></div><div class="img" hidden><img src="images/rp_msg2.jpg" alt="브랜드 메시지 2" loading="lazy"></div><div class="img" hidden><img src="images/rp_msg3.jpg" alt="브랜드 메시지 3" loading="lazy"></div><div class="img" hidden><img src="images/rp_msg4.jpg" alt="브랜드 메시지 4" loading="lazy"></div><div class="img" hidden><img src="images/rp_msg5.jpg" alt="브랜드 메시지 5" loading="lazy"></div><div class="img" hidden><img src="images/rp_msg6.jpg" alt="브랜드 메시지 6" loading="lazy"></div><div class="img" hidden><img src="images/rp_msg7.jpg" alt="브랜드 메시지 7" loading="lazy"></div><div class="img" hidden><img src="images/rp_msg8.jpg" alt="브랜드 메시지 8" loading="lazy"></div><div class="img" hidden><img src="images/rp_msg9.jpg" alt="브랜드 메시지 9" loading="lazy"></div><p class="cap">브랜드 메시지 카드뉴스</p></div>
+          <div class="set" data-gallery><div class="img"><img src="images/rp_faq1.jpg" alt="무엇이든 물어보세요 1" loading="lazy"><span class="badge r">6장</span></div><div class="img" hidden><img src="images/rp_faq2.jpg" alt="무엇이든 물어보세요 2" loading="lazy"></div><div class="img" hidden><img src="images/rp_faq3.jpg" alt="무엇이든 물어보세요 3" loading="lazy"></div><div class="img" hidden><img src="images/rp_faq4.jpg" alt="무엇이든 물어보세요 4" loading="lazy"></div><div class="img" hidden><img src="images/rp_faq5.jpg" alt="무엇이든 물어보세요 5" loading="lazy"></div><div class="img" hidden><img src="images/rp_faq6.jpg" alt="무엇이든 물어보세요 6" loading="lazy"></div><p class="cap">무엇이든 물어보세요 캐러셀</p></div>
+          <div class="set" data-gallery><div class="img"><img src="images/rp_fqs1.jpg" alt="FAQ 스토리 1" loading="lazy"><span class="badge r">5장</span></div><div class="img" hidden><img src="images/rp_fqs2.jpg" alt="FAQ 스토리 2" loading="lazy"></div><div class="img" hidden><img src="images/rp_fqs3.jpg" alt="FAQ 스토리 3" loading="lazy"></div><div class="img" hidden><img src="images/rp_fqs4.jpg" alt="FAQ 스토리 4" loading="lazy"></div><div class="img" hidden><img src="images/rp_fqs5.jpg" alt="FAQ 스토리 5" loading="lazy"></div><p class="cap">자주 묻는 질문 스토리</p></div>
+          <div class="set" data-gallery><div class="img"><img src="images/rp_ing1.jpg" alt="성분 이야기 1" loading="lazy"><span class="badge r">4장</span></div><div class="img" hidden><img src="images/rp_ing2.jpg" alt="성분 이야기 2" loading="lazy"></div><div class="img" hidden><img src="images/rp_ing3.jpg" alt="성분 이야기 3" loading="lazy"></div><div class="img" hidden><img src="images/rp_ing4.jpg" alt="성분 이야기 4" loading="lazy"></div><p class="cap">성분 이야기 카드뉴스</p></div>
+          <div class="set" data-gallery><div class="img"><img src="images/rp_lab1.jpg" alt="임상시험 리포트 1" loading="lazy"><span class="badge r">4장</span></div><div class="img" hidden><img src="images/rp_lab2.jpg" alt="임상시험 리포트 2" loading="lazy"></div><div class="img" hidden><img src="images/rp_lab3.jpg" alt="임상시험 리포트 3" loading="lazy"></div><div class="img" hidden><img src="images/rp_lab4.jpg" alt="임상시험 리포트 4" loading="lazy"></div><p class="cap">임상시험 리포트 카드뉴스</p></div>
+          <div class="set" data-gallery><div class="img"><img src="images/rp_shop1.jpg" alt="판매처 안내 1" loading="lazy"><span class="badge r">6장</span></div><div class="img" hidden><img src="images/rp_shop2.jpg" alt="판매처 안내 2" loading="lazy"></div><div class="img" hidden><img src="images/rp_shop3.jpg" alt="판매처 안내 3" loading="lazy"></div><div class="img" hidden><img src="images/rp_shop4.jpg" alt="판매처 안내 4" loading="lazy"></div><div class="img" hidden><img src="images/rp_shop5.jpg" alt="판매처 안내 5" loading="lazy"></div><div class="img" hidden><img src="images/rp_shop6.jpg" alt="판매처 안내 6" loading="lazy"></div><p class="cap">오프라인 판매처 안내</p></div>
+          <div class="set" data-gallery><div class="img"><img src="images/rp_gift1.jpg" alt="선물 스토리 광고 1" loading="lazy"><span class="badge r">3장</span></div><div class="img" hidden><img src="images/rp_gift2.jpg" alt="선물 스토리 광고 2" loading="lazy"></div><div class="img" hidden><img src="images/rp_gift3.jpg" alt="선물 스토리 광고 3" loading="lazy"></div><p class="cap">선물 스토리 광고</p></div>
+        </div>
+      </div>
+      <div class="m-sec">
+        <div class="row-title"><b>02</b><span>메타 광고 소재</span><small>비포·애프터 · 성분 · 후기 소구</small></div>
+        <div class="m-g4" data-gallery>
+          <div><div class="img"><img src="images/rp_ad_magnifier.jpg" alt="성분 소구 광고 소재" loading="lazy"></div><p class="cap">성분 소구 광고 소재</p></div>
+          <div><div class="img"><img src="images/rp_ad_v2.jpg" alt="제형 소구 광고 소재" loading="lazy"></div><p class="cap">제형 소구 광고 소재</p></div>
+          <div><div class="img"><img src="images/rp_ba1.jpg" alt="비포·애프터 광고 · 건조한 피부" loading="lazy"></div><p class="cap">비포·애프터 광고 · 건조한 피부</p></div>
+          <div><div class="img"><img src="images/rp_ba2.jpg" alt="비포·애프터 광고 · 무릎 각질" loading="lazy"></div><p class="cap">비포·애프터 광고 · 무릎 각질</p></div>
+          <div><div class="img"><img src="images/rp_ba3.jpg" alt="비포·애프터 광고 · 보습막" loading="lazy"></div><p class="cap">비포·애프터 광고 · 보습막</p></div>
+          <div><div class="img"><img src="images/rp_3care.jpg" alt="예민 피부 3중 보습케어 스토리" loading="lazy"></div><p class="cap">예민 피부 3중 보습케어 스토리</p></div>
+          <div><div class="img"><img src="images/rp_ad_review.jpg" alt="실제 후기 광고 소재" loading="lazy"></div><p class="cap">실제 후기 광고 소재</p></div>
+        </div>
+      </div>
+      <div class="m-sec">
+        <div class="row-title"><b>03</b><span>AI 이미지 · 영상</span><small>Higgsfield · Gemini로 생성한 제품·무드 컷</small></div>
+        <div class="m-g6" data-gallery>
+          <div class="img" title="AI 모델 컷 · 피부"><img src="images/rp_ai01.jpg" alt="AI 모델 컷 · 피부" loading="lazy"></div>
+          <div class="img" title="AI 모델 컷 · 바디"><img src="images/rp_ai02.jpg" alt="AI 모델 컷 · 바디" loading="lazy"></div>
+          <div class="img" title="동행 무드 컷"><img src="images/rp_ai03.jpg" alt="동행 무드 컷" loading="lazy"></div>
+          <div class="img" title="욕실 무드 컷"><img src="images/rp_ai04.jpg" alt="욕실 무드 컷" loading="lazy"></div>
+          <div class="img" title="침실 무드 컷"><img src="images/rp_ai05.jpg" alt="침실 무드 컷" loading="lazy"></div>
+          <div class="img" title="성분 무드 컷 · 차"><img src="images/rp_ai06.jpg" alt="성분 무드 컷 · 차" loading="lazy"></div>
+          <div class="img" title="성분 무드 컷 · 접시"><img src="images/rp_ai07.jpg" alt="성분 무드 컷 · 접시" loading="lazy"></div>
+          <div class="img" title="성분 무드 컷 · 트레이"><img src="images/rp_ai08.jpg" alt="성분 무드 컷 · 트레이" loading="lazy"></div>
+          <div class="img" title="실험실 콘셉트 컷"><img src="images/rp_ai09.jpg" alt="실험실 콘셉트 컷" loading="lazy"></div>
+          <div class="img" title="실험실 콘셉트 제품컷"><img src="images/rp_ai10.jpg" alt="실험실 콘셉트 제품컷" loading="lazy"></div>
+          <div class="img" title="돋보기 콘셉트 컷"><img src="images/rp_ai11.jpg" alt="돋보기 콘셉트 컷" loading="lazy"></div>
+          <div class="img" title="오프라인 판매처 콘셉트 컷"><img src="images/rp_ai12.jpg" alt="오프라인 판매처 콘셉트 컷" loading="lazy"></div>
+          <div class="img" title="배리어 글로우 크림 튜브"><img src="images/rp_ai13.jpg" alt="배리어 글로우 크림 튜브" loading="lazy"></div>
+          <div class="img" title="크리미한 한 방울"><img src="images/rp_ai14.jpg" alt="크리미한 한 방울" loading="lazy"></div>
+          <div class="img" title="코랄 제품컷"><img src="images/rp_ai15.jpg" alt="코랄 제품컷" loading="lazy"></div>
+          <div class="img" title="크림 텍스처 컷"><img src="images/rp_ai16.jpg" alt="크림 텍스처 컷" loading="lazy"></div>
+          <div class="img" title="제형 클로즈업"><img src="images/rp_ai17.jpg" alt="제형 클로즈업" loading="lazy"></div>
+          <div class="img" title="제형 디테일 컷"><img src="images/rp_ai18.jpg" alt="제형 디테일 컷" loading="lazy"></div>
+        </div>
+        <div class="m-vids" style="margin-top:14px">
+          <div class="reel"><div class="img vid"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_cap.mp4" poster="videos/rp_ai_cap.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="뚜껑 열리는 제품 영상"></video></div><h4>뚜껑 열리는 제품 영상</h4><p>AI 이미지로 만든 제품 모션</p></div>
+          <div class="reel"><div class="img vid"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_ing.mp4" poster="videos/rp_ai_ing.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="성분 모션 영상"></video></div><h4>성분 모션 영상</h4><p>성분과 제품을 잇는 AI 영상</p></div>
+        </div>
+      </div>
+      <div class="m-sec">
+        <div class="row-title"><b>04</b><span>상세페이지 리뉴얼</span><small>스크롤해서 전체 흐름을 볼 수 있어요 · 공동 작업</small></div>
+        <div class="dp" data-gallery><div class="img"><img src="images/rp_dp01.jpg" alt="상세페이지 1" loading="lazy"></div><div class="img"><img src="images/rp_dp02.jpg" alt="상세페이지 2" loading="lazy"></div><div class="img"><img src="images/rp_dp03.jpg" alt="상세페이지 3" loading="lazy"></div><div class="img"><img src="images/rp_dp04.jpg" alt="상세페이지 4" loading="lazy"></div><div class="img"><img src="images/rp_dp05.jpg" alt="상세페이지 5" loading="lazy"></div><div class="img"><img src="images/rp_dp06.jpg" alt="상세페이지 6" loading="lazy"></div><div class="img"><img src="images/rp_dp07.jpg" alt="상세페이지 7" loading="lazy"></div><div class="img"><img src="images/rp_dp08.jpg" alt="상세페이지 8" loading="lazy"></div><div class="img"><img src="images/rp_dp09.jpg" alt="상세페이지 9" loading="lazy"></div><div class="img"><img src="images/rp_dp10.jpg" alt="상세페이지 10" loading="lazy"></div><div class="img"><img src="images/rp_dp11.jpg" alt="상세페이지 11" loading="lazy"></div><div class="img"><img src="images/rp_dp12.jpg" alt="상세페이지 12" loading="lazy"></div><div class="img"><img src="images/rp_dp13.jpg" alt="상세페이지 13" loading="lazy"></div><div class="img"><img src="images/rp_dp14.jpg" alt="상세페이지 14" loading="lazy"></div><div class="img"><img src="images/rp_dp15.jpg" alt="상세페이지 15" loading="lazy"></div><div class="img"><img src="images/rp_dp16.jpg" alt="상세페이지 16" loading="lazy"></div><div class="img"><img src="images/rp_dp17.jpg" alt="상세페이지 17" loading="lazy"></div><div class="img"><img src="images/rp_dp18.jpg" alt="상세페이지 18" loading="lazy"></div><div class="img"><img src="images/rp_dp19.jpg" alt="상세페이지 19" loading="lazy"></div></div>
+      </div>
+      <div class="m-sec">
+        <div class="row-title"><b>05</b><span>단상자 · 패키지 · 카카오톡</span><small>타깃의 불편을 보완한 패키지 설계</small></div>
+        <div class="m-g4" data-gallery>
+          <div><div class="img fit"><img src="images/rp_box_board.jpg" alt="단상자 시안 보드" loading="lazy"></div><p class="cap">단상자 시안 보드</p></div>
+          <div><div class="img fit"><img src="images/rp_box_final.jpg" alt="단상자 완성 예시" loading="lazy"></div><p class="cap">단상자 완성 예시</p></div>
+          <div><div class="img"><img src="images/rp_bag.jpg" alt="쇼핑백 패키지 시안" loading="lazy"></div><p class="cap">쇼핑백 패키지 시안</p></div>
+          <div><div class="img fit"><img src="images/rp_kakao1.jpg" alt="카카오톡 채널 메시지 기획" loading="lazy"></div><p class="cap">카카오톡 채널 메시지 기획</p></div>
+        </div>
+        <div class="m-vids" style="margin-top:14px">
+          <div class="reel"><div class="img vid"><span class="badge">PACKAGE</span><video src="videos/rp_box_unfold.mp4" poster="videos/rp_box_unfold.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="단상자 펼침 영상"></video></div><h4>단상자 펼침 영상</h4><p>전개도와 메시지를 보여주는 패키지 모션</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="이미지 크게 보기">
+  <div class="lb-in"><img id="lbImg" alt=""><p id="lbCap"></p></div>
+  <button class="c" aria-label="닫기">✕</button><button class="p" aria-label="이전">‹</button><button class="n" aria-label="다음">›</button>
+</div>
+
+<script>
+  // ----- tabs -----
+  const tabs=[...document.querySelectorAll('.tab')], panes=[...document.querySelectorAll('.pane')];
+  const showTab=i=>{tabs.forEach((t,k)=>{t.classList.toggle('on',k===i);t.setAttribute('aria-selected',k===i)});panes.forEach((p,k)=>p.classList.toggle('on',k===i));tabs[i].scrollIntoView({block:'nearest',inline:'nearest'})};
+  tabs.forEach((t,i)=>t.addEventListener('click',()=>showTab(i)));
+  document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{showTab(+b.dataset.go);document.getElementById('projects').scrollIntoView({behavior:'smooth'})}));
+
+  // ----- nav active -----
+  const navLinks=[...document.querySelectorAll('.hdr nav a')];
+  const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)navLinks.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+  ['top','projects','about','contact','platform'].forEach(id=>spy.observe(document.getElementById(id)));
+
+  // ----- modal -----
+  const openModal=m=>{m.classList.add('open');document.body.style.overflow='hidden'};
+  const closeModal=m=>{m.querySelectorAll('video').forEach(v=>v.pause());m.classList.remove('open');if(!document.querySelector('.modal.open,.lb.open'))document.body.style.overflow=''};
+  document.querySelectorAll('[data-modal]').forEach(b=>b.addEventListener('click',()=>openModal(document.getElementById(b.dataset.modal))));
+  document.querySelectorAll('.modal').forEach(m=>{m.querySelector('.x').onclick=()=>closeModal(m);m.addEventListener('click',e=>{if(e.target===m)closeModal(m)})});
+
+  // ----- number highlight -----
+  const NUM=/\d[\d,.]*(?:\s?~\s?\d[\d,.]*)?\s?(?:만|천)?\s?(?:회|건|개월|개|명|원대|원|%|종|초|년(?:\s\d+개월)?)/g;
+  document.querySelectorAll('.desc, .a-profile p, .career li, .cc li, .letter .body p, .letter .body li').forEach(el=>{
+    const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('a,.hl,strong')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+    const nodes=[];while(w.nextNode())nodes.push(w.currentNode);
+    nodes.forEach(n=>{const t=n.textContent;if(!t.match(NUM))return;const f=document.createDocumentFragment();let last=0;
+      t.replace(NUM,(m,i)=>{f.append(t.slice(last,i));const s=document.createElement('span');s.className='hl';s.textContent=m;f.append(s);last=i+m.length;return m});
+      f.append(t.slice(last));n.replaceWith(f)});
+  });
+
+  // ----- Contents marquee: duplicate the row so it loops seamlessly -----
+  document.querySelectorAll('.slider.marquee').forEach(sl=>{const tr=document.createElement('div');tr.className='mq-track';
+    const items=[...sl.children];items.forEach(n=>tr.append(n));
+    items.forEach(n=>{const c=n.cloneNode(true);c.classList.add('dup');c.setAttribute('aria-hidden','true');c.querySelector('img')._orig=n.querySelector('img');tr.append(c)});
+    tr.style.setProperty('--dur',items.length*5+'s');sl.append(tr)});
+
+  // ----- phone mockups open their site -----
+  document.querySelectorAll('.ph-frame[data-href]').forEach(f=>{const go=()=>window.open(f.dataset.href,'_blank','noopener');
+    f.addEventListener('click',go);f.querySelector('.ph-scr').addEventListener('keydown',e=>{if(e.key==='Enter')go()})});
+
+  // ----- lightbox -----
+  const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg'),lbCap=document.getElementById('lbCap');let group=[],idx=0;
+  const cap=img=>img.closest('.car')?img.alt:(img.closest('div:not(.img)')?.querySelector('.cap')?.textContent||img.closest('.card,.reel')?.querySelector('h4')?.textContent.replace(/^\d+/,'')||img.alt);
+  const show=i=>{idx=(i+group.length)%group.length;const im=group[idx];lbImg.src=im.src;lbImg.alt=im.alt;lbCap.textContent=cap(im)+(group.length>1?`  (${idx+1}/${group.length})`:'');
+    lb.classList.toggle('tall',im.naturalHeight/im.naturalWidth>1.9);lb.scrollTop=0;lb.querySelector('.p').style.display=lb.querySelector('.n').style.display=group.length>1?'':'none'};
+  const canHover=matchMedia('(hover:hover)').matches;
+  document.querySelectorAll('[data-gallery] .img').forEach(box=>{if(!box.querySelector('img'))return;box.addEventListener('click',e=>{
+    if(e.target.closest('.zone'))return;if(box.closest('.deck')&&!canHover)return;
+    const im0=box._cur||box.querySelector('img'),im=im0._orig||im0;group=[...box.closest('[data-gallery]').querySelectorAll('.img:not(.dup) img')];show(group.indexOf(im));lb.classList.add('open');document.body.style.overflow='hidden'})});
+
+  // ----- instagram carousels: hover right edge peeks next, click moves -----
+  document.querySelectorAll('.car').forEach(c=>{const tr=c.querySelector('.track'),ims=[...tr.children],n=ims.length;let i=0,peek=0;
+    const draw=()=>{tr.style.transform=`translateX(${-(i*100+peek*14)}%)`;c.querySelector('.cnt').textContent=`${i+1}/${n}`;c._cur=ims[i];c.classList.toggle('moved',i>0)};
+    const r=c.querySelector('.zone.r'),l=c.querySelector('.zone.l');
+    r.addEventListener('mouseenter',()=>{peek=i<n-1?1:0;draw()});r.addEventListener('mouseleave',()=>{peek=0;draw()});
+    l.addEventListener('mouseenter',()=>{peek=i>0?-1:0;draw()});l.addEventListener('mouseleave',()=>{peek=0;draw()});
+    r.addEventListener('click',e=>{e.stopPropagation();i=(i+1)%n;peek=canHover&&i<n-1?1:0;draw()});
+    l.addEventListener('click',e=>{e.stopPropagation();i=Math.max(0,i-1);peek=0;draw()});draw()});
+
+  // ----- AI brand deck: three stacked cards, hover cycles -----
+  document.querySelectorAll('.deck').forEach(d=>{const order=[...d.querySelectorAll('.img')];let t=null;
+    const draw=()=>order.forEach((c,k)=>{c.dataset.pos=k;if(k===0)d._front=c});const next=()=>{order.push(order.shift());draw()};draw();
+    if(canHover){d.addEventListener('mouseenter',()=>{next();t=setInterval(next,1600)});d.addEventListener('mouseleave',()=>clearInterval(t))}
+    else d.addEventListener('click',next)});
+  const closeLb=()=>{lb.classList.remove('open');if(!document.querySelector('.modal.open'))document.body.style.overflow=''};
+  lb.querySelector('.c').onclick=closeLb;lb.querySelector('.p').onclick=()=>show(idx-1);lb.querySelector('.n').onclick=()=>show(idx+1);
+  lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('lb-in'))closeLb()});
+  addEventListener('keydown',e=>{
+    if(lb.classList.contains('open')){if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1);return}
+    const m=document.querySelector('.modal.open');if(m&&e.key==='Escape')closeModal(m)});
+
+  // ----- reels: one video plays at a time -----
+  const vids=[...document.querySelectorAll('video')];
+  vids.forEach(v=>v.addEventListener('play',()=>vids.forEach(o=>{if(o!==v)o.pause()})));
+  document.querySelectorAll('.tab,[data-go]').forEach(b=>b.addEventListener('click',()=>vids.forEach(v=>v.pause())));
+</script>
+<script>
+{
+  const dpv=document.getElementById('dpv');
+  if(dpv){
+    const openDpv=()=>{dpv.querySelectorAll('img[data-src]').forEach(im=>{im.src=im.dataset.src;im.removeAttribute('data-src')});dpv.hidden=false;dpv.scrollTop=0;document.body.style.overflow='hidden';dpv.querySelector('.dpv-x').focus()};
+    const closeDpv=()=>{dpv.hidden=true;if(!document.querySelector('.modal.open,.lb.open'))document.body.style.overflow=''};
+    document.querySelectorAll('[data-dpv]').forEach(b=>{b.addEventListener('click',openDpv);b.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openDpv()}})});
+    dpv.querySelector('.dpv-x').addEventListener('click',closeDpv);
+    dpv.addEventListener('click',e=>{if(e.target===dpv)closeDpv()});
+    addEventListener('keydown',e=>{if(e.key==='Escape'&&!dpv.hidden)closeDpv()});
+  }
+}
+</script>
+<!-- ===== STORY INTRO (private share copy only; injected by 배포용_비공개버전_만들기.py) ===== -->
+<style>
+  .si-ov{position:fixed;inset:0;z-index:2147483600;display:none;align-items:center;justify-content:center;background:rgba(22,12,16,.78);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);word-break:keep-all}
+  .si-ov.si-open{display:flex;animation:siFade .3s ease}
+  @keyframes siFade{from{opacity:0}to{opacity:1}}
+  .si-story{position:relative;height:min(88vh,800px);aspect-ratio:9/16;border-radius:18px;overflow:hidden;overflow:clip;background:#111;color:#fff;box-shadow:0 30px 80px -20px rgba(0,0,0,.6);user-select:none;-webkit-user-select:none;touch-action:manipulation;font-family:var(--sans)}
+  @media (max-width:560px){.si-story{height:100%;width:100%;aspect-ratio:auto;border-radius:0}}
+  .si-slide{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .35s}
+  .si-slide.si-on{opacity:1;visibility:visible}
+  .si-bg{position:absolute;inset:-8%;width:116%!important;max-width:none!important;height:116%;object-fit:cover;filter:blur(9px) saturate(1.15) brightness(.85);transform:scale(1.04)}
+  .si-grid{position:absolute;inset:-8%;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);filter:blur(8px) brightness(.85) saturate(1.2)}
+  .si-grid img{width:100%;height:100%;object-fit:cover;max-width:none}
+  .si-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45) 0%,rgba(0,0,0,.05) 28%,rgba(0,0,0,.1) 60%,rgba(0,0,0,.6) 100%)}
+  .si-lite .si-bg{filter:blur(3px) saturate(1.05) brightness(.82)}
+  .si-lite .si-shade{background:linear-gradient(180deg,rgba(0,0,0,.5) 0%,rgba(0,0,0,.18) 30%,rgba(0,0,0,.22) 60%,rgba(0,0,0,.65) 100%)}
+  .si-slide.si-on .si-bg{animation:siKb 6s ease-out forwards}
+  @keyframes siKb{from{transform:scale(1.04)}to{transform:scale(1.14)}}
+  .si-body{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:70px 26px 60px;text-align:center;gap:12px}
+  .si-slide.si-on .si-body>*{animation:siUp .55s cubic-bezier(.2,.8,.2,1) both}
+  .si-slide.si-on .si-body>*:nth-child(2){animation-delay:.08s}.si-slide.si-on .si-body>*:nth-child(3){animation-delay:.16s}.si-slide.si-on .si-body>*:nth-child(4){animation-delay:.24s}.si-slide.si-on .si-body>*:nth-child(5){animation-delay:.32s}
+  @keyframes siUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .si-hl{display:inline;font-weight:800;font-size:min(clamp(19px,3.4vh,26px),5.4vw);line-height:1.6;padding:.12em .4em;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  .si-hl.si-w{background:#fff;color:var(--ink)}
+  .si-hl.si-p{background:var(--rose-deep);color:#fff}
+  .si-hl.si-k{background:rgba(0,0,0,.55);color:#fff}
+  .si-big{font-family:var(--display);font-weight:400;font-size:clamp(70px,14vh,120px);line-height:.95;letter-spacing:.01em;text-shadow:0 6px 30px rgba(0,0,0,.35);color:#fff}
+  .si-big small{font-size:.42em}
+  .si-cap{font-size:14px;font-weight:700;opacity:.95;text-shadow:0 1px 8px rgba(0,0,0,.5);color:#fff;line-height:1.5}
+  .si-emo{font-size:42px;line-height:1}
+  .si-lock{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:#fff;background:rgba(0,0,0,.45);border-radius:999px;padding:6px 12px}
+  .si-mwrap{background:#fff;border-radius:8px;transform:rotate(-3deg)}
+  .si-mention{display:inline-block;font-weight:800;font-size:15px;background:linear-gradient(90deg,#F58529,#DD2A7B,#8134AF);-webkit-background-clip:text;background-clip:text;color:transparent;padding:7px 14px}
+  .si-stk{background:#fff;color:var(--ink);border-radius:14px;box-shadow:0 10px 30px -8px rgba(0,0,0,.45);width:min(250px,86%);overflow:hidden;position:relative;z-index:5;text-align:left}
+  .si-q{transform:rotate(2deg)}
+  .si-q .si-qh{background:linear-gradient(135deg,var(--rose),var(--rose-deep));color:#fff;font-weight:800;font-size:14px;padding:12px 14px}
+  .si-q .si-qb{font-size:13px;color:var(--ink-2);padding:12px 14px;font-weight:600}
+  .si-poll{transform:rotate(-2deg);padding:14px 14px 12px}
+  .si-poll .si-st{font-size:15px;font-weight:800;margin-bottom:10px;text-align:center}
+  .si-poll button{position:relative;display:flex;justify-content:space-between;align-items:center;width:100%;border:1.5px solid var(--pink-200);background:#fff;border-radius:10px;padding:11px 12px;font-size:14px;font-weight:700;color:var(--ink);overflow:hidden}
+  .si-poll button+button{margin-top:7px}
+  .si-poll button i{position:absolute;inset:0 auto 0 0;width:0;background:var(--pink-100);transition:width .7s cubic-bezier(.2,.8,.2,1);z-index:0}
+  .si-poll button span,.si-poll button b{position:relative;z-index:1}
+  .si-poll button b{opacity:0;color:var(--rose-deep);transition:opacity .3s .3s}
+  .si-poll.si-done button b{opacity:1}
+  .si-poll.si-done button.si-me{border-color:var(--rose-deep)}
+  .si-poll .si-ans{font-size:12px;color:var(--rose-deep);font-weight:700;margin-top:9px;min-height:16px;text-align:center}
+  .si-slider{transform:rotate(-1.5deg);padding:14px 16px 16px;text-align:center}
+  .si-slider .si-st{font-size:15px;font-weight:800;margin-bottom:12px}
+  .si-slider input{width:100%;-webkit-appearance:none;appearance:none;height:8px;border-radius:99px;background:linear-gradient(90deg,var(--rose-deep) var(--v,30%),var(--pink-100) var(--v,30%));outline:none}
+  .si-slider input::-webkit-slider-thumb{-webkit-appearance:none;width:38px;height:38px;border:0;background:none;cursor:grab;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='38'%3E%3Ctext x='50%25' y='56%25' font-size='30' text-anchor='middle' dominant-baseline='middle'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E")}
+  .si-slider input::-moz-range-thumb{width:38px;height:38px;border:0;background:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='38' height='38'%3E%3Ctext x='50%25' y='56%25' font-size='30' text-anchor='middle' dominant-baseline='middle'%3E%F0%9F%94%A5%3C/text%3E%3C/svg%3E")}
+  .si-link{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#2b6fd6;font-weight:800;font-size:15px;border:0;border-radius:10px;padding:12px 18px;box-shadow:0 10px 26px -8px rgba(0,0,0,.5);position:relative;z-index:5;transform:rotate(-2deg)}
+  .si-link:hover{transform:rotate(-2deg) scale(1.04)}
+  .si-bars{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:4px;z-index:10}
+  .si-bars span{flex:1;height:2.5px;background:rgba(255,255,255,.35);border-radius:2px;overflow:hidden}
+  .si-bars span i{display:block;height:100%;width:0;background:#fff}
+  .si-head{position:absolute;top:22px;left:12px;right:12px;display:flex;align-items:center;gap:9px;z-index:10}
+  .si-head img{width:34px;height:34px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid #fff;box-shadow:0 0 0 2px var(--rose-deep)}
+  .si-head b{font-size:13.5px;font-weight:700;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+  .si-head small{font-size:12px;opacity:.75;margin-left:2px}
+  .si-head .si-sp{flex:1}
+  .si-head button{width:32px;height:32px;border:0;background:none;color:#fff;font-size:20px;line-height:1;filter:drop-shadow(0 1px 4px rgba(0,0,0,.5))}
+  .si-tap{position:absolute;top:70px;bottom:70px;z-index:4;width:34%;background:none;border:0}
+  .si-tap.si-l{left:0}.si-tap.si-r{right:0;width:66%}
+  .si-foot{position:absolute;bottom:14px;left:14px;right:14px;display:flex;align-items:center;gap:10px;z-index:10}
+  .si-foot .si-msg{flex:1;height:40px;border:1.5px solid rgba(255,255,255,.6);border-radius:999px;display:flex;align-items:center;padding:0 16px;font-size:13px;opacity:.85}
+  .si-foot .si-heart{border:0;background:none;font-size:24px;color:#fff;line-height:1;transition:transform .2s}
+  .si-foot .si-heart.si-liked{color:#ff3b5c;transform:scale(1.2)}
+  .si-hint{position:absolute;right:12px;bottom:66px;z-index:10;font-size:11.5px;font-weight:700;opacity:.8;animation:siNudge 1.4s ease-in-out infinite}
+  @keyframes siNudge{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+  .si-burst{position:absolute;left:50%;top:50%;font-size:80px;z-index:20;pointer-events:none;transform:translate(-50%,-50%) scale(0);opacity:0}
+  .si-burst.si-go{animation:siBurst .8s ease-out}
+  @keyframes siBurst{30%{transform:translate(-50%,-50%) scale(1.15);opacity:1}100%{transform:translate(-50%,-60%) scale(1);opacity:0}}
+  .si-fab{position:fixed;left:18px;bottom:18px;z-index:70;display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--pink-200);border-radius:999px;padding:6px 14px 6px 6px;font-size:12.5px;font-weight:700;color:var(--rose-deep);box-shadow:0 8px 22px -8px rgba(120,50,70,.35)}
+  .si-fab:hover{background:var(--pink-50)}
+  .si-fab img{width:30px;height:30px;border-radius:50%;object-fit:cover;object-position:top;border:2px solid #fff;box-shadow:0 0 0 2px var(--rose-deep)}
+  @media (max-width:720px){.si-fab{left:12px;bottom:12px}}
+</style>
+<div class="si-ov" id="si" role="dialog" aria-modal="true" aria-label="이채연 자기소개 스토리">
+  <div class="si-story">
+    <div class="si-bars"></div>
+    <div class="si-head">
+      <img src="story/profile2.jpg" alt="">
+      <b>chaenyzzi</b><small>방금</small>
+      <span class="si-sp"></span>
+      <button class="si-pp" type="button" aria-label="일시정지">❚❚</button>
+      <button class="si-x" type="button" aria-label="닫기">✕</button>
+    </div>
+
+    <div class="si-slide" data-dur="5500">
+      <div class="si-grid"><img src="story/ig_lip.jpg" alt=""><img src="story/ig_mascara.jpg" alt=""><img src="story/ig_liner1.jpg" alt=""><img src="story/ig_lens1.jpg" alt=""><img src="story/ig_arte1.jpg" alt=""><img src="story/ig_health1.jpg" alt=""></div>
+      <div class="si-shade"></div>
+      <div class="si-body">
+        <div class="si-emo">👋</div>
+        <div><span class="si-hl si-w">저장하고 공유하고 싶은</span><br><span class="si-hl si-w">콘텐츠를 만드는</span></div>
+        <div><span class="si-hl si-p">뷰티 콘텐츠 마케터 이채연</span></div>
+        <div class="si-cap">이에요. 제 이야기 5장만 넘겨보실래요?</div>
+        <span class="si-lock">🔒 뒤에 흐릿한 건 전부 제 작업물이에요</span>
+      </div>
+    </div>
+
+    <div class="si-slide" data-dur="6000">
+      <video class="si-bg" src="story/reels01.mp4" poster="story/reels01.jpg" muted loop playsinline preload="metadata"></video>
+      <div class="si-shade"></div>
+      <div class="si-body">
+        <div><span class="si-hl si-k">이 10초 릴스, 뭐였을까요? 🤫</span></div>
+        <div class="si-big">25<small>만</small></div>
+        <div class="si-cap">최대 조회수 · 보내기 1.1만 · 좋아요 1.2만</div>
+        <div class="si-stk si-q"><div class="si-qh">💬 정답이 궁금하다면</div><div class="si-qb">포트폴리오 02 REELS 탭에서 공개돼요</div></div>
+      </div>
+    </div>
+
+    <div class="si-slide si-lite" data-dur="7000">
+      <video class="si-bg" src="story/rp_cream_ai.mp4" poster="story/rp_cream_ai.jpg" muted loop playsinline preload="metadata"></video>
+      <div class="si-shade"></div>
+      <div class="si-body">
+        <div><span class="si-hl si-w">AI로 만든 콘텐츠</span></div>
+        <div class="si-big">68<small>건</small></div>
+        <div class="si-cap">카드뉴스 · 캐러셀 · 광고 소재 · 릴스</div>
+        <div class="si-stk si-poll" data-si-poll>
+          <div class="si-st">뒤에 영상, AI일까? 🤖</div>
+          <button type="button" data-p="81"><i></i><span>AI 같아요</span><b>81%</b></button>
+          <button type="button" data-p="19"><i></i><span>설마… 실사?</span><b>19%</b></button>
+          <div class="si-ans"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="si-slide si-lite" data-dur="6500">
+      <img class="si-bg" src="story/cafe_toffee.jpg" alt="">
+      <div class="si-shade"></div>
+      <div class="si-body">
+        <div><span class="si-hl si-w">디자인 예산 0원으로</span></div>
+        <div><span class="si-hl si-p">AI 홍보물을 직접 만들었더니</span></div>
+        <div class="si-big">60<small>%↑</small></div>
+        <div class="si-cap">일매출 최대 상승 · 디저트 500개 판매</div>
+        <div class="si-stk si-slider"><div class="si-st">이 정도면 몇 점? 🔥</div><input type="range" min="0" max="100" value="30" aria-label="이모지 슬라이더"></div>
+      </div>
+    </div>
+
+    <div class="si-slide si-lite" data-dur="6000">
+      <img class="si-bg" src="story/ai_without.jpg" alt="">
+      <div class="si-shade"></div>
+      <div class="si-body">
+        <div class="si-emo">✨</div>
+        <div><span class="si-hl si-w">아이디어를 AI로 구현했어요</span></div>
+        <div><span class="si-hl si-p">진짜 제품 같죠?</span></div>
+      </div>
+    </div>
+
+    <div class="si-slide si-lite" data-dur="8000">
+      <img class="si-bg" src="story/ai_relayer.jpg" alt="">
+      <div class="si-shade"></div>
+      <div class="si-body">
+        <div class="si-emo">👀</div>
+        <div><span class="si-hl si-w">블러 뒤가 궁금하다면?</span></div>
+        <div class="si-cap">릴스 · AI 브랜드 · 카페 메뉴 · 웹페이지까지<br>전부 포트폴리오에 있어요</div>
+        <button class="si-link si-go" type="button">🔗 포트폴리오 전부 보기</button>
+        <div class="si-mwrap"><span class="si-mention">@chaenyzzi</span></div>
+      </div>
+    </div>
+
+    <button class="si-tap si-l" type="button" aria-label="이전"></button>
+    <button class="si-tap si-r" type="button" aria-label="다음"></button>
+    <div class="si-hint">탭해서 넘기기 ›</div>
+    <div class="si-burst" aria-hidden="true">❤️</div>
+    <div class="si-foot"><div class="si-msg">메시지 보내기…</div><button class="si-heart" type="button" aria-label="좋아요">♡</button></div>
+  </div>
+</div>
+<button class="si-fab" type="button" aria-label="자기소개 스토리 다시 보기"><img src="story/profile2.jpg" alt="">스토리 보기</button>
+<script>
+(function(){
+  const ov=document.getElementById('si');if(!ov)return;
+  const story=ov.querySelector('.si-story'),slides=[...ov.querySelectorAll('.si-slide')],bars=ov.querySelector('.si-bars');
+  slides.forEach(()=>bars.insertAdjacentHTML('beforeend','<span><i></i></span>'));
+  const fills=[...bars.querySelectorAll('i')],pp=ov.querySelector('.si-pp'),hint=ov.querySelector('.si-hint');
+  let idx=0,t0=0,elapsed=0,raf=0,paused=false,hold=false;
+  function show(i){
+    if(i<0)i=0;
+    if(i>=slides.length){close();return}
+    slides.forEach((s,k)=>{s.classList.toggle('si-on',k===i);const v=s.querySelector('video');if(v){if(k===i){v.currentTime=0;v.play().catch(()=>{})}else v.pause()}});
+    fills.forEach((f,k)=>f.style.width=k<i?'100%':'0%');
+    idx=i;elapsed=0;t0=performance.now();story.scrollTop=0;story.scrollLeft=0;
+    hint.style.display=i===slides.length-1?'none':'';
+  }
+  function tick(now){
+    if(!paused&&!hold){
+      const d=+slides[idx].dataset.dur||6000;
+      elapsed+=now-t0;
+      fills[idx].style.width=Math.min(100,elapsed/d*100)+'%';
+      if(elapsed>=d)show(idx+1);
+    }
+    t0=now;raf=requestAnimationFrame(tick);
+  }
+  function setPause(p){paused=p;pp.textContent=p?'▶':'❚❚';const v=slides[idx].querySelector('video');if(v)p?v.pause():v.play().catch(()=>{})}
+  function open(){ov.classList.add('si-open');document.body.style.overflow='hidden';setPause(false);show(0);cancelAnimationFrame(raf);t0=performance.now();raf=requestAnimationFrame(tick)}
+  function close(){
+    ov.classList.remove('si-open');cancelAnimationFrame(raf);slides.forEach(s=>{const v=s.querySelector('video');if(v)v.pause()});
+    if(!document.querySelector('.modal.open,.lb.open'))document.body.style.overflow='';
+    try{sessionStorage.setItem('si_seen','1')}catch(_){}
+  }
+  let downAt=0,lp=0;
+  ov.querySelectorAll('.si-tap').forEach(b=>{
+    b.addEventListener('pointerdown',()=>{downAt=Date.now();lp=setTimeout(()=>{hold=true},220)});
+    b.addEventListener('pointerup',()=>{clearTimeout(lp);const long=Date.now()-downAt>220;if(hold){hold=false;return}if(!long)b.classList.contains('si-l')?show(idx-1):show(idx+1)});
+    b.addEventListener('pointerleave',()=>{clearTimeout(lp);hold=false});
+    b.addEventListener('dblclick',like);
+  });
+  function like(){const h=ov.querySelector('.si-heart'),bu=ov.querySelector('.si-burst');h.classList.add('si-liked');h.textContent='♥';bu.classList.remove('si-go');void bu.offsetWidth;bu.classList.add('si-go')}
+  ov.querySelector('.si-heart').addEventListener('click',like);
+  pp.addEventListener('click',()=>setPause(!paused));
+  ov.querySelector('.si-x').addEventListener('click',close);
+  ov.addEventListener('click',e=>{if(e.target===ov)close()});
+  addEventListener('keydown',e=>{if(!ov.classList.contains('si-open'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(idx+1);if(e.key==='ArrowLeft')show(idx-1);if(e.key===' '){e.preventDefault();setPause(!paused)}});
+  ov.querySelectorAll('[data-si-poll]').forEach(p=>p.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{
+    if(p.classList.contains('si-done'))return;
+    p.classList.add('si-done');b.classList.add('si-me');
+    p.querySelectorAll('button').forEach(x=>x.querySelector('i').style.width=x.dataset.p+'%');
+    p.querySelector('.si-ans').textContent='정답: AI로 만든 영상이에요 ✨';
+    setPause(true);setTimeout(()=>setPause(false),1800);
+  })));
+  ov.querySelectorAll('.si-slider input').forEach(r=>{
+    const paint=()=>r.style.setProperty('--v',r.value+'%');paint();
+    r.addEventListener('input',paint);
+    r.addEventListener('pointerdown',()=>setPause(true));
+    r.addEventListener('change',()=>setTimeout(()=>setPause(false),600));
+  });
+  ov.querySelector('.si-go').addEventListener('click',()=>{close();const t=document.getElementById('projects');if(t)t.scrollIntoView({behavior:'smooth'})});
+  document.querySelector('.si-fab').addEventListener('click',open);
+  let seen=false;try{seen=sessionStorage.getItem('si_seen')==='1'}catch(_){}
+  if(!seen)setTimeout(open,700);
+})();
+</script>
+<div class="shield-note" aria-hidden="true">화면 캡처·저장이 제한된 포트폴리오입니다.<br>다시 보려면 화면을 클릭해 주세요.</div>
+<script>
+  // ----- screenshot / save deterrents (cannot fully block OS-level capture) -----
+  (function(){const b=document.body;const on=()=>b.classList.add('shield'),off=()=>b.classList.remove('shield');
+    document.addEventListener('contextmenu',e=>{if(e.target.closest('img,video,.img,.ph-frame,.deck'))e.preventDefault()});
+    document.addEventListener('dragstart',e=>{if(e.target.closest('img,video'))e.preventDefault()});
+    addEventListener('keyup',e=>{if(e.key==='PrintScreen'){try{navigator.clipboard.writeText('')}catch(_){}on();setTimeout(off,1500)}});
+    addEventListener('keydown',e=>{const k=(e.key||'').toLowerCase();
+      if(e.key==='PrintScreen'||((e.ctrlKey||e.metaKey)&&(k==='s'||k==='p'))||(e.metaKey&&e.shiftKey&&['3','4','5','s'].includes(k))){e.preventDefault();on();setTimeout(off,1500)}});
+    addEventListener('blur',on);addEventListener('focus',off);document.addEventListener('visibilitychange',()=>{document.hidden?on():off()});
+    b.addEventListener('click',off)})();
+</script>
+<!-- chatbot -->
+<style> #lcy-chatbot-root { --lcy-bg: #FFFFFF; --lcy-surface: #FFF6F8; --lcy-pink-100: #FCEDF1; --lcy-pink-200: #F7DCE4; --lcy-pink-300: #EFC3D0; --lcy-border: #EDE3E6; --lcy-text: #161314; --lcy-muted: #55494D; --lcy-rose: #D9839C; --lcy-rose-deep: #B04A6A; --lcy-accent: #B04A6A; --lcy-user-bg: #B04A6A; --lcy-user-text: #FFFFFF; --lcy-bot-bg: #FFF6F8; --lcy-bot-text: #161314; font-family: 'Pretendard Variable', 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif; position: fixed; right: 20px; bottom: 84px; z-index: 99999; color: var(--lcy-text); display: flex; flex-direction: column; align-items: flex-end; gap: 10px; } #lcy-chatbot-teaser { display: flex; align-items: center; gap: 10px; max-width: 270px; padding: 10px 12px 10px 10px; border-radius: 18px 18px 4px 18px; background: var(--lcy-bg); border: 1px solid var(--lcy-pink-300); box-shadow: 0 12px 30px rgba(80, 40, 55, 0.14); cursor: pointer; animation: lcyFadeUp 0.25s ease-out; } #lcy-chatbot-teaser.hidden { display: none; } .lcy-teaser-avatar { width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, #FCEDF1 0%, #F7DCE4 100%); border: 1px solid var(--lcy-pink-300); display: grid; place-items: center; font-size: 16px; flex-shrink: 0; } .lcy-teaser-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; } .lcy-teaser-name { font-size: 11px; font-weight: 700; color: var(--lcy-rose-deep); } .lcy-teaser-text { font-size: 13.5px; font-weight: 600; color: var(--lcy-text); line-height: 1.35; } .lcy-teaser-close { margin-left: 2px; width: 20px; height: 20px; border-radius: 50%; border: none; background: transparent; color: var(--lcy-muted); font-size: 12px; cursor: pointer; display: grid; place-items: center; flex-shrink: 0; } .lcy-teaser-close:hover { background: var(--lcy-pink-100); color: var(--lcy-rose-deep); } #lcy-chatbot-toggle { display: flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 999px; border: 1px solid var(--lcy-pink-300); background: linear-gradient(135deg, #B04A6A 0%, #D9839C 100%); color: #FFFFFF; font-size: 14px; font-weight: 600; letter-spacing: -0.01em; cursor: pointer; box-shadow: 0 10px 28px rgba(176, 74, 106, 0.28); transition: transform 0.18s ease, box-shadow 0.18s ease; } #lcy-chatbot-toggle:hover { transform: translateY(-2px); box-shadow: 0 14px 32px rgba(176, 74, 106, 0.35); } #lcy-chatbot-panel { position: fixed; right: 20px; bottom: 142px; width: min(370px, calc(100vw - 28px)); height: min(500px, calc(100vh - 165px)); background: var(--lcy-bg); border: 1px solid var(--lcy-pink-300); border-radius: 20px; box-shadow: 0 20px 50px rgba(80, 40, 55, 0.16); display: none; flex-direction: column; overflow: hidden; } #lcy-chatbot-panel.open { display: flex; animation: lcyFadeUp 0.2s ease-out; } @keyframes lcyFadeUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } } .lcy-cb-header { padding: 15px 18px; border-bottom: 1px solid var(--lcy-border); display: flex; align-items: center; justify-content: space-between; background: linear-gradient(180deg, var(--lcy-pink-100) 0%, var(--lcy-bg) 100%); } .lcy-cb-title-wrap { display: flex; flex-direction: column; gap: 2px; } .lcy-cb-title { font-size: 15px; font-weight: 700; letter-spacing: -0.02em; color: var(--lcy-text); } .lcy-cb-sub { font-size: 12px; color: var(--lcy-rose-deep); font-weight: 500; } .lcy-cb-close { width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--lcy-pink-200); background: var(--lcy-bg); color: var(--lcy-rose-deep); font-size: 15px; cursor: pointer; display: grid; place-items: center; } .lcy-cb-messages { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; background: var(--lcy-bg); } .lcy-msg { max-width: 85%; padding: 10px 13px; border-radius: 15px; font-size: 13.5px; line-height: 1.58; white-space: pre-line; word-break: keep-all; } .lcy-msg.bot { align-self: flex-start; background: var(--lcy-bot-bg); color: var(--lcy-bot-text); border: 1px solid var(--lcy-border); border-bottom-left-radius: 5px; } .lcy-msg.user { align-self: flex-end; background: var(--lcy-user-bg); color: var(--lcy-user-text); border-bottom-right-radius: 5px; } .lcy-cb-chips { display: flex; gap: 6px; padding: 8px 14px 10px; overflow-x: auto; border-top: 1px solid var(--lcy-border); background: var(--lcy-bg); scrollbar-width: none; } .lcy-cb-chips::-webkit-scrollbar { display: none; } .lcy-chip { flex: 0 0 auto; padding: 6px 11px; border-radius: 999px; border: 1px solid var(--lcy-pink-300); background: var(--lcy-pink-100); color: var(--lcy-rose-deep); font-size: 12px; font-weight: 600; cursor: pointer; transition: background 0.15s ease; } .lcy-chip:hover { background: var(--lcy-pink-200); } .lcy-cb-form { display: flex; gap: 8px; padding: 10px 12px; border-top: 1px solid var(--lcy-border); background: var(--lcy-bg); } .lcy-cb-input { flex: 1; min-width: 0; border: 1px solid var(--lcy-border); border-radius: 999px; padding: 9px 14px; font-size: 13.5px; outline: none; background: var(--lcy-surface); color: var(--lcy-text); } .lcy-cb-input:focus { border-color: var(--lcy-accent); background: #fff; } .lcy-cb-send { border: none; border-radius: 999px; padding: 0 15px; background: var(--lcy-accent); color: #fff; font-size: 13px; font-weight: 600; cursor: pointer; } </style> <div id="lcy-chatbot-root" aria-live="polite"> <div id="lcy-chatbot-panel" role="dialog" aria-label="이채연 포트폴리오 챗봇"> <div class="lcy-cb-header"> <div class="lcy-cb-title-wrap"> <div class="lcy-cb-title">채연 포트폴리오 Q&A</div> <div class="lcy-cb-sub">공개된 프로젝트·성과·강점을 물어보세요</div> </div> <button type="button" class="lcy-cb-close" id="lcy-cb-close" aria-label="닫기">✕</button> </div> <div class="lcy-cb-messages" id="lcy-cb-messages"></div> <div class="lcy-cb-chips" id="lcy-cb-chips"> <button type="button" class="lcy-chip" data-q="이채연님은 어떤 마케터인가요?">자기소개</button> <button type="button" class="lcy-chip" data-q="이채연님의 강점이 뭔가요?">강점·핵심역량</button> <button type="button" class="lcy-chip" data-q="라파앤코 프로젝트 설명해줘">라파앤코</button> <button type="button" class="lcy-chip" data-q="인스타그램이랑 릴스 성과 알려줘">인스타·릴스</button> <button type="button" class="lcy-chip" data-q="가상 뷰티 브랜드 프로젝트 알려줘">AI 브랜드 기획</button> <button type="button" class="lcy-chip" data-q="사내카페 신메뉴 기획 경력 알려줘">사내카페 경력</button> <button type="button" class="lcy-chip" data-q="사용 가능한 툴과 스킬 알려줘">스킬·툴</button> </div> <form class="lcy-cb-form" id="lcy-cb-form"> <input type="text" class="lcy-cb-input" id="lcy-cb-input" placeholder="궁금한 내용을 입력해 주세요" autocomplete="off" /> <button type="submit" class="lcy-cb-send">전송</button> </form> </div> <div id="lcy-chatbot-teaser" role="button" tabindex="0" aria-label="채팅 열기"> <div class="lcy-teaser-avatar">💬</div> <div class="lcy-teaser-body"> <div class="lcy-teaser-name">채연 포트폴리오 봇</div> <div class="lcy-teaser-text">무엇이든 물어보세요!</div> </div> <button type="button" class="lcy-teaser-close" id="lcy-teaser-close" aria-label="말풍선 닫기">✕</button> </div> <button type="button" id="lcy-chatbot-toggle" aria-expanded="false"> <span>💬</span> <span>포트폴리오 질문하기</span> </button> </div> <script> (function () { const toggleBtn = document.getElementById('lcy-chatbot-toggle'); const teaser = document.getElementById('lcy-chatbot-teaser'); const teaserClose = document.getElementById('lcy-teaser-close'); const panel = document.getElementById('lcy-chatbot-panel'); const closeBtn = document.getElementById('lcy-cb-close'); const messagesEl = document.getElementById('lcy-cb-messages'); const form = document.getElementById('lcy-cb-form'); const input = document.getElementById('lcy-cb-input'); const chips = document.querySelectorAll('.lcy-chip'); const KB = [ { id: 'privacy_personal', keywords: ['전화', '번호', '연락처', '폰', '핸드폰', '주소', '집', '사는곳', '생일', '생년월일', '나이', '몇살', '주민', '개인정보', '카톡', '카카오톡 아이디'], answer: '연락처·생년월일·주소 같은 개인정보는 챗봇에서 안내하지 않고 있어요.\n포트폴리오에 공개된 프로젝트와 콘텐츠 성과에 대해 궁금한 점을 물어봐 주세요!' }, { id: 'privacy_hidden', keywords: ['학교', '대학', '대학교', '어디대', '학력', '전공', '학과', '졸업', '학점', 'gpa', '성적', '고등학교', '수료', '어디 나왔', '어디나왔', '이디야', 'ediya', '자소서', '자기소개서', '지원 동기', '지원동기', '입사 포부', '단점', '약점', '호불호', '갈등', '비공개', '가려진'], answer: '해당 항목(학력·전공, 일부 경력, 자기소개서 상세 본문 등)은 이 공유 페이지에서 비공개로 설정되어 있어 챗봇으로 답변드리지 않고 있어요.\n공개된 프로젝트(인스타그램·릴스, 라파앤코, 사내카페 신메뉴 기획, AI 브랜드 기획, 강점·핵심역량)에 대해 물어봐 주세요!' }, { id: 'rapha', keywords: ['라파앤코', 'rapha', '더마', '스킨케어', '암환자', '카드뉴스', '캐러셀', '단상자', '메타 광고', '상세페이지', '선물하기', '182건'], answer: '📌 **라파앤코(Rapha&Co) 프로젝트 (2026.10 – 2026.12)**\n암환자의 삶의 질과 회복을 지향하는 더마 스킨케어 브랜드의 철학과 제품 가치를 전하기 위한 콘텐츠 마케팅 프로젝트예요.\n\n• **제작 성과**: 카드뉴스·캐러셀·광고 소재·릴스 총 **68건**, 생성형 AI 이미지·영상 **32건**, 상세페이지 리뉴얼 **19개 섹션**, 단상자·패키지 디자인 **6건**, 메타 광고 집행 **1건**\n• **단독 담당**: 인스타그램 기획안, Higgsfield·Claude 캐러셀 제작·게시, ‘한 겹으로 보습 잠금’ 메타 광고 소재, 타깃 특성을 보완한 단상자 디자인\n• **공동 담당**: 브랜드 메시지·타깃 재정립, 상세페이지 리뉴얼, 블로그 운영, 카카오톡 선물하기 입점 기획안\n• **데이터·고객 기반**: 후기 182건을 분석해 선물 구매(37.4%) 맥락을 반영하고, 구매 전 망설임(“치료 중에 써도 괜찮을까?”)에 답하는 FAQ 카드뉴스 7편을 기획했어요.' }, { id: 'strengths', keywords: ['장점', '강점', '핵심역량', '잘하는', '특기', '경쟁력', '매력', '왜 뽑', '차별점'], answer: '✨ **강점 · 핵심역량**\n\n• **5가지 강점**: 트렌드 캐치력, 아이디어 발상력, 비주얼 감각, 실행력과 몰입도, 소통과 유연성\n• **트렌드 실행력**: 10초 릴스로 조회 **25만 회·보내기 1.1만 회**, 캐릭터 굿즈 릴스로 하루 조회 **1.2만 회**, 카페 신메뉴 30일 **500개 판매(375만 원)**\n• **데이터 분석**: 게시물 15건의 조회·공유·저장을 비교해 ‘트렌드형(보내기 확산) / 정보형(저장)’ 운영 기준을 세우고, 앰플 검색어 **39,798개를 6,951개로 정제**해 주제 우선순위를 정했어요.\n• **AI 제작력**: 디자인 예산 0원에서 AI 홍보물로 일매출 **최대 60% 상승**에 기여하고, 브랜드 SNS·광고 콘텐츠 **50건 이상**을 제작했습니다.' }, { id: 'instagram_reels', keywords: ['인스타', '인스타그램', '릴스', 'reels', '협찬', '조회수', '팔로워', 'chaenyzzi', '숏폼', '보내기', '저장', '리락쿠마', '브랜드 협업'], answer: '📱 **개인 인스타그램(@chaenyzzi) & 숏폼 성과 (2025 – 현재)**\n• **채널·협찬**: 14개 브랜드와 뷰티·건강기능식품 협찬 콘텐츠 **15건** 제작, 팔로워 **1,500명**\n• **대표 릴스 성과**: 최대 조회수 **25만 회**, 보내기(공유) **1.1만 회**, 좋아요 **1.2만 회**, 저장 **약 1,000회**\n• **운영 기준**: 10초 내외 트렌드형 릴스로 도달·확산을 만들고, 정보형 릴스(평균 시청 13.63초)로 저장·재방문을 늘렸습니다.' }, { id: 'ai_brand', keywords: ['가상', '브랜드', 'without', 're-layer', 'relayer', 'pure-zero', 'purezero', '프렙밤', '탄력보습', '컨투어', '립스틱', 'higgsfield', '로고', 'bm', '제품 기획'], answer: '✨ **가상 뷰티 브랜드·제품 기획 (2026.10 – 2026.12)**\n가상 브랜드 **1종**과 제품 콘셉트 **4종**(로고 시안 12종 중 최종 워드마크 1종), 발표 장표 2종을 기획·제작했어요.\n\n• **WITHOUT (단독)**: 사회초년생의 출근·수정 화장 장면에 맞춘 컨투어 스틱·듀얼 립 스틱(사양서→프롬프트 설계→V1–V3 수정)\n• **RE-LAYER**: 30–45세 민감 피부용 펩타이드·세라마이드·아데노신 탄력보습 크림 (Medik8·The Ordinary·코스알엑스 비교, 원료·표현 리스크 검토)\n• **PURE-ZERO**: 28세 사무직 페르소나 기반 젤·밤 하이브리드 쿨링 프렙밤(60mL·29,000원 기획)\n\n※ 실제 출시·판매 제품이 아닌 가상 콘셉트 프로젝트입니다.' }, { id: 'cafe', keywords: ['카페', '씨젠', '사내카페', '일매출', '디저트', '신메뉴', '60%', '375만', '500개', '매장', '레시피', '매뉴얼'], answer: '☕ **사내카페 신메뉴 기획 & AI 홍보물 (2025.09 – 2026.05)**\n• 큰 사이즈 커피·반복 구매 패턴을 관찰해 사이즈업 메뉴와 트렌드 디저트 신메뉴를 제안해 **500개 판매, 총매출 375만 원(개당 7,500원)**을 기록했어요.\n• 디자인 예산 0원에서 생성형 AI로 매장 포스터·주문 동선 안내물을 제작해 **일매출 최대 60% 상승(약 50만 → 70~80만 원)**에 기여했어요.\n• 레시피·매뉴얼 문서화로 직원 6명의 업무 기준을 통일했습니다.' }, { id: 'webpage', keywords: ['웹', '웹페이지', 'lovable', '러버블', '노코드', '추구미', '향수 추천', '메이크업 추천'], answer: '🌐 **Lovable AI 기반 뷰티 추천 웹페이지 (2026)**\n소비자의 취향과 ‘추구미’에 맞춰 질문에 답하며 메이크업 제품과 향수를 직관적으로 추천받을 수 있는 노코드 웹페이지 2종(추구미 인터뷰·추구미 향수 추천)을 기획·구현했어요.' }, { id: 'skills', keywords: ['스킬', '툴', '도구', '할줄', '능력', '역량', 'claude', 'capcut', 'edits', 'listeningmind', 'notion', 'ppt', '파워포인트'], answer: '🛠️ **보유 스킬 & 활용 도구**\n• **AI·리서치**: Claude, Higgsfield, ChatGPT, Lovable AI, ListeningMind\n• **영상·문서 제작**: CapCut, Edits, PowerPoint, Notion\n\n총 50건 이상의 브랜드 SNS·광고 콘텐츠를 제작한 경험이 있어요.' }, { id: 'intro', keywords: ['안녕', '누구', '소개', '이채연', '채연', '포트폴리오', '요약', '이력'], answer: '안녕하세요! **트렌드를 빠르게 포착해, 저장하고 공유하고 싶은 콘텐츠로 만드는** 뷰티 콘텐츠 마케터 **이채연**입니다.\n\n• **대표 성과**: 인스타 릴스 최대 조회 **25만 회**(보내기 1.1만 회), 14개 브랜드 협찬 **15건**, 사내카페 신메뉴·AI 홍보물로 일매출 **최대 60% 상승**\n• **주요 프로젝트**: 라파앤코 더마 스킨케어 마케팅, 가상 뷰티 브랜드 기획(WITHOUT·RE-LAYER·PURE-ZERO), Lovable AI 추천 웹페이지\n\n공개된 프로젝트와 성과에 대해 궁금한 점을 편하게 물어보세요!' } ]; function addMessage(text, who) { const div = document.createElement('div'); div.className = 'lcy-msg ' + who; div.innerHTML = text .replace(/&/g, '&amp;') .replace(/</g, '&lt;') .replace(/>/g, '&gt;') .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>'); messagesEl.appendChild(div); messagesEl.scrollTop = messagesEl.scrollHeight; } function findAnswer(query) { const q = query.toLowerCase().trim(); if (!q) return ''; for (const item of KB) { if (item.id === 'privacy_personal' || item.id === 'privacy_hidden') { if (item.keywords.some((k) => q.includes(k))) { return item.answer; } } } let best = null; let bestScore = 0; for (const item of KB) { if (item.id === 'privacy_personal' || item.id === 'privacy_hidden') continue; let score = 0; for (const k of item.keywords) { if (q.includes(k)) score += k.length >= 4 ? 3 : k.length >= 3 ? 2 : 1; } if (score > bestScore) { bestScore = score; best = item; } } if (best) return best.answer; return ( '이 공유 페이지에서 안내해 드릴 수 있는 내용은 다음과 같아요:\n' + '• 자기소개 · 강점 · 핵심역량\n' + '• 라파앤코 프로젝트(콘텐츠·단상자·메타 광고 등)\n' + '• 가상 뷰티 브랜드 기획(WITHOUT · RE-LAYER · PURE-ZERO)\n' + '• 인스타그램(@chaenyzzi) · 릴스 성과 · 협찬 경험\n' + '• 사내카페 신메뉴 기획 · AI 홍보물 성과\n' + '• 활용 스킬 및 툴\n\n' + '아래 추천 버튼을 누르거나 궁금한 키워드로 다시 물어봐 주세요!' ); } function handleAsk(q) { const text = q.trim(); if (!text) return; addMessage(text, 'user'); setTimeout(() => { addMessage(findAnswer(text), 'bot'); }, 180); } function openPanel() { panel.classList.add('open'); if (teaser) teaser.classList.add('hidden'); toggleBtn.setAttribute('aria-expanded', 'true'); if (messagesEl.children.length === 0) { addMessage( '안녕하세요! 뷰티 콘텐츠 마케터 **이채연**의 포트폴리오 챗봇입니다.\n공개된 프로젝트와 콘텐츠 성과에 대해 궁금한 점을 물어보세요!', 'bot' ); } input.focus(); } function closePanel() { panel.classList.remove('open'); toggleBtn.setAttribute('aria-expanded', 'false'); } if (teaser) { teaser.addEventListener('click', (e) => { if (e.target === teaserClose) return; openPanel(); }); teaser.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openPanel(); } }); } if (teaserClose) { teaserClose.addEventListener('click', (e) => { e.stopPropagation(); teaser.classList.add('hidden'); }); } toggleBtn.addEventListener('click', () => { if (panel.classList.contains('open')) closePanel(); else openPanel(); }); closeBtn.addEventListener('click', closePanel); form.addEventListener('submit', (e) => { e.preventDefault(); const val = input.value; input.value = ''; handleAsk(val); }); chips.forEach((chip) => { chip.addEventListener('click', () => { handleAsk(chip.getAttribute('data-q')); }); }); })(); </script>
+</body>
+</html>
