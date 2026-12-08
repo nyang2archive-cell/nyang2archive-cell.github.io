@@ -539,15 +539,21 @@
   @keyframes fcIn{from{opacity:0}to{opacity:1}}
   .fc-card{position:relative;width:min(440px,100%);background:#fff;border-radius:22px;padding:30px 26px 24px;text-align:center;box-shadow:0 30px 70px -20px rgba(80,30,50,.45);animation:fcPop .45s cubic-bezier(.2,.9,.3,1.2)}
   @keyframes fcPop{from{transform:translateY(16px) scale(.96)}to{transform:none}}
-  .fc-x{position:absolute;top:12px;right:12px;width:34px;height:34px;border:0;border-radius:50%;background:var(--pink-50);font-size:16px;color:var(--ink-2)}
+  .fc-x{position:absolute;z-index:6;top:12px;right:12px;width:34px;height:34px;border:0;border-radius:50%;background:var(--pink-50);font-size:16px;color:var(--ink-2)}
   .fc-x:hover{background:var(--pink-200)}
-  .fc-bye{position:absolute;inset:0;z-index:5;border-radius:22px;background:radial-gradient(circle at 50% 30%,#fff 0,var(--pink-50) 60%,var(--pink-100) 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:30px;cursor:pointer;animation:fcByeIn .45s ease both}
+  .fc-bye{position:absolute;inset:0;z-index:5;border-radius:22px;background:radial-gradient(circle at 50% 30%,#fff 0,var(--pink-50) 60%,var(--pink-100) 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:30px;animation:fcByeIn .35s ease both}
   .fc-bye[hidden]{display:none}
   .fc-bye-emo{font-size:54px;animation:fcByeEmo .8s cubic-bezier(.2,.9,.3,1.4) both}
   .fc-bye p{font-size:21px;line-height:1.45;color:var(--ink-2);word-break:keep-all;animation:fcByeUp .5s .12s ease both}
   .fc-bye strong{display:inline-block;margin-top:2px;font-size:28px;font-weight:800;color:var(--ink);background:linear-gradient(transparent 55%,#F9C9D7 55%,#F9C9D7 92%,transparent 92%);padding:0 4px}
   .fc-bye small{font-size:13px;color:var(--ink-3);animation:fcByeUp .5s .28s ease both}
   .fc-bye small b{color:var(--rose-deep)}
+  .fc-bye-btns{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:8px;animation:fcByeUp .5s .4s ease both}
+  .fc-bye-btns button{border:1.5px solid var(--ink);background:#fff;color:var(--ink);font-weight:700;font-size:14px;padding:11px 18px;border-radius:99px;cursor:pointer;font-family:inherit}
+  .fc-bye-btns button.main{background:var(--ink);color:#fff}
+  .fc-bye-btns button:hover{background:var(--rose-deep);border-color:var(--rose-deep);color:#fff}
+  .fc-bye.shake{animation:fcByeShake .4s ease}
+  @keyframes fcByeShake{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
   @keyframes fcByeIn{from{opacity:0}to{opacity:1}}
   @keyframes fcByeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
   @keyframes fcByeEmo{0%{opacity:0;transform:scale(.3) rotate(-20deg)}60%{opacity:1;transform:scale(1.2) rotate(8deg)}100%{transform:none}}
@@ -1438,7 +1444,7 @@
 <div class="fc-overlay" id="fc" role="dialog" aria-modal="true" aria-labelledby="fc-title">
   <div class="fc-card">
     <button class="fc-x" type="button" aria-label="닫기">✕</button>
-    <div class="fc-bye" role="status" aria-live="polite" hidden><span class="fc-bye-emo">✨</span><p>담당자님이 찾던 인재,<br><strong>바로 여기 있습니다!</strong></p><small>뷰티 콘텐츠 마케터 <b>이채연</b>의 포트폴리오를 시작할게요</small></div>
+    <div class="fc-bye" role="status" aria-live="polite" hidden><span class="fc-bye-emo"></span><p></p><small></small><div class="fc-bye-btns"><button type="button" class="more">🥠 장점 더 보기</button><button type="button" class="main bgo">포트폴리오 보기 →</button></div></div>
     <h3 id="fc-title">CHAEYEON'S <em>FORTUNE</em> COOKIE</h3>
     <div class="fc-stage" role="button" tabindex="0" aria-label="포춘쿠키 열기">
       <div class="fc-cookie"><div class="fc-half l"><span class="fc-emo">🥠</span></div><div class="fc-half r"><span class="fc-emo">🥠</span></div></div>
@@ -1489,15 +1495,23 @@
     stage.addEventListener('click',crack);stage.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();crack()}});
     ov.querySelector('.again').addEventListener('click',()=>{reset();setTimeout(crack,650)});
     ov.querySelector('.go').addEventListener('click',()=>{hide();document.getElementById('projects').scrollIntoView({behavior:'smooth'})});
-    // closing without the portfolio button: say goodbye first, then fade out
-    const bye=ov.querySelector('.fc-bye');let byeT=0;
-    const finish=()=>{clearTimeout(byeT);byeT=0;ov.classList.remove('bye-out');bye.hidden=true;hide()};
-    const sayBye=()=>{if(byeT||!ov.classList.contains('open'))return;bye.hidden=false;
-      byeT=setTimeout(()=>{ov.classList.add('bye-out');byeT=setTimeout(finish,400)},2200)};
-    bye.addEventListener('click',finish);
+    // ✕ / Esc / outside click don't close: they show one of three 'stay a little longer' messages in turn
+    const bye=ov.querySelector('.fc-bye'),be=bye.querySelector('.fc-bye-emo'),bp=bye.querySelector('p'),bs=bye.querySelector('small');let bi=0;
+    const MSG=[
+      ()=>['✨','잠깐만요! 담당자님이 찾던 인재,<br><strong>바로 여기 있습니다!</strong>','장점을 더 보시겠습니까?'],
+      ()=>{const left=5-found.size;return['🥺','벌써 가시게요?<br><strong>'+(left>0?'아직 '+left+'개의 장점':'숨은 매력')+'이 남아 있어요</strong>','쿠키 하나만 더 열어볼까요?']},
+      ()=>['🍀','트렌드를 콘텐츠로 만드는 마케터,<br><strong>놓치기 아까운 인재예요</strong>','뷰티 콘텐츠 마케터 <b>이채연</b>의 장점을 더 보시겠습니까?']
+    ];
+    const sayBye=()=>{if(!ov.classList.contains('open'))return;const [e,t,sub]=MSG[bi%MSG.length]();bi++;
+      be.textContent=e;bp.innerHTML=t;bs.innerHTML=sub;
+      if(!bye.hidden){bye.classList.remove('shake');void bye.offsetWidth;bye.classList.add('shake')}
+      bye.hidden=false;bye.querySelector('.more').focus({preventScroll:true})};
+    const unBye=()=>{bye.hidden=true;bye.classList.remove('shake')};
+    bye.querySelector('.more').addEventListener('click',()=>{unBye();reset();setTimeout(crack,350)});
+    bye.querySelector('.bgo').addEventListener('click',()=>{unBye();bi=0;hide();document.getElementById('projects').scrollIntoView({behavior:'smooth'})});
     ov.querySelector('.fc-x').addEventListener('click',sayBye);
-    ov.addEventListener('click',e=>{if(e.target===ov){byeT?finish():sayBye()}});
-    addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('open')){byeT?finish():sayBye()}});
+    ov.addEventListener('click',e=>{if(e.target===ov)sayBye()});
+    addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('open'))sayBye()});
     document.querySelector('.fc-fab').addEventListener('click',show);
     let seen=false;try{seen=sessionStorage.getItem('fc_seen')==='1'}catch(_){}
     if(!seen)setTimeout(show,700);
