@@ -541,6 +541,19 @@
   @keyframes fcPop{from{transform:translateY(16px) scale(.96)}to{transform:none}}
   .fc-x{position:absolute;top:12px;right:12px;width:34px;height:34px;border:0;border-radius:50%;background:var(--pink-50);font-size:16px;color:var(--ink-2)}
   .fc-x:hover{background:var(--pink-200)}
+  .fc-bye{position:absolute;inset:0;z-index:5;border-radius:22px;background:radial-gradient(circle at 50% 30%,#fff 0,var(--pink-50) 60%,var(--pink-100) 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:30px;cursor:pointer;animation:fcByeIn .45s ease both}
+  .fc-bye[hidden]{display:none}
+  .fc-bye-emo{font-size:54px;animation:fcByeEmo .8s cubic-bezier(.2,.9,.3,1.4) both}
+  .fc-bye p{font-size:21px;line-height:1.45;color:var(--ink-2);word-break:keep-all;animation:fcByeUp .5s .12s ease both}
+  .fc-bye strong{display:inline-block;margin-top:2px;font-size:28px;font-weight:800;color:var(--ink);background:linear-gradient(transparent 55%,#F9C9D7 55%,#F9C9D7 92%,transparent 92%);padding:0 4px}
+  .fc-bye small{font-size:13px;color:var(--ink-3);animation:fcByeUp .5s .28s ease both}
+  .fc-bye small b{color:var(--rose-deep)}
+  @keyframes fcByeIn{from{opacity:0}to{opacity:1}}
+  @keyframes fcByeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  @keyframes fcByeEmo{0%{opacity:0;transform:scale(.3) rotate(-20deg)}60%{opacity:1;transform:scale(1.2) rotate(8deg)}100%{transform:none}}
+  .fc-overlay.bye-out{animation:fcByeOut .4s ease forwards}
+  @keyframes fcByeOut{to{opacity:0}}
+  @media (max-width:720px){.fc-bye p{font-size:18px}.fc-bye strong{font-size:24px}}
   .fc-kicker{font-size:11px;font-weight:800;letter-spacing:.18em;color:var(--rose)}
   .fc-card h3{font-family:var(--display);font-weight:400;font-size:34px;line-height:1;margin-top:4px;letter-spacing:.01em}
   .fc-card h3 em{font-style:normal;color:var(--rose-deep)}
@@ -1324,16 +1337,21 @@
   tabs.forEach((t,i)=>t.addEventListener('click',()=>showTab(i)));
   document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>{showTab(+b.dataset.go);document.getElementById('projects').scrollIntoView({behavior:'smooth'})}));
 
-  // ----- folder click sound: a soft bubbly '뽁', a different note for each folder -----
-  (()=>{let ac;const notes=[784,880,988,1175,1319,1568,1760];
-    const pop=i=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();
-      const t=ac.currentTime+.005,f=notes[i%notes.length],out=ac.createGain();out.gain.value=.6;out.connect(ac.destination);
-      const o=ac.createOscillator(),g=ac.createGain();o.type='sine';o.frequency.setValueAtTime(f*.55,t);o.frequency.exponentialRampToValueAtTime(f,t+.045);o.frequency.exponentialRampToValueAtTime(f*.9,t+.2);
-      g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.5,t+.012);g.gain.exponentialRampToValueAtTime(.001,t+.22);o.connect(g).connect(out);o.start(t);o.stop(t+.24);
-      const o2=ac.createOscillator(),g2=ac.createGain();o2.type='triangle';o2.frequency.setValueAtTime(f*2,t+.05);
-      g2.gain.setValueAtTime(0,t+.05);g2.gain.linearRampToValueAtTime(.12,t+.06);g2.gain.exponentialRampToValueAtTime(.001,t+.2);o2.connect(g2).connect(out);o2.start(t+.05);o2.stop(t+.22);
+  // ----- folder click sound: the same water-drop '또잉' for every folder -----
+  (()=>{let ac;
+    const boing=()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();
+      const t=ac.currentTime+.005,out=ac.createGain();out.gain.value=.7;out.connect(ac.destination);
+      // '또': a droplet blip that shoots up in pitch
+      const o=ac.createOscillator(),g=ac.createGain();o.type='sine';
+      o.frequency.setValueAtTime(380,t);o.frequency.exponentialRampToValueAtTime(1250,t+.05);
+      // '잉': springs back down with a wobble
+      o.frequency.exponentialRampToValueAtTime(820,t+.13);o.frequency.exponentialRampToValueAtTime(700,t+.34);
+      const lfo=ac.createOscillator(),ld=ac.createGain();lfo.frequency.value=16;ld.gain.setValueAtTime(0,t);ld.gain.linearRampToValueAtTime(70,t+.1);ld.gain.exponentialRampToValueAtTime(5,t+.34);
+      lfo.connect(ld).connect(o.frequency);
+      g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.5,t+.01);g.gain.setValueAtTime(.5,t+.05);g.gain.exponentialRampToValueAtTime(.18,t+.14);g.gain.exponentialRampToValueAtTime(.001,t+.36);
+      o.connect(g).connect(out);o.start(t);lfo.start(t);o.stop(t+.38);lfo.stop(t+.38);
     }catch(_){}};
-    document.querySelectorAll('.fold').forEach((b,i)=>b.addEventListener('click',()=>pop(i)));
+    document.querySelectorAll('.fold').forEach(b=>b.addEventListener('click',boing));
   })();
 
   // ----- nav active -----
@@ -1420,6 +1438,7 @@
 <div class="fc-overlay" id="fc" role="dialog" aria-modal="true" aria-labelledby="fc-title">
   <div class="fc-card">
     <button class="fc-x" type="button" aria-label="닫기">✕</button>
+    <div class="fc-bye" role="status" aria-live="polite" hidden><span class="fc-bye-emo">✨</span><p>담당자님이 찾던 인재,<br><strong>바로 여기 있습니다!</strong></p><small>뷰티 콘텐츠 마케터 <b>이채연</b>의 포트폴리오를 시작할게요</small></div>
     <h3 id="fc-title">CHAEYEON'S <em>FORTUNE</em> COOKIE</h3>
     <div class="fc-stage" role="button" tabindex="0" aria-label="포춘쿠키 열기">
       <div class="fc-cookie"><div class="fc-half l"><span class="fc-emo">🥠</span></div><div class="fc-half r"><span class="fc-emo">🥠</span></div></div>
@@ -1470,9 +1489,15 @@
     stage.addEventListener('click',crack);stage.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();crack()}});
     ov.querySelector('.again').addEventListener('click',()=>{reset();setTimeout(crack,650)});
     ov.querySelector('.go').addEventListener('click',()=>{hide();document.getElementById('projects').scrollIntoView({behavior:'smooth'})});
-    ov.querySelector('.fc-x').addEventListener('click',hide);
-    ov.addEventListener('click',e=>{if(e.target===ov)hide()});
-    addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('open'))hide()});
+    // closing without the portfolio button: say goodbye first, then fade out
+    const bye=ov.querySelector('.fc-bye');let byeT=0;
+    const finish=()=>{clearTimeout(byeT);byeT=0;ov.classList.remove('bye-out');bye.hidden=true;hide()};
+    const sayBye=()=>{if(byeT||!ov.classList.contains('open'))return;bye.hidden=false;
+      byeT=setTimeout(()=>{ov.classList.add('bye-out');byeT=setTimeout(finish,400)},2200)};
+    bye.addEventListener('click',finish);
+    ov.querySelector('.fc-x').addEventListener('click',sayBye);
+    ov.addEventListener('click',e=>{if(e.target===ov){byeT?finish():sayBye()}});
+    addEventListener('keydown',e=>{if(e.key==='Escape'&&ov.classList.contains('open')){byeT?finish():sayBye()}});
     document.querySelector('.fc-fab').addEventListener('click',show);
     let seen=false;try{seen=sessionStorage.getItem('fc_seen')==='1'}catch(_){}
     if(!seen)setTimeout(show,700);
