@@ -1225,7 +1225,7 @@
   // ----- folder click sound: the same water-drop '또잉' for every folder -----
   (()=>{let ac;
     const boing=()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();
-      const t=ac.currentTime+.005,out=ac.createGain();out.gain.value=.7;out.connect(ac.destination);
+      const t=ac.currentTime+.005,out=ac.createGain();out.gain.value=.3;out.connect(ac.destination);
       // '또': a droplet blip that shoots up in pitch
       const o=ac.createOscillator(),g=ac.createGain();o.type='sine';
       o.frequency.setValueAtTime(380,t);o.frequency.exponentialRampToValueAtTime(1250,t+.05);
