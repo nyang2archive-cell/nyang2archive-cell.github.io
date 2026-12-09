@@ -134,7 +134,7 @@
   .img img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
   .img:hover img{transform:scale(1.03)}
   .img.top img{object-position:top}
-  .img.fit img{object-fit:contain;background:#fff}
+  .img.fit img{object-fit:cover;background:#fff}
   .cap{font-size:12.5px;color:var(--ink-3);margin-top:8px}
   .g2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
   .g2 .img{aspect-ratio:4/3}
@@ -390,7 +390,7 @@
   .m-sets .img,.m-g6 .img,.m-g4 .img{aspect-ratio:3/4;background:#fff}
   .m-g6{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
   .m-g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-  .m-g4 .img.fit img{object-fit:contain}
+  .m-g4 .img.fit img{object-fit:cover}
   .m-vids{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
   .dp{width:min(400px,100%);max-height:640px;overflow-y:auto;margin:0 auto;border:1px solid var(--line);border-radius:12px;background:#fff;scrollbar-width:thin;scrollbar-color:var(--pink-300) transparent}
   .dp .img{border:0;border-radius:0}
@@ -470,6 +470,13 @@
   .g6.reels .badge{font-size:9px;padding:3px 7px;top:7px;left:7px}
   .g6 .car .cnt{font-size:10px}
   .g3.ins .img{aspect-ratio:1103/480}
+  .cafe-pair{display:grid;grid-template-columns:2fr 3fr;gap:22px;align-items:start}
+  .cafe-pair .gp{display:grid;gap:12px}
+  .cafe-pair .gp.n2{grid-template-columns:repeat(2,1fr)}
+  .cafe-pair .gp.n3{grid-template-columns:repeat(3,1fr)}
+  .cafe-pair .gp .img{aspect-ratio:4/3}
+  .cafe-pair .cap{font-size:11.5px;line-height:1.35;margin-top:6px;word-break:keep-all}
+  @media (max-width:900px){.cafe-pair{grid-template-columns:1fr;gap:0}}
   .g3.ins .img.fit img{background:#fff}
   @media (max-width:1000px){.g6{grid-template-columns:repeat(3,1fr)}}
   @media (max-width:720px){.g6{gap:10px}.g3.ins{grid-template-columns:1fr}.p-head .p-left .results,.p-head .p-left .stats{margin-top:16px}}
@@ -584,7 +591,7 @@
   // first screen only, until a folder or an in-page link is clicked (a shared #link opens the whole page)
   (function(){var H=document.documentElement;if(!location.hash||location.hash==='#top')H.classList.add('lock-hero');
     var unlock=function(){if(H.classList.contains('lock-hero')){H.classList.remove('lock-hero');dispatchEvent(new Event('resize'))}};
-    document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-go],a[href^="#"],.fc-overlay .go,.fc-bye .bgo');if(t&&t.getAttribute('href')!=='#top')unlock()},true);
+    document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-go],a[href^="#"]');if(t&&t.getAttribute('href')!=='#top')unlock()},true);
     addEventListener('hashchange',function(){if(location.hash&&location.hash!=='#top')unlock()});})();
 </script>
 </head>
@@ -807,19 +814,24 @@
           <div><div class="img"><img src="images/cafe_size.jpg" alt="구매 유형 파악 후 사이즈업 메뉴 AI 홍보물" loading="lazy"></div><p class="cap">고객 분석 사이즈업 메뉴 AI 홍보물</p></div>
           <div><div class="img fit"><img src="images/cafe_decaf.jpg" alt="디카페인 원두·샷 추가 안내물" loading="lazy"></div><p class="cap">디카페인 원두·샷 추가 안내물</p></div>
           <div><div class="img"><img src="images/cafe_castella.jpg" alt="생크림 카스테라 AI 홍보물" loading="lazy"></div><p class="cap">생크림 카스테라 AI 홍보물</p></div>
-          <div><div class="img fit"><img src="images/cafe_character.jpg" alt="JM coffee 카페 캐릭터" loading="lazy"></div><p class="cap">JM coffee 카페 캐릭터 제작</p></div>
-        </div>
-        <div class="row-title sec"><b>02</b><span>매장 적용</span><small>주문 동선에 붙인 실제 홍보물</small></div>
-        <div class="g6 keep" data-gallery>
-          <div><div class="img"><img src="images/cafe_store1.jpg" alt="매장 내 신메뉴 홍보물 적용" loading="lazy"></div><p class="cap">매장 내 신메뉴 홍보물 적용</p></div>
-          <div><div class="img"><img src="images/cafe_store3.jpg" alt="키오스크 옆 안내물 적용" loading="lazy"></div><p class="cap">키오스크 옆 안내물 적용</p></div>
-          <div><div class="img"><img src="images/cafe_store2.jpg" alt="메뉴보드 옆 홍보물 적용" loading="lazy"></div><p class="cap">메뉴보드 옆 홍보물 적용</p></div>
           <div><div class="img fit"><img src="images/cafe_menu.jpg" alt="분기 보고회 메뉴판" loading="lazy"></div><p class="cap">분기 보고회 메뉴판</p></div>
         </div>
-        <div class="row-title sec"><b>03</b><span>레시피 · 매뉴얼 문서화</span><small>직원 6명의 업무 기준 통일</small></div>
-        <div class="g6 doc keep" data-gallery>
-          <div><div class="img fit"><img src="images/cafe_jm1.jpg" alt="레시피 정량화 · 문서화" loading="lazy"></div><p class="cap">레시피 정량화 · 문서화</p></div>
-          <div><div class="img fit"><img src="images/cafe_jm4.jpg" alt="카페 근무 매뉴얼 · 문서화" loading="lazy"></div><p class="cap">카페 근무 매뉴얼 · 문서화</p></div>
+        <div class="cafe-pair">
+          <div>
+            <div class="row-title sec"><b>02</b><span>레시피 · 매뉴얼 문서화</span><small>직원 6명의 업무 기준 통일</small></div>
+            <div class="gp n2 keep" data-gallery>
+              <div><div class="img"><img src="images/cafe_jm1.jpg" alt="레시피 정량화 · 문서화" loading="lazy"></div><p class="cap">레시피 정량화 · 문서화</p></div>
+              <div><div class="img"><img src="images/cafe_jm4.jpg" alt="카페 근무 매뉴얼 · 문서화" loading="lazy"></div><p class="cap">카페 근무 매뉴얼 · 문서화</p></div>
+            </div>
+          </div>
+          <div>
+            <div class="row-title sec"><b>03</b><span>매장 적용</span><small>주문 동선에 붙인 실제 홍보물</small></div>
+            <div class="gp n3 keep" data-gallery>
+              <div><div class="img"><img src="images/cafe_store1.jpg" alt="매장 내 신메뉴 홍보물 적용" loading="lazy"></div><p class="cap">매장 내 신메뉴 홍보물 적용</p></div>
+              <div><div class="img"><img src="images/cafe_store3.jpg" alt="키오스크 옆 안내물 적용" loading="lazy"></div><p class="cap">키오스크 옆 안내물 적용</p></div>
+              <div><div class="img"><img src="images/cafe_store2.jpg" alt="메뉴보드 옆 홍보물 적용" loading="lazy"></div><p class="cap">메뉴보드 옆 홍보물 적용</p></div>
+            </div>
+          </div>
         </div>
       </div>
 
