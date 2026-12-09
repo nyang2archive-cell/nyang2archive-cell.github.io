@@ -450,6 +450,36 @@
   }
   @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pane{animation:none}}
 
+  /* numbers sit under the title, left of the description */
+  .p-head{margin-bottom:24px}
+  .p-head .p-left .results,.p-head .p-left .stats{display:grid;grid-auto-flow:row;grid-template-columns:repeat(2,1fr);gap:8px;margin:20px 0 0;background:none;border:0;border-radius:0}
+  .p-head .p-left .res,.p-head .p-left .stats>div{background:#fff;border:1px solid var(--line)!important;border-radius:10px;padding:11px 8px 10px;font-size:11.5px;line-height:1.35;text-align:center}
+  .p-head .p-left .res b,.p-head .p-left .stats b{font-size:clamp(22px,2.1vw,27px);margin-bottom:2px;line-height:1.1}
+  .p-head .p-left .stats span{font-size:11.5px}
+  .p-head .p-left .res:last-child:nth-child(odd){grid-column:1/-1}
+  .p-head .p-left .basis{text-align:left;margin:8px 0 0;font-size:11px}
+  /* six in one row */
+  .g6{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+  .g6 .img{aspect-ratio:3/4}
+  .g6.doc .img{aspect-ratio:4/3}
+  .g6.reels .img{aspect-ratio:9/16}
+  .g6 .cap{font-size:11.5px;line-height:1.35;margin-top:6px;word-break:keep-all}
+  .g6.reels .reel h4{font-size:12.5px;margin-top:8px;line-height:1.3;word-break:keep-all}
+  .g6.reels .reel p{font-size:11px;line-height:1.35;word-break:keep-all}
+  .g6.reels .badge{font-size:9px;padding:3px 7px;top:7px;left:7px}
+  .g6 .car .cnt{font-size:10px}
+  .g3.ins .img{aspect-ratio:1103/480}
+  .g3.ins .img.fit img{background:#fff}
+  @media (max-width:1000px){.g6{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:720px){.g6{gap:10px}.g3.ins{grid-template-columns:1fr}.p-head .p-left .results,.p-head .p-left .stats{margin-top:16px}}
+
+  /* first screen: scrolling past the hero opens only after a folder (or a menu link) is clicked */
+  html.lock-hero .hero~section{display:none!important}
+  .fold-hint{position:absolute;left:50%;bottom:14px;z-index:4;transform:translateX(-50%);margin:0;white-space:nowrap;background:var(--ink);color:#fff;font-size:12.5px;font-weight:700;padding:8px 15px;border-radius:99px;box-shadow:0 8px 20px rgba(22,19,20,.18);animation:hintBob 1.8s ease-in-out infinite;pointer-events:none}
+  html:not(.lock-hero) .fold-hint{display:none}
+  @keyframes hintBob{0%,100%{translate:0 0}50%{translate:0 -5px}}
+  @media (prefers-reduced-motion:reduce){.fold-hint{animation:none}}
+
   /* ===== PLATFORM ===== */
   .hdr nav a.nav-pf{color:#fff;background:var(--ink);display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:99px;margin:-7px 0;text-decoration:none!important;transition:background .15s}
   .hdr nav a.nav-pf:hover,.hdr nav a.nav-pf.active{background:var(--rose-deep);color:#fff}
@@ -620,6 +650,13 @@
   @media (max-width:720px){.fc-stage.open .fc-half.l{transform:translate(-96px,40px) rotate(-32deg)}.fc-stage.open .fc-half.r{transform:translate(96px,40px) rotate(32deg)}.fc-card{padding:50px 18px 20px}.fc-card h3{font-size:min(25px,6.6vw)}.fc-stage{height:215px}.fc-cookie{width:200px;height:130px}.fc-emo{font-size:128px}.fc-fab{left:12px;bottom:12px}}
   @media (prefers-reduced-motion:reduce){.fc-stage:not(.open) .fc-cookie{animation:none}}
 </style>
+<script>
+  // first screen only, until a folder or an in-page link is clicked (a shared #link opens the whole page)
+  (function(){var H=document.documentElement;if(!location.hash||location.hash==='#top')H.classList.add('lock-hero');
+    var unlock=function(){if(H.classList.contains('lock-hero')){H.classList.remove('lock-hero');dispatchEvent(new Event('resize'))}};
+    document.addEventListener('click',function(e){var t=e.target.closest&&e.target.closest('[data-go],a[href^="#"],.fc-overlay .go,.fc-bye .bgo');if(t&&t.getAttribute('href')!=='#top')unlock()},true);
+    addEventListener('hashchange',function(){if(location.hash&&location.hash!=='#top')unlock()});})();
+</script>
 </head>
 <body>
 
@@ -658,6 +695,7 @@
       <button class="fold f5" data-go="4"><span class="f"><b>05</b></span><span>Web Page</span></button>
       <button class="fold f6" data-go="5"><span class="f"><b>06</b></span><span>AI Brand</span></button>
       <button class="fold f7" data-go="6"><span class="f"><b>07</b></span><span>Contents</span></button>
+      <p class="fold-hint">📂 폴더를 눌러 작업물을 열어보세요</p>
     </div>
   </div>
 </section>
@@ -679,7 +717,14 @@
       <!-- P1 -->
       <div class="pane on" role="tabpanel">
         <div class="p-head">
-          <div><h2 class="display">Instagram</h2><div class="sub">개인 인스타그램 채널 운영 · 브랜드 협찬 콘텐츠</div></div>
+          <div class="p-left"><h2 class="display">Instagram</h2><div class="sub">개인 인스타그램 채널 운영 · 브랜드 협찬 콘텐츠</div>
+            <div class="results top">
+              <div class="res"><b>15건</b>브랜드 협찬 콘텐츠 (14개 브랜드)</div>
+              <div class="res"><b>25만 회</b>대표 릴스 최대 조회수</div>
+              <div class="res"><b>1.1만 회</b>대표 릴스 보내기 · 저장 약 1천 회</div>
+              <div class="res"><b>1,500명</b>인스타그램 팔로워</div>
+            </div>
+          </div>
           <div>
             <div class="tags"><span class="tag">채널 운영</span><span class="tag">브랜드 협찬</span><span class="tag">콘텐츠 기획</span><span class="tag">촬영·편집·게시</span></div>
             <p class="desc">뷰티와 자기관리 분야에 대한 관심을 바탕으로 직접 콘텐츠를 기획·제작하고, 주제와 포맷에 따른 이용자 반응을 확인하며 채널을 운영했습니다. 뷰티·건강기능식품 중심의 정보 공유형·트렌드형 콘텐츠를 기획하고, 브랜드 제품의 특징과 핵심 소구점을 파악해 타깃 관점의 협찬 콘텐츠를 만들었습니다. 반응이 좋은 주제와 포맷은 후속 기획에 반영했습니다.</p>
@@ -687,13 +732,7 @@
             <div class="links"><a class="lnk" href="https://www.instagram.com/chaenyzzi/reels/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@chaenyzzi</a></div>
           </div>
         </div>
-        <div class="results top">
-          <div class="res"><b>15건</b>브랜드 협찬 콘텐츠 (14개 브랜드)</div>
-          <div class="res"><b>25만 회</b>대표 릴스 최대 조회수</div>
-          <div class="res"><b>1.1만 회</b>대표 릴스 보내기 · 저장 약 1천 회</div>
-          <div class="res"><b>1,500명</b>인스타그램 팔로워</div>
-        </div>
-        <div class="g3 ig keep" data-gallery>
+        <div class="g6 ig keep" data-gallery>
           <div><div class="img"><img src="images/ig_lip.jpg" alt="립 제품 협찬 콘텐츠" loading="lazy"></div><p class="cap">립 제품 협찬 콘텐츠</p></div>
           <div><div class="img car"><div class="track"><img src="images/ig_liner1.jpg" alt="아이라이너 협찬 콘텐츠 1" loading="lazy"><img src="images/ig_liner2.jpg" alt="아이라이너 협찬 콘텐츠 2" loading="lazy"><img src="images/ig_liner3.jpg" alt="아이라이너 협찬 콘텐츠 3" loading="lazy"></div><span class="zone l" aria-label="이전 사진"></span><span class="zone r" aria-label="다음 사진"></span><span class="cnt">1/3</span></div><p class="cap">아이라이너 협찬 콘텐츠</p></div>
           <div><div class="img"><img src="images/ig_mascara.jpg" alt="마스카라 협찬 콘텐츠" loading="lazy"></div><p class="cap">마스카라 협찬 콘텐츠</p></div>
@@ -706,21 +745,22 @@
       <!-- REELS -->
       <div class="pane" role="tabpanel">
         <div class="p-head">
-          <div><h2 class="display">Reels</h2><div class="sub">숏폼 콘텐츠 성과</div></div>
+          <div class="p-left"><h2 class="display">Reels</h2><div class="sub">숏폼 콘텐츠 성과</div>
+            <div class="stats">
+              <div><b>34만</b><span>총 조회수</span></div>
+              <div><b>1.1만</b><span>보내기(공유)</span></div>
+              <div><b>1.2만</b><span>좋아요</span></div>
+              <div><b>1,000</b><span>저장</span></div>
+            </div>
+            <p class="basis">총 조회수는 릴스 전체 합계 · 나머지는 대표 릴스 1편 · 인스타그램 인사이트 기준</p>
+          </div>
           <div>
             <div class="tags"><span class="tag">트렌드형 릴스</span><span class="tag">정보형 릴스</span><span class="tag">성과 분석</span></div>
             <p class="desc">화제가 가장 뜨거운 시점에 10초 내외 트렌드형 릴스를 빠르게 올려 도달과 확산을 만들고, 정보형 릴스로 저장과 재방문을 늘렸습니다. 게시물 15건의 조회·평균 시청 시간·공유·저장 데이터를 비교해 운영 기준을 세웠습니다.</p>
             <div class="links"><a class="lnk" href="https://www.instagram.com/chaenyzzi/reels/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@chaenyzzi</a></div>
           </div>
         </div>
-        <div class="stats">
-          <div><b>25만</b><span>최대 조회수</span></div>
-          <div><b>1.1만</b><span>보내기(공유)</span></div>
-          <div><b>1.2만</b><span>좋아요</span></div>
-          <div><b>1,000</b><span>저장</span></div>
-        </div>
-        <p class="basis">대표 릴스 1편 · 인스타그램 인사이트 기준</p>
-        <div class="g3 reels">
+        <div class="g6 reels">
           <div class="reel"><div class="img vid"><span class="badge">REELS 01</span><video src="videos/reels01.mp4" poster="videos/reels01.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="챌린지 유행의 시작"></video></div><h4>챌린지 유행의 시작</h4><p>인형 키링으로 풀어낸 10초 트렌드형 숏폼</p></div>
           <div class="reel"><div class="img vid"><span class="badge">REELS 02</span><video src="videos/reels02.mp4" poster="images/rl_poster2.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="10초 립 추천 릴스"></video></div><h4>10초 립 추천 릴스</h4><p>뷰티 제품 추천 숏폼</p></div>
           <div class="reel"><div class="img vid"><span class="badge">REELS 03</span><video src="videos/reels04.mp4" poster="images/rl_poster4.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="아이폰 음성 촬영 꿀팁 릴스"></video></div><h4>아이폰 음성 촬영 꿀팁</h4><p>저장을 부르는 정보형 숏폼</p></div>
@@ -729,16 +769,23 @@
           <div class="reel"><div class="img vid"><span class="badge">REELS 06</span><video src="videos/reels06.mp4" poster="videos/reels06.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="카피바라 체험 정보 릴스"></video></div><h4>3,500원 카피바라 체험</h4><p>가성비 나들이 정보형 숏폼</p></div>
         </div>
         <div class="row-title sec"><b>+</b><span>릴스 인사이트</span><small>트렌드형은 보내기, 정보형은 저장</small></div>
-        <div class="g3 tall keep" data-gallery>
-          <div><div class="img fit"><img src="images/rl_ins_viral.jpg" alt="바이럴된 트렌드형 릴스 인사이트 (11.30 기준)" loading="lazy"></div><p class="cap">바이럴된 트렌드형 릴스 인사이트 (11.30 기준)</p></div>
-          <div><div class="img fit"><img src="images/rl_ins_goods.jpg" alt="트렌드형 릴스 인사이트" loading="lazy"></div><p class="cap">트렌드형 릴스 인사이트</p></div>
-          <div><div class="img fit"><img src="images/rl_ins_info.jpg" alt="정보형 릴스 인사이트 · 평균 시청 13.63초" loading="lazy"></div><p class="cap">정보형 릴스 인사이트 · 평균 시청 13.63초</p></div>
+        <div class="g3 ins keep" data-gallery>
+          <div><div class="img fit"><img src="images/rl_ins_new1.jpg" alt="트렌드형 릴스 인사이트 · 조회 24만 회 · 공유 1.1만" loading="lazy"></div><p class="cap">트렌드형 릴스 · 조회 24만 회 · 공유 1.1만</p></div>
+          <div><div class="img fit"><img src="images/rl_ins_new2.jpg" alt="정보형 릴스 인사이트 · 평균 시청 13.62초" loading="lazy"></div><p class="cap">정보형 릴스 · 평균 시청 13.62초 · 공유 208</p></div>
+          <div><div class="img fit"><img src="images/rl_ins_new3.jpg" alt="정보형 릴스 인사이트 · 조회 1.4만 회 · 공유 521" loading="lazy"></div><p class="cap">정보형 릴스 · 조회 1.4만 회 · 공유 521</p></div>
         </div>
       </div>
       <!-- P2 -->
       <div class="pane" role="tabpanel">
         <div class="p-head">
-          <div><h2 class="display">Rapha&amp;Co</h2><div class="sub">더마 스킨케어 브랜드 인스타그램 콘텐츠 기획·운영</div></div>
+          <div class="p-left"><h2 class="display">Rapha&amp;Co</h2><div class="sub">더마 스킨케어 브랜드 인스타그램 콘텐츠 기획·운영</div>
+            <div class="results top">
+              <div class="res"><b>36건</b>인스타그램 콘텐츠</div>
+              <div class="res"><b>28건</b>광고 콘텐츠</div>
+              <div class="res"><b>23건</b>상세페이지/단상자 리뉴얼</div>
+              <div class="res"><b>1건</b>메타 광고 집행</div>
+            </div>
+          </div>
           <div>
             <div class="tags"><span class="tag">브랜드 SNS</span><span class="tag">메타 광고</span><span class="tag">상세페이지</span><span class="tag">Higgsfield·Claude</span></div>
             <p class="desc">암환자의 삶의 질과 회복을 지향하는 더마 스킨케어 브랜드 라파앤코의 브랜드 철학과 제품 가치를 고객에게 효과적으로 전달하기 위한 콘텐츠 마케팅 프로젝트입니다. 타깃 고객의 고민과 정보 탐색 맥락을 고려해 콘텐츠를 구성하고, AI로 마케팅 업무를 효율화했습니다.</p>
@@ -746,13 +793,6 @@
             <p class="meta"><b>단독</b>인스타그램 기획안 · Higgsfield·Claude 캐러셀 제작·게시 · 메타 광고 소재 제작 · 단상자 디자인 기획<br><b>공동</b>브랜드 메시지·타깃 재정립 · 상세페이지 제작 · 블로그 운영 · 카카오톡 선물하기 입점 기획안</p>
             <div class="links"><a class="lnk" href="https://www.instagram.com/rapha.n.co/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@rapha.n.co</a></div>
           </div>
-        </div>
-        <div class="results top">
-          <div class="res"><b>68건</b>카드뉴스·캐러셀·광고 소재·릴스</div>
-          <div class="res"><b>32건</b>생성형 AI 이미지·영상</div>
-          <div class="res"><b>19건</b>상세페이지 리뉴얼 섹션</div>
-          <div class="res"><b>6건</b>단상자·패키지 디자인</div>
-          <div class="res"><b>1건</b>메타 광고 집행</div>
         </div>
         <div class="works">
           <div class="box-title"><h3>PROJECTS &amp; WORK</h3><small>2026.10 — 2026.12</small></div>
@@ -819,7 +859,13 @@
       <!-- P3 -->
       <div class="pane" role="tabpanel">
         <div class="p-head">
-          <div><h2 class="display">Cafe Menu</h2><div class="sub">고객 수요 기반 신메뉴 기획 및 홍보</div></div>
+          <div class="p-left"><h2 class="display">Cafe Menu</h2><div class="sub">고객 수요 기반 신메뉴 기획 및 홍보</div>
+            <div class="results top">
+              <div class="res"><b>500개</b>디저트 신메뉴 판매</div>
+              <div class="res"><b>375만 원</b>총매출 (개당 7,500원)</div>
+              <div class="res"><b>최대 60%</b>일매출 상승 기여 (약 50만 → 70~80만 원)</div>
+            </div>
+          </div>
           <div>
             <div class="tags"><span class="tag">고객 수요 관찰</span><span class="tag">메뉴 기획</span><span class="tag">AI 홍보물</span></div>
             <p class="desc">큰 사이즈 커피를 찾는 고객과 근무 중 반복 구매하는 고객의 이용 패턴을 관찰해 사이즈업 메뉴를 제안했습니다. 디저트 트렌드를 반영한 신메뉴를 기획하고, 생성형 AI로 매장 내 홍보물을 제작해 고객의 메뉴 인지와 구매를 유도했습니다.</p>
@@ -827,27 +873,23 @@
           </div>
         </div>
         <div class="row-title"><b>01</b><span>AI 홍보물</span><small>신메뉴 · 시즌 메뉴 · 안내물</small></div>
-        <div class="results top">
-          <div class="res"><b>500개</b>디저트 신메뉴 판매</div>
-          <div class="res"><b>375만 원</b>총매출 (개당 7,500원)</div>
-          <div class="res"><b>최대 60%</b>일매출 상승 기여 (약 50만 → 70~80만 원)</div>
-        </div>
-        <div class="g3 tall keep" data-gallery>
+        <div class="g6 keep" data-gallery>
           <div><div class="img"><img src="images/cafe_donut.jpg" alt="크림도넛 AI 홍보물" loading="lazy"></div><p class="cap">크림도넛 AI 홍보물</p></div>
-          <div><div class="img"><img src="images/cafe_size.jpg" alt="구매 유형 파악 후 사이즈업 메뉴 AI 홍보물" loading="lazy"></div><p class="cap">구매 유형 파악 후 사이즈업 메뉴 AI 홍보물</p></div>
-          <div><div class="img"><img src="images/cafe_castella.jpg" alt="생크림 카스테라 AI 홍보물" loading="lazy"></div><p class="cap">생크림 카스테라 AI 홍보물</p></div>
           <div><div class="img"><img src="images/cafe_toffee.jpg" alt="토피넛라떼 시즌 메뉴 AI 홍보물" loading="lazy"></div><p class="cap">토피넛라떼 시즌 메뉴 AI 홍보물</p></div>
+          <div><div class="img"><img src="images/cafe_size.jpg" alt="구매 유형 파악 후 사이즈업 메뉴 AI 홍보물" loading="lazy"></div><p class="cap">고객 분석 사이즈업 메뉴 AI 홍보물</p></div>
           <div><div class="img fit"><img src="images/cafe_decaf.jpg" alt="디카페인 원두·샷 추가 안내물" loading="lazy"></div><p class="cap">디카페인 원두·샷 추가 안내물</p></div>
-          <div><div class="img fit"><img src="images/cafe_menu.jpg" alt="분기 보고회 메뉴판" loading="lazy"></div><p class="cap">분기 보고회 메뉴판</p></div>
+          <div><div class="img"><img src="images/cafe_castella.jpg" alt="생크림 카스테라 AI 홍보물" loading="lazy"></div><p class="cap">생크림 카스테라 AI 홍보물</p></div>
+          <div><div class="img fit"><img src="images/cafe_character.jpg" alt="JM coffee 카페 캐릭터" loading="lazy"></div><p class="cap">JM coffee 카페 캐릭터 제작</p></div>
         </div>
         <div class="row-title sec"><b>02</b><span>매장 적용</span><small>주문 동선에 붙인 실제 홍보물</small></div>
-        <div class="g3 wide keep" data-gallery>
+        <div class="g6 keep" data-gallery>
           <div><div class="img"><img src="images/cafe_store1.jpg" alt="매장 내 신메뉴 홍보물 적용" loading="lazy"></div><p class="cap">매장 내 신메뉴 홍보물 적용</p></div>
-          <div><div class="img"><img src="images/cafe_store2.jpg" alt="메뉴보드 옆 홍보물 적용" loading="lazy"></div><p class="cap">메뉴보드 옆 홍보물 적용</p></div>
           <div><div class="img"><img src="images/cafe_store3.jpg" alt="키오스크 옆 안내물 적용" loading="lazy"></div><p class="cap">키오스크 옆 안내물 적용</p></div>
+          <div><div class="img"><img src="images/cafe_store2.jpg" alt="메뉴보드 옆 홍보물 적용" loading="lazy"></div><p class="cap">메뉴보드 옆 홍보물 적용</p></div>
+          <div><div class="img fit"><img src="images/cafe_menu.jpg" alt="분기 보고회 메뉴판" loading="lazy"></div><p class="cap">분기 보고회 메뉴판</p></div>
         </div>
         <div class="row-title sec"><b>03</b><span>레시피 · 매뉴얼 문서화</span><small>직원 6명의 업무 기준 통일</small></div>
-        <div class="g2 doc keep" data-gallery>
+        <div class="g6 doc keep" data-gallery>
           <div><div class="img fit"><img src="images/cafe_jm1.jpg" alt="레시피 정량화 · 문서화" loading="lazy"></div><p class="cap">레시피 정량화 · 문서화</p></div>
           <div><div class="img fit"><img src="images/cafe_jm4.jpg" alt="카페 근무 매뉴얼 · 문서화" loading="lazy"></div><p class="cap">카페 근무 매뉴얼 · 문서화</p></div>
         </div>
@@ -904,19 +946,20 @@
       <!-- P5 AI BRAND -->
       <div class="pane" role="tabpanel">
         <div class="p-head">
-          <div><h2 class="display">AI Brand</h2><div class="sub">상상을 이미지로 구체화하다 · 가상 뷰티 브랜드·제품 기획</div></div>
+          <div class="p-left"><h2 class="display">AI Brand</h2><div class="sub">상상을 이미지로 구체화하다 · 가상 뷰티 브랜드·제품 기획</div>
+            <div class="results top">
+              <div class="res"><b>1종</b>가상 뷰티 브랜드</div>
+              <div class="res"><b>4종</b>제품 콘셉트</div>
+              <div class="res"><b>12종</b>로고 시안 중 최종 워드마크 1종</div>
+              <div class="res"><b>2건</b>가상 신제품 기획안</div>
+              <div class="res"><b>2종</b>발표 장표</div>
+            </div>
+          </div>
           <div>
             <div class="tags"><span class="tag">BM 기획</span><span class="tag">제품 콘셉트</span><span class="tag">AI 비주얼</span><span class="tag">Higgsfield·ChatGPT</span></div>
             <p class="desc">일상 속 불편과 고객의 사용 상황을 제품 아이디어로 발전시킨 개인 프로젝트 및 교육과정 팀 프로젝트입니다. 타깃·페르소나 설정부터 시장·경쟁 제품 비교, 제품 USP와 제형 구체화, 원료·광고 표현 검토, AI 제품컷과 패키지 시안 제작까지 진행해 가상 뷰티 브랜드 1종과 제품 콘셉트 4종을 기획했습니다.</p>
             <p class="meta"><b>기간</b>2026.10 – 2026.12　<b>역할</b>브랜드·제품 콘셉트 기획 · BM 분석 · AI 이미지 제작 · 콘텐츠 활용안 기획</p>
           </div>
-        </div>
-        <div class="results top">
-          <div class="res"><b>1종</b>가상 뷰티 브랜드</div>
-          <div class="res"><b>4종</b>제품 콘셉트</div>
-          <div class="res"><b>12종</b>로고 시안 중 최종 워드마크 1종</div>
-          <div class="res"><b>2건</b>가상 신제품 기획안</div>
-          <div class="res"><b>2종</b>발표 장표</div>
         </div>
         <div class="works">
           <div class="box-title"><h3>PROJECTS &amp; WORK</h3><small>2026.10 — 2026.12</small></div>
