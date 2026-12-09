@@ -273,6 +273,18 @@
   .deck .img[data-pos="1"]{z-index:2;transform:translate(18%,3%) rotate(6deg) scale(.92)}
   .deck .img[data-pos="2"]{z-index:1;transform:translate(-18%,5%) rotate(-6deg) scale(.88)}
   .hint{font-size:12px;color:var(--ink-3);margin-top:8px;text-align:center}
+  .brands.four{grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:22px}
+  .brands.four .brand{padding:12px 12px 14px}
+  .brands.four .b-vis{aspect-ratio:auto;padding:22px 0}
+  .brands.four .deck,.brands.four .b-vis>.img{width:min(200px,80%)}
+  .brands.four .deck .img[data-pos="1"]{transform:translate(13%,3%) rotate(5deg) scale(.92)}
+  .brands.four .deck .img[data-pos="2"]{transform:translate(-13%,5%) rotate(-5deg) scale(.88)}
+  .brands.four .deck .img:not([data-pos="0"]):not([data-pos="1"]):not([data-pos="2"]){z-index:0;opacity:0;transform:scale(.8)}
+  .brands.four .deck .img{transition:transform .55s cubic-bezier(.2,.7,.2,1),opacity .4s,box-shadow .3s}
+  .brands.four .brand small{font-size:12px;margin:2px 0 10px}
+  .brands.four .brand h4{font-size:21px}
+  .brands.four .brand p{font-size:12.5px;line-height:1.55;margin-top:12px;word-break:keep-all}
+  @media (max-width:1000px){.brands.four{grid-template-columns:repeat(2,1fr)}}
 
   /* ===== ABOUT ===== */
   .about{padding:96px 0}
@@ -427,7 +439,7 @@
     .g2,.g3{grid-template-columns:1fr}
     .g2.keep,.g3.reels,.g3.keep,.g4,.m-sets,.m-g4,.m-vids{grid-template-columns:1fr 1fr}
     .m-g6{grid-template-columns:repeat(3,1fr)}
-    .prods,.brands{grid-template-columns:1fr}
+    .prods,.brands:not(.four){grid-template-columns:1fr}
     .prod-card{grid-template-columns:120px 1fr;gap:14px}
     .tl.ins .tl-row{grid-template-columns:1fr;gap:2px}
     .g3.reels{gap:18px 12px}
@@ -962,15 +974,51 @@
             <div class="results top">
               <div class="res"><b>1종</b>가상 뷰티 브랜드</div>
               <div class="res"><b>4종</b>제품 콘셉트</div>
-              <div class="res"><b>12종</b>로고 시안 중 최종 워드마크 1종</div>
-              <div class="res"><b>2건</b>가상 신제품 기획안</div>
-              <div class="res"><b>2종</b>발표 장표</div>
+              <div class="res"><b>3종</b>가상 제품 기획안</div>
             </div>
           </div>
           <div>
             <div class="tags"><span class="tag">BM 기획</span><span class="tag">제품 콘셉트</span><span class="tag">AI 비주얼</span><span class="tag">Higgsfield·ChatGPT</span></div>
             <p class="desc">일상 속 불편과 고객의 사용 상황을 제품 아이디어로 발전시킨 개인 프로젝트 및 교육과정 팀 프로젝트입니다. 타깃·페르소나 설정부터 시장·경쟁 제품 비교, 제품 USP와 제형 구체화, 원료·광고 표현 검토, AI 제품컷과 패키지 시안 제작까지 진행해 가상 뷰티 브랜드 1종과 제품 콘셉트 4종을 기획했습니다.</p>
             <p class="meta"><b>기간</b>2026.10 – 2026.12　<b>역할</b>브랜드·제품 콘셉트 기획 · BM 분석 · AI 이미지 제작 · 콘텐츠 활용안 기획</p>
+          </div>
+        </div>
+        <div class="row-title"><b>+</b><span>브랜드 · 제품 비주얼</span><small>AI 제품컷 · 패키지 시안 · 마우스를 올리면 다음 장으로 넘어가요</small></div>
+        <div class="brands four" data-gallery>
+          <div class="brand">
+            <div class="b-head"><b>01</b><h4>WITHOUT</h4></div><small>나만의 메이크업 브랜드 · 개인 · 단독</small>
+            <div class="b-vis"><div class="deck">
+              <div class="img"><img src="images/ai_w_contour.jpg" alt="WITHOUT 컨투어 스틱" loading="lazy"></div>
+              <div class="img"><img src="images/ai_w_textures.jpg" alt="WITHOUT 듀얼 립 스틱 제형 비교" loading="lazy"></div>
+              <div class="img"><img src="images/ai_w_lineup.jpg" alt="WITHOUT 듀얼 립 스틱 4컬러 라인업" loading="lazy"></div>
+              <div class="img"><img src="images/ai_w_shades.jpg" alt="WITHOUT 듀얼 립 스틱 4컬러 오픈 컷" loading="lazy"></div>
+            </div></div>
+            <p>사회초년생의 출근 준비·수정 화장 장면에서 출발한 컨투어 스틱과 듀얼 립 스틱. 사양서 → 프롬프트 설계 → 반복 수정으로 V1–V3 비주얼을 만들었습니다.</p>
+          </div>
+          <div class="brand">
+            <div class="b-head"><b>02</b><h4>RE-LAYER</h4></div><small>탄력보습 크림 · 30–45세 민감 피부</small>
+            <div class="b-vis"><div class="deck">
+              <div class="img"><img src="images/ai_relayer.jpg" alt="RE-LAYER 탄력보습 크림 AI 제품컷" loading="lazy"></div>
+              <div class="img"><img src="images/ai_rl_matte_l.jpg" alt="RE-LAYER 무광 골드 버전 제품 기획안" loading="lazy"></div>
+              <div class="img"><img src="images/ai_rl_matte_r.jpg" alt="RE-LAYER 무광 골드 버전 디테일·컬러 팔레트" loading="lazy"></div>
+              <div class="img"><img src="images/ai_rl_silver_l.jpg" alt="RE-LAYER 실버 버전 제품 기획안" loading="lazy"></div>
+              <div class="img"><img src="images/ai_rl_silver_r.jpg" alt="RE-LAYER 실버 버전 펌프 디자인·제품 뷰" loading="lazy"></div>
+            </div></div>
+            <p>펩타이드·세라마이드·아데노신 조합의 탄력보습 크림. 무광 골드·실버 두 가지 패키지 버전으로 기획안을 만들고, 오인 소지가 있는 표현은 뺐습니다.</p>
+          </div>
+          <div class="brand">
+            <div class="b-head"><b>03</b><h4>PURE-ZERO</h4></div><small>쿨링 프렙밤 · 28세 사무직 페르소나</small>
+            <div class="b-vis"><div class="img"><img src="images/ai_pz_cut.jpg" alt="PURE-ZERO 쿨링 프렙밤 AI 제품컷" loading="lazy"></div></div>
+            <p>수분 프렙의 빠른 건조와 크림의 무거움 사이를 메우는 젤 밤 하이브리드. 제형·원료 근거와 함께 USP와 패키지 방향을 구체화했습니다.</p>
+          </div>
+          <div class="brand">
+            <div class="b-head"><b>04</b><h4>TROIAREUKE</h4></div><small>멕시코 현지화 전략 · 팀 프로젝트</small>
+            <div class="b-vis"><div class="deck">
+              <div class="img"><img src="images/ai_tr_serum.jpg" alt="트로이아르케 코렉팅 선 세럼 제안 시안" loading="lazy"></div>
+              <div class="img"><img src="images/ai_tr_pigment.jpg" alt="그린·레드·블랙 피그먼트 톤 보정 콘셉트" loading="lazy"></div>
+              <div class="img"><img src="images/ai_tr_model.jpg" alt="멕시코 타깃의 기미·잡티 고민 비주얼" loading="lazy"></div>
+            </div></div>
+            <p>덥고 햇볕이 강한 멕시코 시장에 맞춰 톤업 선세럼을 백탁 없는 CC 선세럼으로 바꾸고, 5개 제품의 메인 기능과 매장 문구를 재설계했습니다.</p>
           </div>
         </div>
         <div class="works">
@@ -996,29 +1044,6 @@
             </div>
           </div>
         </div>
-        <div class="row-title sec"><b>+</b><span>브랜드 · 제품 비주얼</span><small>AI 제품컷 · 패키지 시안</small></div>
-        <div class="brands" data-gallery>
-          <div class="brand">
-            <div class="b-head"><b>01</b><h4>WITHOUT</h4></div><small>나만의 메이크업 브랜드 · 2026.11.30 – 12.01</small>
-            <div class="b-vis"><div class="deck">
-              <div class="img"><img src="images/ai_w_contour.jpg" alt="WITHOUT 컨투어 스틱" loading="lazy"></div>
-              <div class="img"><img src="images/ai_w_textures.jpg" alt="WITHOUT 듀얼 립 스틱 제형 비교" loading="lazy"></div>
-              <div class="img"><img src="images/ai_w_lineup.jpg" alt="WITHOUT 듀얼 립 스틱 4컬러 라인업" loading="lazy"></div>
-            </div></div>
-            <p class="hint">마우스를 올리면 다음 장으로 넘어가요</p>
-            <p>사회초년생의 출근 준비·수정 화장 장면에서 출발한 컨투어 스틱과 듀얼 립 스틱. 사양서 → 프롬프트 설계 → 반복 수정으로 V1–V3 비주얼을 만들었습니다.</p>
-          </div>
-          <div class="brand">
-            <div class="b-head"><b>02</b><h4>RE-LAYER</h4></div><small>탄력보습 크림 · 30–45세 민감 피부</small>
-            <div class="b-vis"><div class="img"><img src="images/ai_relayer.jpg" alt="RE-LAYER 탄력보습 크림 AI 제품컷" loading="lazy"></div></div>
-            <p>스킵케어 흐름에 맞춘 펩타이드·세라마이드·아데노신 조합. 주사 대체·무자극 보장처럼 오인 소지가 있는 표현은 뺐습니다.</p>
-          </div>
-          <div class="brand">
-            <div class="b-head"><b>03</b><h4>PURE-ZERO</h4></div><small>쿨링 프렙밤 · 28세 사무직 페르소나</small>
-            <div class="b-vis"><div class="img fit"><img src="images/ai_purezero.jpg" alt="PURE-ZERO 쿨링 프렙밤 AI 제품컷" loading="lazy"></div></div>
-            <p>수분 프렙의 빠른 건조와 크림의 무거움 사이를 메우는 젤 밤 하이브리드. 제형·원료 근거와 함께 USP와 패키지 방향을 구체화했습니다.</p>
-          </div>
-        </div>
         <div class="tl ins">
           <div class="box-title"><h3>INSIGHT</h3><small>고객 불편 → 타깃 → 경쟁 비교 → 콘셉트·근거 → 표현 원칙</small></div>
           <div class="tl-row"><b>아이디어 발굴</b><span>일상 속 불편과 고객의 구체적인 사용 장면을 제품·콘텐츠 아이디어로 전환</span></div>
@@ -1028,7 +1053,7 @@
           <div class="tl-row"><b>콘텐츠 확장</b><span>숏폼 비포·애프터, 출근 준비 GRWM, 30초 립 수정 등 사용 장면 기반 콘텐츠 기획</span></div>
         </div>
         <p class="quote">AI 이미지의 완성도는 프롬프트 자체보다 무엇을 유지하고 무엇을 바꿀지 결정하는 기획력에서 시작된다는 점을 배웠습니다.</p>
-        <p class="note">※ WITHOUT, RE-LAYER, PURE-ZERO는 실제 출시·판매 제품이 아닌 가상 브랜드 및 제품 콘셉트 프로젝트입니다. 제품컷과 패키지는 AI로 제작한 시안이며, 시제품·소비자 검증 및 판매 성과는 포함하지 않습니다. RE-LAYER·PURE-ZERO의 사용성 검증은 계획 수립 단계입니다.</p>
+        <p class="note">※ WITHOUT, RE-LAYER, PURE-ZERO는 실제 출시·판매 제품이 아닌 가상 브랜드 및 제품 콘셉트 프로젝트이며, 트로이아르케 CC 선세럼은 교육과정 팀 과제로 만든 현지화 제안 시안입니다. 제품컷과 패키지는 AI로 제작한 시안이며, 시제품·소비자 검증 및 판매 성과는 포함하지 않습니다. RE-LAYER·PURE-ZERO의 사용성 검증은 계획 수립 단계입니다.</p>
       </div>
 
       <!-- CONTENTS -->
