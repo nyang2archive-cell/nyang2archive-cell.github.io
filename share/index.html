@@ -502,6 +502,30 @@
   @keyframes hintBob{0%,100%{translate:0 0}50%{translate:0 -5px}}
   @media (prefers-reduced-motion:reduce){.fold-hint{animation:none}}
 
+  /* Rapha&Co compact layout + before/after thumbs */
+  .reels.rp3{grid-template-columns:repeat(3,1fr);max-width:840px;margin:0 auto}
+  .reels.rp3 .img{aspect-ratio:4/5}
+  .ba.ba-chan{margin-top:0;padding:22px 24px 22px}
+  .ba-g.cg{grid-template-columns:1fr 26px 1fr .9fr}
+  .cth{display:grid;gap:8px}
+  .cth.n3{grid-template-columns:repeat(3,1fr)}
+  .cth.n2{grid-template-columns:repeat(2,1fr);max-width:78%}
+  .cth .img{aspect-ratio:4/5;border-radius:8px}
+  .ba-s.b .cth .img{filter:saturate(.75)}
+  #ba .ba-fr{height:240px}
+  #ba .ba-s.b .ba-fr{height:200px}
+  #ba .ba-frame{width:min(220px,100%)}
+  @media (max-width:1000px){.ba-g.cg{grid-template-columns:1fr 1fr}.cth.n2{max-width:none}}
+  @media (max-width:640px){.ba-g.cg{grid-template-columns:1fr}.ba.ba-chan{padding:16px 12px}}
+  @media (max-width:720px){.reels.rp3{grid-template-columns:repeat(3,1fr);gap:10px}.reels.rp3 .reel h4{font-size:12px}.reels.rp3 .reel p{display:none}}
+  /* hover zoom preview (desktop) */
+  .zp{position:fixed;z-index:400;pointer-events:none;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 30px 70px -20px rgba(40,20,28,.45),0 0 0 1px rgba(0,0,0,.06);opacity:0;transform:scale(.96);transition:opacity .16s,transform .16s}
+  .zp.on{opacity:1;transform:none}
+  .zp img,.zp video{display:block;width:100%;height:auto;will-change:transform}
+  .zp small{position:absolute;left:10px;bottom:10px;max-width:calc(100% - 20px);background:rgba(22,19,20,.78);color:#fff;font-size:12px;font-weight:700;padding:5px 10px;border-radius:99px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .zp small:empty{display:none}
+  [data-zoom] .img,[data-zoom] .ba-fr img{cursor:zoom-in}
+
   /* ===== PLATFORM ===== */
   .hdr nav a.nav-pf{color:#fff;background:var(--ink);display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:99px;margin:-7px 0;text-decoration:none!important;transition:background .15s}
   .hdr nav a.nav-pf:hover,.hdr nav a.nav-pf.active{background:var(--rose-deep);color:#fff}
@@ -744,18 +768,33 @@
           </div>
         </div>
         <div class="row-title"><b>01</b><span>광고 · 릴스 영상</span><small>메타 광고 1건 · 브랜드 릴스 · AI 영상</small></div>
-        <div class="g3 reels four">
+        <div class="g3 reels rp3" data-zoom>
           <div class="reel"><div class="img vid"><span class="badge">META AD</span><video src="videos/rp_meta_ad.mp4" poster="videos/rp_meta_ad.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="메타 광고 영상"></video></div><h4>메타 광고 영상</h4><p>‘한 겹으로 보습 잠금’ 제형 소구 광고</p></div>
           <div class="reel"><div class="img vid"><span class="badge">REELS</span><video src="videos/rp_reel_review.mp4" poster="videos/rp_reel_review.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="실제 후기 릴스"></video></div><h4>실제 후기 릴스</h4><p>스마트스토어 후기를 활용한 숏폼</p></div>
           <div class="reel"><div class="img vid"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_ing.mp4" poster="videos/rp_ai_ing.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="성분 모션 영상"></video></div><h4>성분 모션 영상</h4><p>제형과 성분을 한 번에 보여주는 AI 영상</p></div>
-          <div class="reel"><div class="img vid dpr" data-dpv role="button" tabindex="0" aria-label="라파앤코 상세페이지 미리보기. 스크롤해서 보고, 클릭하면 설명과 전체 페이지가 열려요"><span class="badge">DETAIL PAGE</span><span class="badge r">SCROLL ↕</span><div class="dpr-scroll"><img src="images/rp_detail_strip.jpg" alt="라파앤코 상세페이지 전체 미리보기" loading="lazy"></div></div><h4>상세페이지 리뉴얼</h4><p>스크롤해서 보고, 클릭하면 설명이 열려요</p></div>
         </div>
-        <div class="row-title sec"><b>02</b><span>주요 작업물</span><small>광고 소재 · 단상자 · 채널 · 상세페이지 리뉴얼</small></div>
-        <div class="p2-media" data-gallery>
-          <div><div class="img"><img src="images/rp_ad_magnifier.jpg" alt="메타 광고 소재" loading="lazy"></div><p class="cap">메타 광고 소재 · 성분 소구</p></div>
-          <div><div class="img fit"><img src="images/rp_box_board.jpg" alt="타깃을 고려한 단상자 디자인" loading="lazy"></div><p class="cap">타깃을 고려한 단상자 디자인</p></div>
-          <div><div class="img top"><img src="images/rp_before.jpg" alt="기존 인스타그램" loading="lazy"></div><p class="cap">Before · 기존 인스타그램</p></div>
-          <div><div class="img top"><img src="images/rp_after.jpg" alt="운영 후 인스타그램" loading="lazy"></div><p class="cap">After · 운영 후 인스타그램</p></div>
+        <div class="row-title sec"><b>02</b><span>주요 작업물 · BEFORE → AFTER</span><small>기존 브랜드 콘텐츠와 내가 만든 결과물 비교 · 마우스를 올리면 크게 보여요</small></div>
+        <div class="ba ba-chan" data-zoom>
+          <div class="ba-cmps">
+            <div class="ba-cmp">
+              <div class="ba-cmp-h"><b>01</b><h4>메타 광고 소재</h4><span class="ba-shift"><s>감성 · 선물 무드</s>→<em>효과 근거 · 후기</em></span></div>
+              <div class="ba-g cg">
+                <div class="ba-s b"><span class="ba-lbl b">BEFORE · 기존 광고</span><div class="cth n3" data-gallery><div class="img"><img src="images/rp_cmp_mb1.jpg" alt="기존 메타 광고 1 · 일상 회복 선물 무드" loading="lazy"></div><div class="img"><img src="images/rp_cmp_mb2.jpg" alt="기존 메타 광고 2 · 선물 박스 컷" loading="lazy"></div><div class="img"><img src="images/rp_cmp_mb3.jpg" alt="기존 메타 광고 3 · 따뜻한 마음을 전하는 선물" loading="lazy"></div></div><p class="ba-cap">"소중한 사람의 일상 회복을 응원하는 마음" 같은 감성·선물 문구 중심</p></div>
+                <span class="ba-arrow">→</span>
+                <div class="ba-s a"><span class="ba-lbl a">AFTER · 내가 만든 광고</span><div class="cth n3" data-gallery><div class="img"><img src="images/rp_cmp_ma1.jpg" alt="비포·애프터 광고 · 촉촉한 보습막" loading="lazy"></div><div class="img"><img src="images/rp_cmp_ma2.jpg" alt="성분 소구 광고 · 성분부터 보세요" loading="lazy"></div><div class="img"><img src="images/rp_cmp_ma3.jpg" alt="제형 소구 광고 · 한 겹으로 보습 잠금" loading="lazy"></div></div><p class="ba-cap">비포·애프터 · 성분 · 제형으로 "왜 이 크림인지"를 보여주는 소재</p></div>
+                <div class="ba-note"><h5>바꾼 점</h5><ul><li>감성 문구 대신 <b>체험단 비포·애프터</b>와 <b>제형 클로즈업</b>으로 효과를 눈으로 보여줬어요.</li><li>특허 원료 2종 · 무향 · 약산성 · 비건 인증 · 자극시험 완료 등 <b>구매 판단 근거</b>를 한 장에 담았어요.</li><li>하단 띠 CTA로 <b>스마트스토어 구매 동선</b>을 바로 연결했어요.</li></ul><p class="ba-why"><b>왜?</b> 예민해진 피부의 고객은 선물 무드보다 "내 피부에 맞는지"를 먼저 확인하기 때문이에요.</p></div>
+              </div>
+            </div>
+            <div class="ba-cmp">
+              <div class="ba-cmp-h"><b>02</b><h4>인스타그램 채널</h4><span class="ba-shift"><s>행사 · 기록 피드</s>→<em>고객 질문 중심 정보 피드</em></span></div>
+              <div class="ba-g cg">
+                <div class="ba-s b"><span class="ba-lbl b">BEFORE · 기존 공식 계정</span><div class="cth n2" data-gallery><div class="img"><img src="images/rp_cmp_ib1.jpg" alt="기존 인스타그램 프로필" loading="lazy" style="object-position:50% 0"></div><div class="img"><img src="images/rp_cmp_ib2.jpg" alt="기존 인스타그램 피드" loading="lazy" style="object-position:50% 0"></div></div><p class="ba-cap">세미나 · 생산 현장 · 인증서 등 브랜드 기록 위주의 피드</p></div>
+                <span class="ba-arrow">→</span>
+                <div class="ba-s a"><span class="ba-lbl a">AFTER · 내가 운영한 계정</span><div class="cth n2" data-gallery><div class="img"><img src="images/rp_cmp_ia1.jpg" alt="운영한 인스타그램 프로필" loading="lazy" style="object-position:50% 0"></div><div class="img"><img src="images/rp_cmp_ia2.jpg" alt="운영한 인스타그램 피드" loading="lazy" style="object-position:50% 0"></div></div><p class="ba-cap">판매처 · 자주 묻는 질문 · 임상 리포트 · 브랜드 스토리로 채운 피드</p></div>
+                <div class="ba-note"><h5>바꾼 점</h5><ul><li>하이라이트를 <b>제품 · FAQ · 만나는 곳 · REVIEW</b>로 정리해 처음 온 사람도 필요한 정보를 바로 찾게 했어요.</li><li>행사 기록 대신 <b>고객이 궁금해하는 정보</b>(판매처, 자주 묻는 질문, 임상 리포트)를 앞에 고정했어요.</li><li>베이지 · 코랄 톤과 같은 레이아웃으로 <b>피드 분위기를 통일</b>했어요.</li></ul></div>
+              </div>
+            </div>
+          </div>
         </div>
         <style>
           .ba{--coral:#E0795C;--coral-50:#FDF1EC;--gray:#8C8587;margin-top:26px;background:var(--pink-50);border-radius:14px;padding:34px 34px 30px}
@@ -844,7 +883,7 @@
             .ba-src{text-align:left}
           }
         </style>
-        <div class="ba" id="ba">
+        <div class="ba" id="ba" data-zoom>
           <div class="ba-head">
             <div>
               <div class="ba-kicker">DETAIL PAGE RENEWAL</div>
@@ -958,10 +997,6 @@
           .dpv-page{max-width:860px;margin:0 auto;background:#fff}
           .dpv-page img{display:block;width:100%;height:auto}
         </style>
-        <div class="dpv" id="dpv" role="dialog" aria-modal="true" aria-label="라파앤코 상세페이지 전체 보기" hidden>
-          <div class="dpv-bar"><b>라파앤코 온코 베리어 크림 상세페이지</b><button class="dpv-x" type="button" aria-label="닫기">✕</button></div>
-          <div class="dpv-page"><div class="dpv-info"><span class="k">DETAIL PAGE</span><h4>라파앤코 온코 베리어 크림 상세페이지</h4><p>평점과 실구매 후기로 신뢰를 먼저 보여준 뒤, 제품 소개와 5가지 맞춤 포인트, 인증·판매처·FAQ로 이어지도록 구성한 상세페이지입니다. 움직이는 GIF 3개를 포함해 19개 섹션이 하나의 페이지로 이어집니다.</p><div class="tags"><span class="tag">상세페이지 리뉴얼</span><span class="tag">GIF 모션</span><span class="tag">공동 작업</span></div></div><img loading="lazy" src="images/rp_detail/01.gif" alt="상세페이지 01 평점"><img loading="lazy" src="images/rp_detail/02.jpg" alt="상세페이지 02 리얼 리뷰"><img loading="lazy" src="images/rp_detail/03.jpg" alt="상세페이지 03 추천 대상"><img loading="lazy" src="images/rp_detail/04.jpg" alt="상세페이지 04 히어로 제품"><img loading="lazy" src="images/rp_detail/05.gif" alt="상세페이지 05 피부 고민"><img loading="lazy" src="images/rp_detail/06.jpg" alt="상세페이지 06 브랜드 메시지"><img loading="lazy" src="images/rp_detail/07.jpg" alt="상세페이지 07 5가지 맞춤"><img loading="lazy" src="images/rp_detail/08.gif" alt="상세페이지 08 필요한 것만"><img loading="lazy" src="images/rp_detail/09.jpg" alt="상세페이지 09 전성분·특허"><img loading="lazy" src="images/rp_detail/10.jpg" alt="상세페이지 10 제형 맞춤"><img loading="lazy" src="images/rp_detail/11.jpg" alt="상세페이지 11 사용 컷"><img loading="lazy" src="images/rp_detail/12.jpg" alt="상세페이지 12 사용법·만족도"><img loading="lazy" src="images/rp_detail/13.jpg" alt="상세페이지 13 용기 맞춤"><img loading="lazy" src="images/rp_detail/14.jpg" alt="상세페이지 14 안심 맞춤"><img loading="lazy" src="images/rp_detail/15.jpg" alt="상세페이지 15 마음 맞춤·스토리"><img loading="lazy" src="images/rp_detail/16.jpg" alt="상세페이지 16 판매처"><img loading="lazy" src="images/rp_detail/17.jpg" alt="상세페이지 17 제품 정보·FAQ"><img loading="lazy" src="images/rp_detail/18.jpg" alt="상세페이지 18 사용 시 주의사항"><img loading="lazy" src="images/rp_detail/19.jpg" alt="상세페이지 19 아웃트로"></div>
-        </div>
         <div class="works after">
           <div class="box-title"><h3>PROJECTS &amp; WORK</h3><small>2026.10 — 2026.12</small></div>
           <div class="works-cols">
@@ -985,7 +1020,7 @@
             </div>
           </div>
         </div>
-        <div class="view-all"><button class="pill" data-modal="m-rapha">PROPOSAL · 작업물 전체 보기 (카드뉴스 · AI 이미지 · 상세페이지) →</button></div>
+        <div class="view-all"><button class="pill" data-modal="m-rapha">PROPOSAL · 작업물 전체 보기 (카드뉴스 · 광고 · AI 이미지 · 패키지) →</button></div>
       </div>
 
       <!-- P3 -->
@@ -1463,11 +1498,7 @@
         </div>
       </div>
       <div class="m-sec">
-        <div class="row-title"><b>04</b><span>상세페이지 리뉴얼</span><small>스크롤해서 전체 흐름을 볼 수 있어요 · 공동 작업</small></div>
-        <div class="dp" data-gallery><div class="img"><img src="images/rp_dp01.jpg" alt="상세페이지 1" loading="lazy"></div><div class="img"><img src="images/rp_dp02.jpg" alt="상세페이지 2" loading="lazy"></div><div class="img"><img src="images/rp_dp03.jpg" alt="상세페이지 3" loading="lazy"></div><div class="img"><img src="images/rp_dp04.jpg" alt="상세페이지 4" loading="lazy"></div><div class="img"><img src="images/rp_dp05.jpg" alt="상세페이지 5" loading="lazy"></div><div class="img"><img src="images/rp_dp06.jpg" alt="상세페이지 6" loading="lazy"></div><div class="img"><img src="images/rp_dp07.jpg" alt="상세페이지 7" loading="lazy"></div><div class="img"><img src="images/rp_dp08.jpg" alt="상세페이지 8" loading="lazy"></div><div class="img"><img src="images/rp_dp09.jpg" alt="상세페이지 9" loading="lazy"></div><div class="img"><img src="images/rp_dp10.jpg" alt="상세페이지 10" loading="lazy"></div><div class="img"><img src="images/rp_dp11.jpg" alt="상세페이지 11" loading="lazy"></div><div class="img"><img src="images/rp_dp12.jpg" alt="상세페이지 12" loading="lazy"></div><div class="img"><img src="images/rp_dp13.jpg" alt="상세페이지 13" loading="lazy"></div><div class="img"><img src="images/rp_dp14.jpg" alt="상세페이지 14" loading="lazy"></div><div class="img"><img src="images/rp_dp15.jpg" alt="상세페이지 15" loading="lazy"></div><div class="img"><img src="images/rp_dp16.jpg" alt="상세페이지 16" loading="lazy"></div><div class="img"><img src="images/rp_dp17.jpg" alt="상세페이지 17" loading="lazy"></div><div class="img"><img src="images/rp_dp18.jpg" alt="상세페이지 18" loading="lazy"></div><div class="img"><img src="images/rp_dp19.jpg" alt="상세페이지 19" loading="lazy"></div></div>
-      </div>
-      <div class="m-sec">
-        <div class="row-title"><b>05</b><span>단상자 · 패키지 · 카카오톡</span><small>타깃의 불편을 보완한 패키지 설계</small></div>
+        <div class="row-title"><b>04</b><span>단상자 · 패키지 · 카카오톡</span><small>타깃의 불편을 보완한 패키지 설계</small></div>
         <div class="m-g4" data-gallery>
           <div><div class="img fit"><img src="images/rp_box_board.jpg" alt="단상자 시안 보드" loading="lazy"></div><p class="cap">단상자 시안 보드</p></div>
           <div><div class="img fit"><img src="images/rp_box_final.jpg" alt="단상자 완성 예시" loading="lazy"></div><p class="cap">단상자 완성 예시</p></div>
@@ -1591,6 +1622,56 @@
     addEventListener('keydown',e=>{if(e.key==='Escape'&&!dpv.hidden)closeDpv()});
   }
 }
+</script>
+<script>
+  // ----- hover zoom: inside [data-zoom], hovering a picture/video shows it large beside the cursor (desktop only) -----
+  (function(){
+    if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+    var zp=document.createElement('div');zp.className='zp';zp.setAttribute('aria-hidden','true');document.body.appendChild(zp);
+    var src=null,med=null,tall=0,timer=null;
+    function target(e){
+      var root=e.target.closest&&e.target.closest('[data-zoom]');if(!root)return null;
+      var fr=e.target.closest('.ba-fr');if(fr){var im=e.target.tagName==='IMG'?e.target:null;return im}
+      var box=e.target.closest('.img');if(!box||!root.contains(box))return null;
+      return box.querySelector('video')||box.querySelector('img');
+    }
+    function size(el){
+      var w0,h0;
+      if(med.tagName==='VIDEO'){w0=med.videoWidth||el.videoWidth||9;h0=med.videoHeight||el.videoHeight||16}
+      else{w0=el.naturalWidth||1;h0=el.naturalHeight||1}
+      var ar=h0/w0,maxH=innerHeight*.86,maxW=Math.min(innerWidth*.42,620),w,h;
+      if(ar>2.4){w=Math.min(420,maxW);h=Math.min(maxH,w*ar);tall=Math.max(0,w*ar-h)}
+      else{w=Math.min(maxW,maxH/ar);h=w*ar;tall=0}
+      var r=el.getBoundingClientRect(),right=(r.left+r.width/2)<innerWidth/2,x;
+      x=right?r.right+22:r.left-w-22;
+      if(x+w>innerWidth-12)x=innerWidth-w-12; if(x<12)x=12;
+      zp.style.width=w+'px';zp.style.height=h+'px';zp.style.left=x+'px';zp.style.top=Math.max(10,(innerHeight-h)/2)+'px';
+    }
+    function show(el,e){
+      src=el;zp.innerHTML='';
+      if(el.tagName==='VIDEO'){med=document.createElement('video');med.muted=true;med.loop=true;med.playsInline=true;med.autoplay=true;med.poster=el.poster;med.src=el.currentSrc||el.src;med.addEventListener('loadedmetadata',function(){if(src===el)size(el)});}
+      else{med=document.createElement('img');med.src=el.currentSrc||el.src;med.alt='';}
+      zp.appendChild(med);var cap=document.createElement('small');cap.textContent=el.getAttribute('alt')||el.getAttribute('aria-label')||'';zp.appendChild(cap);
+      size(el);move(e);zp.classList.add('on');
+      if(med.tagName==='VIDEO'){var p=med.play();if(p&&p.catch)p.catch(function(){})}
+    }
+    function move(e){
+      if(!src||!tall||!med)return;
+      var r=src.getBoundingClientRect(),k=Math.min(1,Math.max(0,(e.clientY-r.top)/Math.max(1,r.height)));
+      med.style.transform='translateY('+(-tall*k)+'px)';
+    }
+    function hide(){clearTimeout(timer);src=null;zp.classList.remove('on');if(med&&med.tagName==='VIDEO'){try{med.pause()}catch(_){}}}
+    document.addEventListener('mouseover',function(e){
+      var el=target(e);if(el===src)return;clearTimeout(timer);
+      if(!el){hide();return}
+      if(document.body.classList.contains('shield'))return;
+      timer=setTimeout(function(){show(el,e)},110);
+    });
+    document.addEventListener('mousemove',move,{passive:true});
+    addEventListener('scroll',function(){if(src)size(src)},{passive:true});
+    document.addEventListener('mousedown',hide);
+    addEventListener('blur',hide);
+  })();
 </script>
 <!-- ===== STORY INTRO (private share copy only; injected by 배포용_비공개버전_만들기.py) ===== -->
 <style>
