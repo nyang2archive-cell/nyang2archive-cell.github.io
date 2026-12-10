@@ -529,7 +529,8 @@
   .ba-s.b .cth .img{filter:saturate(.75)}
   #ba .ba-fr{height:240px}
   #ba .ba-s.b .ba-fr{height:200px}
-  #ba .ba-frame{width:min(220px,100%)}
+  #ba .ba-frame{width:min(236px,100%)}
+  #ba .ba-scr{aspect-ratio:9/17.5}
   @media (max-width:1000px){.ba-g.cg{grid-template-columns:1fr 1fr}.cth.n2{max-width:none}}
   @media (max-width:640px){.ba-g.cg{grid-template-columns:1fr}.ba.ba-chan{padding:16px 12px}}
   @media (max-width:720px){.reels.rp3{grid-template-columns:repeat(3,1fr);gap:10px}.reels.rp3 .reel h4{font-size:12px}.reels.rp3 .reel p{display:none}}
@@ -957,7 +958,6 @@
                 <div class="ba-shift" data-c="sh"><s>제품 설명</s>→<em>고객 평점</em></div>
                 <h5>바뀐 부분</h5><ul data-c="what"></ul>
                 <h5>왜 바꿨나</h5><p class="ba-whyt" data-c="why"></p>
-                <p class="ba-ref" data-c="ref"></p>
               </div>
               <label class="ba-sync"><input type="checkbox" data-ba="sync" checked> 두 화면 함께 스크롤</label>
               <p class="ba-hint">핸드폰 화면을 스크롤하거나 위 버튼을 누르면 두 화면이 같은 부분으로 이동해요. 회색 표시는 기존의 문제, 주황 표시는 바뀐 부분이에요.</p>
@@ -986,17 +986,14 @@
           }
           var ST=[
             {t:'첫 화면 3초',bt:'판매자 설명으로 시작',s:'제품 설명',e:'고객 평점',
-             w:['"민감해진 피부 케어 솔루션"과 인증 배지로 열던 첫 화면을 <b>평점 4.94 / 5 · 리뷰 84건</b>으로 바꿨어요.','정지 이미지 대신 평점이 올라가는 <b>카운트업 GIF</b>를 넣었어요.','후기가 <b>첫 화면 바로 아래</b>에서 시작돼요. 기존에는 Q&amp;A를 지나 약 4번째 화면에서 나왔어요.'],
-             y:'암 환자·보호자의 67.8%는 다른 환자의 경험을 먼저 찾아봐요. 판매자의 설명보다 <b>다른 고객이 매긴 숫자</b>가 첫 3초 안에 신뢰를 줘서, 바로 나가는 사람을 줄일 수 있어요.',
-             r:'근거 · SBS Biz 2025.11.26 · 평점후기형 도입부 p.146 · 3초 법칙 p.185'},
+             w:['"민감해진 피부 케어 솔루션"과 인증 배지로 열던 첫 화면을 <b>평점 4.94 / 5 · 리뷰 84건</b>으로 바꿨어요.','정지 이미지 대신 평점이 올라가는 <b>카운트업 GIF</b>를 넣었어요.'],
+             y:'암 환자·보호자의 67.8%는 다른 환자의 경험을 먼저 찾아봐요. 판매자의 설명보다 <b>다른 고객이 매긴 숫자</b>가 첫 3초 안에 신뢰를 줘서, 바로 나가는 사람을 줄일 수 있어요.'},
             {t:'타겟 정의',bt:'타겟 불분명',s:'누구나 사용 가능',e:'이런 분에게 추천',
-             w:['"암경험자만 사용해야 하나요? NO"처럼 흐려졌던 타겟을 <b>체크리스트</b>로 바꿨어요.','<b>당사자</b>(치료로 건조·예민해진 피부, 냄새에 예민)와 <b>구매자</b>(가족·지인 선물)로 나눴어요.','히어로 카피도 "암 경험자를 위해 처음부터 다시 설계한"으로 타겟을 직접 불러요.'],
-             y:'"누구나"는 결국 아무에게도 닿지 않아요. 직접 쓰는 사람과 <b>선물하는 가족</b> 모두가 "내 얘기"라고 느껴야 구매로 이어지기 때문이에요.',
-             r:'근거 · 타겟 설정 p.74–79 · p.90'},
+             w:['"암경험자만 사용해야 하나요? NO"처럼 흐려졌던 타겟을 <b>체크리스트</b>로 바꿨어요.','<b>당사자</b>(치료로 건조·예민해진 피부, 냄새에 예민)와 <b>구매자</b>(가족·지인 선물)로 나눴어요.'],
+             y:'"누구나"는 결국 아무에게도 닿지 않아요. 직접 쓰는 사람과 <b>선물하는 가족</b> 모두가 "내 얘기"라고 느껴야 구매로 이어지기 때문이에요.'},
             {t:'성분 설명',bt:'읽기 힘든 성분 표',s:'NO·YES List 표',e:'한 문장 + GIF',
-             w:['NO List 12개 · YES List 11개 표를 <b>"뺄 것은 빼고, 필요한 것만"</b> 한 문장과 GIF로 줄였어요.','전성분과 특허 근거는 <b>그 뒤에</b> 두어 필요한 사람만 자세히 읽게 했어요.'],
-             y:'긴 표는 읽히지 않고 넘겨져요. 예민한 피부의 고객이 가장 궁금한 "자극 성분이 없는지"를 <b>한눈에 기억</b>하게 하고, 확인하고 싶은 사람에게만 근거를 보여주려고요.',
-             r:'근거 · 텍스트 피로도 p.85 · GIF 활용 p.33–34'}
+             w:['NO List 12개 · YES List 11개 표를 <b>"뺄 것은 빼고, 필요한 것만"</b> 한 문장과 GIF로 줄였어요.'],
+             y:'긴 표는 읽히지 않고 넘겨져요. 예민한 피부의 고객이 가장 궁금한 "자극 성분이 없는지"를 <b>한눈에 기억</b>하게 하고, 확인하고 싶은 사람에게만 근거를 보여주려고요.'}
           ];
           var card=ba.querySelector('.ba-card'),c=function(k){return card.querySelector('[data-c="'+k+'"]')},cur=-1,btns=ba.querySelectorAll('[data-step-go]');
           function pts(scr){
@@ -1015,7 +1012,7 @@
           function show(i){
             if(i===cur)return;cur=i;var d=ST[i];
             c('n').textContent='0'+(i+1);c('t').textContent=d.t;c('sh').innerHTML='<s>'+d.s+'</s>→<em>'+d.e+'</em>';
-            c('what').innerHTML=d.w.map(function(x){return '<li>'+x+'</li>'}).join('');c('why').innerHTML=d.y;c('ref').textContent=d.r;
+            c('what').innerHTML=d.w.map(function(x){return '<li>'+x+'</li>'}).join('');c('why').innerHTML=d.y;
             btns.forEach(function(b,k){b.classList.toggle('on',k===i)});
           }
           var jumping=false,jt=null;
