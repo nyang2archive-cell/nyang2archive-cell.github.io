@@ -968,7 +968,16 @@
           .ba-frame::before{content:"";position:absolute;top:14px;left:50%;transform:translateX(-50%);width:64px;height:18px;border-radius:12px;background:#161314;z-index:3}
           .ba-scr{position:relative;aspect-ratio:246/520;border-radius:28px;overflow-y:auto;overscroll-behavior:contain;background:#fff;scrollbar-width:none}
           .ba-scr::-webkit-scrollbar{display:none}
-          .ba-pg{position:relative}
+          .ba-pg{position:relative;padding-top:30px;background:#fff}
+          .ba-phones{position:relative}
+          .ba-link{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:5;overflow:visible;opacity:0;transition:opacity .25s}
+          .ba-link.on{opacity:1}
+          .ba-link path{fill:none;stroke:var(--rose-deep);stroke-width:2.2;stroke-linecap:round}
+          .ba-link .ring{fill:rgba(176,74,106,.12);stroke:var(--rose-deep);stroke-width:2;animation:baRing 1.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+          .ba-link .dot{fill:var(--rose-deep)}
+          @keyframes baRing{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}
+          @media (max-width:1000px){.ba-link{display:none}}
+          @media (prefers-reduced-motion:reduce){.ba-link .ring{animation:none}}
           .ba-scr img,.ba-fr img{display:block;width:100%;height:auto}
           .ba-ph.b .ba-scr{filter:saturate(.75)}
           .ba-mark{position:absolute;left:0;right:0;height:0;border-top:2px dashed;z-index:2;pointer-events:none}
@@ -1042,6 +1051,7 @@
             .ba-phones{gap:12px;padding:16px 10px}
             .ba-frame{padding:5px;border-radius:26px}.ba-frame::before{top:9px;width:44px;height:12px}
             .ba-scr{border-radius:21px}
+            .ba-pg{padding-top:20px}
             .ba-shift{margin-left:0}
             .ba-src{text-align:left}
           }
@@ -1158,9 +1168,29 @@
           btns.forEach(function(b){b.addEventListener('click',function(){
             var k=+b.dataset.stepGo,ya=pts(sa)[k],yb=pts(sb)[k];if(ya==null)return;
             jumping=true;clearTimeout(jt);show(k);
-            sa.scrollTo({top:ya,behavior:'smooth'});sb.scrollTo({top:yb,behavior:'smooth'});
+            var off=sa.firstElementChild.offsetTop+parseFloat(getComputedStyle(sa.firstElementChild).paddingTop)||30;sa.scrollTo({top:Math.max(0,ya-off),behavior:'smooth'});sb.scrollTo({top:Math.max(0,yb-off),behavior:'smooth'});
             jt=setTimeout(function(){jumping=false},900);
           })});
+          // connector: changed spot on the AFTER phone -> change card
+          var AN=[{x:.8,y:430},{x:.9,y:390},{x:.77,y:210}],phs=ba.querySelector('.ba-phones'),NS='http://www.w3.org/2000/svg';
+          var svg=document.createElementNS(NS,'svg');svg.setAttribute('class','ba-link');svg.setAttribute('aria-hidden','true');
+          svg.innerHTML='<path/><circle class="ring" r="13"/><circle class="dot" r="4.5"/>';phs.appendChild(svg);
+          var lp=svg.querySelector('path'),lr=svg.querySelector('.ring'),ld=svg.querySelector('.dot'),lraf=0;
+          function drawLink(){lraf=0;
+            var im=sa.querySelector('img[data-step="'+cur+'"]'),h=card.querySelector('h4');
+            if(!im||!h||!phs.offsetParent){svg.classList.remove('on');return}
+            var P=phs.getBoundingClientRect(),S=sa.getBoundingClientRect(),I=im.getBoundingClientRect(),C=card.getBoundingClientRect(),H=h.getBoundingClientRect();
+            if(C.left<S.right){svg.classList.remove('on');return}
+            var a=AN[cur],ax=I.left+I.width*a.x,ay=I.top+a.y*I.width/(+im.getAttribute('width'));
+            var vis=ay>S.top+26&&ay<S.bottom-10;svg.classList.toggle('on',vis);if(!vis)return;
+            ax-=P.left;ay-=P.top;var bx=C.left-P.left-2,by=H.top+H.height/2-P.top,dx=(bx-ax)*.55;
+            lp.setAttribute('d','M'+(ax+13)+' '+ay+' C'+(ax+13+dx)+' '+ay+' '+(bx-dx)+' '+by+' '+bx+' '+by);
+            lr.setAttribute('cx',ax);lr.setAttribute('cy',ay);ld.setAttribute('cx',bx);ld.setAttribute('cy',by);
+          }
+          function link2(){if(!lraf)lraf=requestAnimationFrame(drawLink)}
+          sa.addEventListener('scroll',link2,{passive:true});addEventListener('scroll',link2,{passive:true});addEventListener('resize',link2);
+          sa.querySelectorAll('img').forEach(function(im){im.addEventListener('load',link2)});
+          var _show=show;show=function(i){_show(i);link2()};
           show(0);
           if(window.ResizeObserver){new ResizeObserver(update).observe(sb);}else{addEventListener('load',update);addEventListener('resize',update);}
           function link(f,t){f.addEventListener('scroll',function(){if(!sync.checked||lock||jumping)return;lock=true;t.scrollTop=mapTo(f,t);requestAnimationFrame(function(){lock=false})},{passive:true})}
