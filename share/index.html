@@ -588,6 +588,9 @@
   /* Rapha&Co: highlighter on key phrases */
   .pane .desc mark{background:linear-gradient(transparent 58%,var(--pink-200) 58%);color:var(--rose-deep);font-weight:700;padding:0 2px;border-radius:2px}
   .ba-card li b,.ba-whyt b,.ba-chan .ba-note li b,.ba-card li b,.ba-chan .ba-whyt b{background:linear-gradient(transparent 58%,var(--pink-200) 58%);color:var(--rose-deep)!important;font-weight:700;padding:0 2px;border-radius:2px}
+  /* phones: carousels are swiped, not tapped */
+  .car{touch-action:pan-y}
+  @media (hover:none){.car .zone{display:none!important}}
   /* ===== PLATFORM ===== */
   .hdr nav a.nav-pf{color:#fff;background:var(--ink);display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:99px;margin:-7px 0;text-decoration:none!important;transition:background .15s}
   .hdr nav a.nav-pf:hover,.hdr nav a.nav-pf.active{background:var(--rose-deep);color:#fff}
@@ -1692,7 +1695,7 @@
     lb.classList.toggle('tall',im.naturalHeight/im.naturalWidth>1.9);lb.scrollTop=0;lb.querySelector('.p').style.display=lb.querySelector('.n').style.display=group.length>1?'':'none'};
   const canHover=matchMedia('(hover:hover)').matches;
   document.querySelectorAll('[data-gallery] .img').forEach(box=>{if(!box.querySelector('img'))return;box.addEventListener('click',e=>{
-    if(e.target.closest('.zone'))return;if(box.closest('.deck')&&!canHover)return;
+    if(e.target.closest('.zone'))return;if(box.closest('.deck')&&!canHover)return;if(box._swiped&&Date.now()-box._swiped<450)return;
     const im0=box._cur||box.querySelector('img'),im=im0._orig||im0;group=[...box.closest('[data-gallery]').querySelectorAll('.img:not(.dup) img')];show(group.indexOf(im));lb.classList.add('open');document.body.style.overflow='hidden'})});
 
   // ----- instagram carousels: hover right edge peeks next, click moves -----
@@ -1702,7 +1705,20 @@
     r.addEventListener('mouseenter',()=>{peek=i<n-1?1:0;draw()});r.addEventListener('mouseleave',()=>{peek=0;draw()});
     l.addEventListener('mouseenter',()=>{peek=i>0?-1:0;draw()});l.addEventListener('mouseleave',()=>{peek=0;draw()});
     r.addEventListener('click',e=>{e.stopPropagation();i=(i+1)%n;peek=canHover&&i<n-1?1:0;draw()});
-    l.addEventListener('click',e=>{e.stopPropagation();i=Math.max(0,i-1);peek=0;draw()});draw()});
+    l.addEventListener('click',e=>{e.stopPropagation();i=Math.max(0,i-1);peek=0;draw()});
+    // touch: drag with a finger like an Instagram carousel
+    let sx=0,sy=0,dx=0,drag=false,axis=null;
+    c.addEventListener('touchstart',e=>{const t=e.touches[0];sx=t.clientX;sy=t.clientY;dx=0;drag=true;axis=null},{passive:true});
+    c.addEventListener('touchmove',e=>{if(!drag)return;const t=e.touches[0],mx=t.clientX-sx,my=t.clientY-sy;
+      if(axis===null&&(Math.abs(mx)>6||Math.abs(my)>6))axis=Math.abs(mx)>Math.abs(my)?'x':'y';
+      if(axis!=='x')return;if(e.cancelable)e.preventDefault();dx=mx;
+      let off=dx/c.clientWidth*100;if((i===0&&dx>0)||(i===n-1&&dx<0))off*=.35;
+      tr.style.transition='none';tr.style.transform=`translateX(${-(i*100)+off}%)`},{passive:false});
+    const end=()=>{if(!drag)return;drag=false;tr.style.transition='';
+      if(axis==='x'){const w=c.clientWidth;if(dx<-w*.15&&i<n-1)i++;else if(dx>w*.15&&i>0)i--;c._swiped=Date.now()}
+      peek=0;draw()};
+    c.addEventListener('touchend',end);c.addEventListener('touchcancel',end);
+    draw()});
 
   // ----- AI brand deck: three stacked cards, hover cycles -----
   document.querySelectorAll('.deck').forEach(d=>{const orig=[...d.querySelectorAll('.img')];let order=[...orig],t=null;
@@ -1710,7 +1726,10 @@
     if(canHover){d.addEventListener('mouseenter',()=>{next();t=setInterval(next,1600)});d.addEventListener('mouseleave',()=>{clearInterval(t);if(d.classList.contains('sq')){order=[...orig];draw()}})}
     else d.addEventListener('click',next)});
   const closeLb=()=>{lb.classList.remove('open');if(!document.querySelector('.modal.open'))document.body.style.overflow=''};
-  lb.querySelector('.c').onclick=closeLb;lb.querySelector('.p').onclick=()=>show(idx-1);lb.querySelector('.n').onclick=()=>show(idx+1);
+  lb.querySelector('.c').onclick=closeLb;
+  // lightbox: swipe left/right on phones
+  {let lx=0,ly=0;lb.addEventListener('touchstart',e=>{lx=e.touches[0].clientX;ly=e.touches[0].clientY},{passive:true});
+   lb.addEventListener('touchend',e=>{const t=e.changedTouches[0],mx=t.clientX-lx,my=t.clientY-ly;if(group.length>1&&Math.abs(mx)>50&&Math.abs(mx)>Math.abs(my)*1.4)show(idx+(mx<0?1:-1))},{passive:true})}lb.querySelector('.p').onclick=()=>show(idx-1);lb.querySelector('.n').onclick=()=>show(idx+1);
   lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('lb-in'))closeLb()});
   addEventListener('keydown',e=>{
     if(lb.classList.contains('open')){if(e.key==='Escape')closeLb();if(e.key==='ArrowLeft')show(idx-1);if(e.key==='ArrowRight')show(idx+1);return}
