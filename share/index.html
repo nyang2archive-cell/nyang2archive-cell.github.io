@@ -545,12 +545,20 @@
   [data-zoom] .img,[data-zoom] .ba-fr img{cursor:zoom-in}
 
   /* Rapha&Co: one comparison at a time */
-  .cp-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
-  .cp-tabs button{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:10px 18px;font:inherit;font-size:14px;font-weight:700;color:var(--ink-2);cursor:pointer;transition:background .15s,color .15s,border-color .15s}
-  .cp-tabs button b{font-family:var(--display);font-weight:400;font-size:16px;color:var(--rose)}
-  .cp-tabs button:hover{border-color:var(--rose-deep);color:var(--rose-deep)}
-  .cp-tabs button.on{background:var(--ink);border-color:var(--ink);color:#fff}
-  .cp-tabs button.on b{color:var(--pink-300)}
+  .cp-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:6px 0 18px}
+  .cp-tabs button{position:relative;display:flex;align-items:center;gap:12px;text-align:left;border:2px solid var(--pink-300);background:#fff;border-radius:16px;padding:16px 18px;font:inherit;color:var(--ink);cursor:pointer;box-shadow:0 10px 24px -16px rgba(150,60,90,.45);transition:transform .18s,box-shadow .18s,border-color .18s,background .18s,color .18s}
+  .cp-tabs button b{font-family:var(--display);font-weight:400;font-size:30px;line-height:1;color:var(--rose)}
+  .cp-tabs .cp-t{display:flex;flex-direction:column;gap:3px;font-size:17px;font-weight:800;letter-spacing:-.01em}
+  .cp-tabs .cp-t small{font-size:12px;font-weight:600;color:var(--ink-3)}
+  .cp-tabs .cp-go{margin-left:auto;font-style:normal;font-size:12px;font-weight:800;color:#fff;background:var(--rose-deep);padding:6px 11px;border-radius:99px;white-space:nowrap}
+  .cp-tabs button:hover{transform:translateY(-3px);border-color:var(--rose-deep);box-shadow:0 16px 30px -16px rgba(150,60,90,.6)}
+  .cp-tabs button.on{background:linear-gradient(135deg,#E0795C,var(--rose-deep));border-color:transparent;color:#fff;box-shadow:0 16px 32px -14px rgba(200,80,90,.7)}
+  .cp-tabs button.on b,.cp-tabs button.on .cp-t small{color:rgba(255,255,255,.88)}
+  .cp-tabs button.on .cp-go{display:none}
+  .cp-tabs button.on::after{content:"보는 중";margin-left:auto;font-size:12px;font-weight:800;background:rgba(255,255,255,.22);padding:6px 11px;border-radius:99px;white-space:nowrap}
+  .cp-tabs:not(.touched) button:not(.on){animation:cpPulse 1.8s ease-in-out infinite}
+  .cp-tabs:not(.touched) button:not(.on)+button:not(.on){animation-delay:.3s}
+  @keyframes cpPulse{0%,100%{box-shadow:0 10px 24px -16px rgba(150,60,90,.45),0 0 0 0 rgba(224,121,92,.45)}50%{box-shadow:0 10px 24px -16px rgba(150,60,90,.45),0 0 0 7px rgba(224,121,92,0)}}
   [data-cp][hidden],.ba-chan[hidden]{display:none!important}
   #ba[data-cp]{margin-top:0}
   .ba-chan .ba-note{background:#fff;border:1px solid var(--line);border-left:4px solid #E0795C;border-radius:12px;box-shadow:0 14px 30px -20px rgba(120,60,80,.4)}
@@ -559,7 +567,8 @@
   .ba-chan .ba-note ul+h5{margin-top:14px}
   .ba-chan .ba-whyt{font-size:13px;color:var(--ink-2);line-height:1.6;margin-top:6px;background:#FDF1EC;border-radius:8px;padding:9px 11px}
   .ba-chan .ba-whyt b{color:var(--ink)}
-  @media (max-width:640px){.cp-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.cp-tabs button{justify-content:center;gap:4px;padding:8px 4px;font-size:12px}.cp-tabs button b{font-size:13px}}
+  @media (max-width:1000px){.cp-tabs .cp-go,.cp-tabs button.on::after{display:none}}
+  @media (max-width:640px){.cp-tabs{gap:6px}.cp-tabs button{flex-direction:column;justify-content:center;text-align:center;gap:4px;padding:10px 4px;border-radius:12px}.cp-tabs button b{font-size:18px}.cp-tabs .cp-t{font-size:13px;align-items:center}.cp-tabs .cp-t small{display:none}}
   /* Rapha&Co row 01: results + blurred 'more' tile */
   .g6.reels.rp6{align-items:start;grid-template-columns:repeat(5,1fr);gap:16px}
   @media (max-width:1000px){.g6.reels.rp6{grid-template-columns:repeat(3,1fr);gap:10px}}
@@ -829,7 +838,7 @@
           <div class="reel"><button type="button" class="more-tile" data-modal="m-rapha" aria-label="또 다른 콘텐츠 39종 보기"><span class="mt-bg" aria-hidden="true"><img src="images/rp_msg1.jpg" alt="" loading="lazy"><img src="images/rp_ai01.jpg" alt="" loading="lazy"><img src="images/rp_lab1.jpg" alt="" loading="lazy"><img src="images/rp_ai03.jpg" alt="" loading="lazy"></span><span class="mt-txt"><b>+39</b><em>또 다른 콘텐츠<br>39종 보기 →</em><small>카드뉴스 · 광고 소재 · AI 이미지 · 패키지</small></span></button><h4>PROPOSAL 전체 보기</h4><p>눌러서 작업물 41종을 한 번에 보기</p></div>
         </div>
         <div class="row-title sec"><b>02</b><span>주요 작업물 · BEFORE → AFTER</span><small>버튼을 눌러 기존 콘텐츠와 내가 만든 결과물을 하나씩 비교해 보세요</small></div>
-        <div class="cp-tabs" role="tablist" aria-label="비교할 작업물"><button type="button" role="tab" class="on" aria-selected="true" data-cp-go="0"><b>01</b>메타 광고</button><button type="button" role="tab" aria-selected="false" data-cp-go="1"><b>02</b>인스타그램</button><button type="button" role="tab" aria-selected="false" data-cp-go="2"><b>03</b>상세페이지</button></div>
+        <div class="cp-tabs" role="tablist" aria-label="비교할 작업물"><button type="button" role="tab" class="on" aria-selected="true" data-cp-go="0"><b>01</b><span class="cp-t">메타 광고<small>기존 광고 vs 내가 만든 광고</small></span><i class="cp-go">눌러서 비교 →</i></button><button type="button" role="tab" aria-selected="false" data-cp-go="1"><b>02</b><span class="cp-t">인스타그램<small>기존 계정 vs 운영한 계정</small></span><i class="cp-go">눌러서 비교 →</i></button><button type="button" role="tab" aria-selected="false" data-cp-go="2"><b>03</b><span class="cp-t">상세페이지<small>기존 vs 리뉴얼 스크롤 비교</small></span><i class="cp-go">눌러서 비교 →</i></button></div>
         <div class="ba ba-chan" data-zoom>
           <div class="ba-cmps">
             <div class="ba-cmp" data-cp="0">
@@ -1782,7 +1791,7 @@
     var chan=document.querySelector('.ba-chan'),panels=document.querySelectorAll('[data-cp]');
     tabs.forEach(function(t){t.addEventListener('click',function(){
       var k=t.dataset.cpGo;
-      tabs.forEach(function(b){var on=b===t;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});
+      tabs.forEach(function(b){var on=b===t;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});t.parentNode.classList.add('touched');
       panels.forEach(function(p){p.hidden=p.dataset.cp!==k});
       chan.hidden=k==='2';
       dispatchEvent(new Event('resize'));
