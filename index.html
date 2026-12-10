@@ -503,16 +503,26 @@
 
   /* Rapha&Co compact layout + before/after thumbs */
   .reels.rp3{grid-template-columns:repeat(3,1fr);max-width:840px;margin:0 auto}
-  .reels.rp3 .img{aspect-ratio:4/5}
+  .reels.rp3{align-items:start}
+  .m-vids{align-items:start}
+  .img.vid.nat video{object-fit:contain}
   .ba.ba-chan{margin-top:0;padding:22px 24px 22px}
   .ba-g.cg{grid-template-columns:1fr 26px 1fr .9fr}
   .cth{display:grid;gap:8px}
   .cth.n3{grid-template-columns:repeat(3,1fr)}
   .cth.n2{grid-template-columns:repeat(2,1fr);max-width:78%}
   .cth .img{aspect-ratio:4/5;border-radius:8px}
-  .cth.n1{grid-template-columns:1fr;width:min(210px,100%)}
-  .cth .img.full{aspect-ratio:540/1500}
-  .cth .img.full img{object-fit:contain}
+  .ba-chan .ba-s{text-align:center}
+  .ba-chan .ba-cap{text-align:left}
+  .deck.sq{width:min(230px,62%);aspect-ratio:1/1;margin:14px auto 22px}
+  .deck.sq .img{border-radius:10px;background:#F7F1EE}
+  .deck.sq .img.ct img{object-fit:contain}
+  .deck.sq .img[data-pos="1"]{transform:translate(17%,3%) rotate(6deg) scale(.92)}
+  .deck.sq .img[data-pos="2"]{transform:translate(-17%,5%) rotate(-6deg) scale(.88)}
+  .ba-s.b .deck.sq .img{filter:saturate(.8)}
+  .ba-frame.ig{width:min(236px,100%);margin:4px auto 0}
+  .ba-frame.ig .ba-scr{aspect-ratio:9/17.5}
+  .ba-frame.ig .ba-scr img{display:block;width:100%;height:auto}
   .ba-s.b .cth .img{filter:saturate(.75)}
   #ba .ba-fr{height:240px}
   #ba .ba-s.b .ba-fr{height:200px}
@@ -810,12 +820,12 @@
           </div>
         </div>
         <div class="g6 reels">
-          <div class="reel"><div class="img vid"><span class="badge">REELS 01</span><video src="videos/reels01.mp4" poster="videos/reels01.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="챌린지 유행의 시작"></video></div><h4>챌린지 유행의 시작</h4><p>인형 키링으로 풀어낸 10초 트렌드형 숏폼</p></div>
-          <div class="reel"><div class="img vid"><span class="badge">REELS 02</span><video src="videos/reels02.mp4" poster="images/rl_poster2.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="10초 립 추천 릴스"></video></div><h4>10초 립 추천 릴스</h4><p>뷰티 제품 추천 숏폼</p></div>
-          <div class="reel"><div class="img vid"><span class="badge">REELS 03</span><video src="videos/reels04.mp4" poster="images/rl_poster4.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="아이폰 음성 촬영 꿀팁 릴스"></video></div><h4>아이폰 음성 촬영 꿀팁</h4><p>저장을 부르는 정보형 숏폼</p></div>
-          <div class="reel"><div class="img vid"><span class="badge">REELS 04</span><video src="videos/reels03.mp4" poster="images/rl_poster3.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="무쌍 메이크업 POV 릴스"></video></div><h4>무쌍 메이크업 POV 릴스</h4><p>트렌드 밈을 활용한 뷰티 숏폼</p></div>
-          <div class="reel"><div class="img vid"><span class="badge">REELS 05</span><video src="videos/reels05.mp4" poster="images/rl_poster5.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="이디야 X 리락쿠마 굿즈 언박싱 릴스"></video></div><h4>이디야 X 리락쿠마 굿즈 언박싱</h4><p>출시 당일 정보 전달형 숏폼</p></div>
-          <div class="reel"><div class="img vid"><span class="badge">REELS 06</span><video src="videos/reels06.mp4" poster="videos/reels06.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="카피바라 체험 정보 릴스"></video></div><h4>3,500원 카피바라 체험</h4><p>가성비 나들이 정보형 숏폼</p></div>
+          <div class="reel"><div class="img vid nat" style="aspect-ratio:406/720"><span class="badge">REELS 01</span><video src="videos/reels01.mp4" poster="videos/reels01.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="챌린지 유행의 시작"></video></div><h4>챌린지 유행의 시작</h4><p>인형 키링으로 풀어낸 10초 트렌드형 숏폼</p></div>
+          <div class="reel"><div class="img vid nat" style="aspect-ratio:406/720"><span class="badge">REELS 02</span><video src="videos/reels02.mp4" poster="images/rl_poster2.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="10초 립 추천 릴스"></video></div><h4>10초 립 추천 릴스</h4><p>뷰티 제품 추천 숏폼</p></div>
+          <div class="reel"><div class="img vid nat" style="aspect-ratio:406/720"><span class="badge">REELS 03</span><video src="videos/reels04.mp4" poster="images/rl_poster4.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="아이폰 음성 촬영 꿀팁 릴스"></video></div><h4>아이폰 음성 촬영 꿀팁</h4><p>저장을 부르는 정보형 숏폼</p></div>
+          <div class="reel"><div class="img vid nat" style="aspect-ratio:406/720"><span class="badge">REELS 04</span><video src="videos/reels03.mp4" poster="images/rl_poster3.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="무쌍 메이크업 POV 릴스"></video></div><h4>무쌍 메이크업 POV 릴스</h4><p>트렌드 밈을 활용한 뷰티 숏폼</p></div>
+          <div class="reel"><div class="img vid nat" style="aspect-ratio:406/720"><span class="badge">REELS 05</span><video src="videos/reels05.mp4" poster="images/rl_poster5.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="이디야 X 리락쿠마 굿즈 언박싱 릴스"></video></div><h4>이디야 X 리락쿠마 굿즈 언박싱</h4><p>출시 당일 정보 전달형 숏폼</p></div>
+          <div class="reel"><div class="img vid nat" style="aspect-ratio:406/720"><span class="badge">REELS 06</span><video src="videos/reels06.mp4" poster="videos/reels06.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="카피바라 체험 정보 릴스"></video></div><h4>3,500원 카피바라 체험</h4><p>가성비 나들이 정보형 숏폼</p></div>
         </div>
         <div class="row-title sec"><b>+</b><span>릴스 인사이트</span><small>트렌드형은 보내기, 정보형은 저장</small></div>
         <div class="g3 ins keep" data-gallery>
@@ -845,9 +855,9 @@
         </div>
         <div class="row-title"><b>01</b><span>광고 · 릴스 영상</span><small>메타 광고 1건 · 브랜드 릴스 · AI 영상</small></div>
         <div class="g3 reels rp3" data-zoom>
-          <div class="reel"><div class="img vid"><span class="badge">META AD</span><video src="videos/rp_meta_ad.mp4" poster="videos/rp_meta_ad.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="메타 광고 영상"></video></div><h4>메타 광고 영상</h4><p>‘한 겹으로 보습 잠금’ 제형 소구 광고</p></div>
-          <div class="reel"><div class="img vid"><span class="badge">REELS</span><video src="videos/rp_reel_review.mp4" poster="videos/rp_reel_review.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="실제 후기 릴스"></video></div><h4>실제 후기 릴스</h4><p>스마트스토어 후기를 활용한 숏폼</p></div>
-          <div class="reel"><div class="img vid"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_ing.mp4" poster="videos/rp_ai_ing.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="성분 모션 영상"></video></div><h4>성분 모션 영상</h4><p>제형과 성분을 한 번에 보여주는 AI 영상</p></div>
+          <div class="reel"><div class="img vid nat" style="aspect-ratio:1080/1440"><span class="badge">META AD</span><video src="videos/rp_meta_ad.mp4" poster="videos/rp_meta_ad.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="메타 광고 영상"></video></div><h4>메타 광고 영상</h4><p>‘한 겹으로 보습 잠금’ 제형 소구 광고</p></div>
+          <div class="reel"><div class="img vid nat" style="aspect-ratio:1080/1920"><span class="badge">REELS</span><video src="videos/rp_reel_review.mp4" poster="videos/rp_reel_review.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="실제 후기 릴스"></video></div><h4>실제 후기 릴스</h4><p>스마트스토어 후기를 활용한 숏폼</p></div>
+          <div class="reel"><div class="img vid nat" style="aspect-ratio:1440/1792"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_ing.mp4" poster="videos/rp_ai_ing.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="성분 모션 영상"></video></div><h4>성분 모션 영상</h4><p>제형과 성분을 한 번에 보여주는 AI 영상</p></div>
         </div>
         <div class="row-title sec"><b>02</b><span>주요 작업물 · BEFORE → AFTER</span><small>기존 브랜드 콘텐츠와 내가 만든 결과물 비교 · 마우스를 올리면 크게 보여요</small></div>
         <div class="ba ba-chan" data-zoom>
@@ -855,18 +865,18 @@
             <div class="ba-cmp">
               <div class="ba-cmp-h"><b>01</b><h4>메타 광고 소재</h4><span class="ba-shift"><s>감성 · 선물 무드</s>→<em>효과 근거 · 후기</em></span></div>
               <div class="ba-g cg">
-                <div class="ba-s b"><span class="ba-lbl b">BEFORE · 기존 광고</span><div class="cth n3" data-gallery><div class="img"><img src="images/rp_cmp_mb1.jpg" alt="기존 메타 광고 1 · 일상 회복 선물 무드" loading="lazy"></div><div class="img"><img src="images/rp_cmp_mb2.jpg" alt="기존 메타 광고 2 · 선물 박스 컷" loading="lazy"></div><div class="img"><img src="images/rp_cmp_mb3.jpg" alt="기존 메타 광고 3 · 따뜻한 마음을 전하는 선물" loading="lazy"></div></div><p class="ba-cap">"소중한 사람의 일상 회복을 응원하는 마음" 같은 감성·선물 문구 중심</p></div>
+                <div class="ba-s b"><span class="ba-lbl b">BEFORE · 기존 광고 3종</span><div class="deck sq" data-gallery><div class="img"><img src="images/rp_cmp_mb2.jpg" alt="기존 메타 광고 · 따뜻한 마음을 전하는 선물" loading="lazy"></div><div class="img"><img src="images/rp_cmp_mb3.jpg" alt="기존 메타 광고 · 일상 회복 선물 박스" loading="lazy"></div><div class="img"><img src="images/rp_cmp_mb1.jpg" alt="기존 메타 광고 · 일상 회복을 응원하는 마음" loading="lazy"></div></div><p class="ba-cap">"소중한 사람의 일상 회복을 응원하는 마음" 같은 감성·선물 문구 중심</p></div>
                 <span class="ba-arrow">→</span>
-                <div class="ba-s a"><span class="ba-lbl a">AFTER · 내가 만든 광고</span><div class="cth n3" data-gallery><div class="img"><img src="images/rp_cmp_ma1.jpg" alt="비포·애프터 광고 · 촉촉한 보습막" loading="lazy"></div><div class="img"><img src="images/rp_cmp_ma2.jpg" alt="성분 소구 광고 · 성분부터 보세요" loading="lazy"></div><div class="img"><img src="images/rp_cmp_ma3.jpg" alt="제형 소구 광고 · 한 겹으로 보습 잠금" loading="lazy"></div></div><p class="ba-cap">비포·애프터 · 성분 · 제형으로 "왜 이 크림인지"를 보여주는 소재</p></div>
+                <div class="ba-s a"><span class="ba-lbl a">AFTER · 내가 만든 광고 3종</span><div class="deck sq" data-gallery><div class="img"><img src="images/rp_cmp_ma2.jpg" alt="성분 소구 광고 · 성분부터 보세요" loading="lazy"></div><div class="img ct"><img src="images/rp_cmp_ma3.jpg" alt="제형 소구 광고 · 한 겹으로 보습 잠금" loading="lazy"></div><div class="img"><img src="images/rp_cmp_ma1.jpg" alt="비포·애프터 광고 · 촉촉한 보습막" loading="lazy"></div></div><p class="ba-cap">비포·애프터 · 성분 · 제형으로 "왜 이 크림인지"를 보여주는 소재</p></div>
                 <div class="ba-note"><h5>바꾼 점</h5><ul><li>감성 문구 대신 <b>체험단 비포·애프터</b>와 <b>제형 클로즈업</b>으로 효과를 눈으로 보여줬어요.</li><li>특허 원료 2종 · 무향 · 약산성 · 비건 인증 · 자극시험 완료 등 <b>구매 판단 근거</b>를 한 장에 담았어요.</li><li>하단 띠 CTA로 <b>스마트스토어 구매 동선</b>을 바로 연결했어요.</li></ul><p class="ba-why"><b>왜?</b> 예민해진 피부의 고객은 선물 무드보다 "내 피부에 맞는지"를 먼저 확인하기 때문이에요.</p></div>
               </div>
             </div>
             <div class="ba-cmp">
               <div class="ba-cmp-h"><b>02</b><h4>인스타그램 채널</h4><span class="ba-shift"><s>행사 · 기록 피드</s>→<em>고객 질문 중심 정보 피드</em></span></div>
               <div class="ba-g cg">
-                <div class="ba-s b"><span class="ba-lbl b">BEFORE · 기존 공식 계정</span><div class="cth n1" data-gallery><div class="img full"><img src="images/rp_cmp_ib.jpg" alt="기존 공식 인스타그램 계정" width="540" height="1500" loading="lazy"></div></div><p class="ba-cap">선물 준비 · 기사 · 세미나 · 입점 소식 등 브랜드 기록 위주의 피드</p></div>
+                <div class="ba-s b"><span class="ba-lbl b">BEFORE · 기존 공식 계정</span><div class="ba-frame ig"><div class="ba-scr"><img src="images/rp_cmp_ib.jpg" alt="기존 공식 인스타그램 계정" width="540" height="1500" loading="lazy"></div></div><p class="ba-cap">선물 준비 · 기사 · 세미나 · 입점 소식 등 브랜드 기록 위주의 피드</p></div>
                 <span class="ba-arrow">→</span>
-                <div class="ba-s a"><span class="ba-lbl a">AFTER · 내가 운영한 계정</span><div class="cth n1" data-gallery><div class="img full"><img src="images/rp_cmp_ia.jpg" alt="내가 운영한 인스타그램 계정" width="540" height="1500" loading="lazy"></div></div><p class="ba-cap">판매처 · 자주 묻는 질문 · 임상 리포트 · 브랜드 스토리로 채운 피드</p></div>
+                <div class="ba-s a"><span class="ba-lbl a">AFTER · 내가 운영한 계정</span><div class="ba-frame ig"><div class="ba-scr"><img src="images/rp_cmp_ia.jpg" alt="내가 운영한 인스타그램 계정" width="540" height="1500" loading="lazy"></div></div><p class="ba-cap">판매처 · 자주 묻는 질문 · 임상 리포트 · 브랜드 스토리로 채운 피드</p></div>
                 <div class="ba-note"><h5>바꾼 점</h5><ul><li>하이라이트를 <b>제품 · FAQ · 만나는 곳 · REVIEW</b>로 정리해 처음 온 사람도 필요한 정보를 바로 찾게 했어요.</li><li>행사 기록 대신 <b>고객이 궁금해하는 정보</b>(판매처, 자주 묻는 질문, 임상 리포트)를 앞에 고정했어요.</li><li>베이지 · 코랄 톤과 같은 레이아웃으로 <b>피드 분위기를 통일</b>했어요.</li></ul></div>
               </div>
             </div>
@@ -1621,8 +1631,8 @@
           <div class="img" title="욕실 창가 제품컷"><img src="images/rp_ai22.jpg" alt="욕실 창가 제품컷" loading="lazy"></div>
         </div>
         <div class="m-vids" style="margin-top:14px">
-          <div class="reel"><div class="img vid"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_cap.mp4" poster="videos/rp_ai_cap.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="뚜껑 열리는 제품 영상"></video></div><h4>뚜껑 열리는 제품 영상</h4><p>AI 이미지로 만든 제품 모션</p></div>
-          <div class="reel"><div class="img vid"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_ing.mp4" poster="videos/rp_ai_ing.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="성분 모션 영상"></video></div><h4>성분 모션 영상</h4><p>성분과 제품을 잇는 AI 영상</p></div>
+          <div class="reel"><div class="img vid nat" style="aspect-ratio:834/1112"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_cap.mp4" poster="videos/rp_ai_cap.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="뚜껑 열리는 제품 영상"></video></div><h4>뚜껑 열리는 제품 영상</h4><p>AI 이미지로 만든 제품 모션</p></div>
+          <div class="reel"><div class="img vid nat" style="aspect-ratio:1440/1792"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_ing.mp4" poster="videos/rp_ai_ing.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="성분 모션 영상"></video></div><h4>성분 모션 영상</h4><p>성분과 제품을 잇는 AI 영상</p></div>
         </div>
       </div>
       <div class="m-sec">
@@ -1634,7 +1644,7 @@
           <div><div class="img fit"><img src="images/rp_kakao1.jpg" alt="카카오톡 채널 메시지 기획" loading="lazy"></div><p class="cap">카카오톡 채널 메시지 기획</p></div>
         </div>
         <div class="m-vids" style="margin-top:14px">
-          <div class="reel"><div class="img vid"><span class="badge">PACKAGE</span><video src="videos/rp_box_unfold.mp4" poster="videos/rp_box_unfold.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="단상자 펼침 영상"></video></div><h4>단상자 펼침 영상</h4><p>전개도와 메시지를 보여주는 패키지 모션</p></div>
+          <div class="reel"><div class="img vid nat" style="aspect-ratio:1080/1350"><span class="badge">PACKAGE</span><video src="videos/rp_box_unfold.mp4" poster="videos/rp_box_unfold.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="단상자 펼침 영상"></video></div><h4>단상자 펼침 영상</h4><p>전개도와 메시지를 보여주는 패키지 모션</p></div>
         </div>
       </div>
     </div>
@@ -1837,7 +1847,7 @@
     function target(e){
       var root=e.target.closest&&e.target.closest('[data-zoom]');if(!root)return null;
       var fr=e.target.closest('.ba-fr');if(fr){var im=e.target.tagName==='IMG'?e.target:null;return im}
-      var box=e.target.closest('.img');if(!box||!root.contains(box))return null;
+      var box=e.target.closest('.img');if(!box||!root.contains(box)||box.closest('.deck'))return null;
       return box.querySelector('video')||box.querySelector('img');
     }
     function size(el){
