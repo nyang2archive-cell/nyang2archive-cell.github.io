@@ -239,6 +239,8 @@
   .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
   .lnk{display:inline-flex;align-items:center;gap:7px;padding:9px 16px;border:1.5px solid var(--ink);background:#fff;border-radius:999px;font-size:13.5px;font-weight:700;letter-spacing:.01em;text-decoration:none;transition:background .15s,color .15s}
   .lnk:hover{background:var(--ink);color:#fff}
+  .lnk-prop{background:var(--pink-200);border-color:var(--rose-deep);color:var(--rose-deep);cursor:pointer;font-family:inherit}
+  .lnk-prop:hover{background:var(--rose-deep);border-color:var(--rose-deep);color:#fff}
   .results.top{margin:0 0 26px}
 
   /* instagram carousel (peek next on right hover) */
@@ -853,7 +855,7 @@
             <p class="desc">암환자의 삶의 질과 회복을 지향하는 더마 스킨케어 브랜드 라파앤코의 브랜드 철학과 제품 가치를 고객에게 효과적으로 전달하기 위한 콘텐츠 마케팅 프로젝트입니다. 타깃 고객의 고민과 정보 탐색 맥락을 고려해 콘텐츠를 구성하고, AI로 마케팅 업무를 효율화했습니다.</p>
             <p class="meta"><b>기간</b>2026.10 – 2026.12</p>
             <p class="meta"><b>단독</b>인스타그램 기획안 · Higgsfield·Claude 캐러셀 제작·게시 · 메타 광고 소재 제작 · 단상자 디자인 기획<br><b>공동</b>브랜드 메시지·타깃 재정립 · 상세페이지 제작 · 블로그 운영 · 카카오톡 선물하기 입점 기획안</p>
-            <div class="links"><a class="lnk" href="https://www.instagram.com/rapha.n.co/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@rapha.n.co</a></div>
+            <div class="links"><a class="lnk" href="https://www.instagram.com/rapha.n.co/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@rapha.n.co</a><button class="lnk lnk-prop" type="button" data-modal="m-rapha">PROPOSAL · 작업물 전체 보기 →</button></div>
           </div>
         </div>
         <div class="row-title"><b>01</b><span>광고 · 릴스 영상</span><small>메타 광고 1건 · 브랜드 릴스 · AI 영상</small></div>
@@ -1156,7 +1158,6 @@
             </div>
           </div>
         </div>
-        <div class="view-all"><button class="pill" data-modal="m-rapha">PROPOSAL · 작업물 전체 보기 (카드뉴스 · 광고 · AI 이미지 · 패키지) →</button></div>
       </div>
 
       <!-- P3 -->
@@ -1782,9 +1783,9 @@
     l.addEventListener('click',e=>{e.stopPropagation();i=Math.max(0,i-1);peek=0;draw()});draw()});
 
   // ----- AI brand deck: three stacked cards, hover cycles -----
-  document.querySelectorAll('.deck').forEach(d=>{const order=[...d.querySelectorAll('.img')];let t=null;
+  document.querySelectorAll('.deck').forEach(d=>{const orig=[...d.querySelectorAll('.img')];let order=[...orig],t=null;
     const draw=()=>order.forEach((c,k)=>{c.dataset.pos=k;if(k===0)d._front=c});const next=()=>{order.push(order.shift());draw()};draw();
-    if(canHover){d.addEventListener('mouseenter',()=>{next();t=setInterval(next,1600)});d.addEventListener('mouseleave',()=>clearInterval(t))}
+    if(canHover){d.addEventListener('mouseenter',()=>{next();t=setInterval(next,1600)});d.addEventListener('mouseleave',()=>{clearInterval(t);if(d.classList.contains('sq')){order=[...orig];draw()}})}
     else d.addEventListener('click',next)});
   const closeLb=()=>{lb.classList.remove('open');if(!document.querySelector('.modal.open'))document.body.style.overflow=''};
   lb.querySelector('.c').onclick=closeLb;lb.querySelector('.p').onclick=()=>show(idx-1);lb.querySelector('.n').onclick=()=>show(idx+1);
