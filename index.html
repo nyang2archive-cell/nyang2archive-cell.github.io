@@ -574,11 +574,9 @@
   .more-tile:hover .mt-txt{background:linear-gradient(180deg,rgba(60,24,38,.35),rgba(150,60,90,.7))}
   .more-tile:focus-visible{outline:2px solid var(--rose-deep);outline-offset:3px}
   @media (max-width:640px){.mt-txt{gap:4px;padding:8px}.mt-txt b{font-size:28px}.mt-txt em{font-size:12px}.mt-txt small{display:none}}
-  /* Rapha&Co row 01: sets fan out sideways on hover */
-  .fan{position:fixed;z-index:400;display:flex;gap:8px;pointer-events:none;opacity:0;transform:scaleX(.25);transition:opacity .18s,transform .32s cubic-bezier(.2,.7,.2,1)}
-  .fan.on{opacity:1;transform:none}
-  .fan img{display:block;flex:none;object-fit:cover;border-radius:8px;background:#fff;box-shadow:0 18px 40px -16px rgba(40,20,28,.5)}
-  .rp6 .set .img{cursor:zoom-in}
+  /* Rapha&Co: highlighter on key phrases */
+  .pane .desc mark{background:linear-gradient(transparent 58%,var(--pink-200) 58%);color:var(--ink);font-weight:700;padding:0 1px}
+  .ba-card li b,.ba-whyt b,.ba-chan .ba-note li b{background:linear-gradient(transparent 56%,#F9D3C6 56%);padding:0 1px}
   /* ===== PLATFORM ===== */
   .hdr nav a.nav-pf{color:#fff;background:var(--ink);display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:99px;margin:-7px 0;text-decoration:none!important;transition:background .15s}
   .hdr nav a.nav-pf:hover,.hdr nav a.nav-pf.active{background:var(--rose-deep);color:#fff}
@@ -888,7 +886,7 @@
           </div>
           <div>
             <div class="tags"><span class="tag">브랜드 SNS 운영</span><span class="tag">메타 광고</span><span class="tag">상세페이지</span><span class="tag">Higgsfield·Claude</span></div>
-            <p class="desc">암환자의 삶의 질과 회복을 지향하는 더마 스킨케어 브랜드 라파앤코의 브랜드 철학과 제품 가치를 고객에게 효과적으로 전달하기 위한 콘텐츠 마케팅 프로젝트입니다. 타깃 고객의 고민과 정보 탐색 맥락을 고려해 콘텐츠를 구성하고, AI로 마케팅 업무를 효율화했습니다.</p>
+            <p class="desc">암환자의 삶의 질과 회복을 지향하는 더마 스킨케어 브랜드 라파앤코의 <mark>브랜드 철학과 제품 가치</mark>를 고객에게 효과적으로 전달하기 위한 콘텐츠 마케팅 프로젝트입니다. <mark>타깃 고객의 고민과 정보 탐색 맥락</mark>을 고려해 콘텐츠를 구성하고, <mark>AI로 마케팅 업무를 효율화</mark>했습니다.</p>
             <p class="meta"><b>기간</b>2026.10 – 2026.12</p>
             <p class="meta"><b>단독</b>인스타그램 기획안 · Higgsfield·Claude 캐러셀 제작·게시 · 메타 광고 소재 제작 · 단상자 디자인 기획<br><b>공동</b>브랜드 메시지·타깃 재정립 · 상세페이지 제작 · 블로그 운영 · 카카오톡 선물하기 입점 기획안</p>
             <div class="links"><a class="lnk" href="https://www.instagram.com/rapha.n.co/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>rapha.n.co</a><button class="lnk lnk-prop" type="button" data-modal="m-rapha">PROPOSAL · 작업물 전체 보기 →</button></div>
@@ -899,8 +897,8 @@
           <div class="reel"><div class="img vid v34"><span class="badge">META AD</span><video src="videos/rp_meta_ad.mp4" poster="videos/rp_meta_ad.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="메타 광고 영상"></video></div><h4>메타 광고 영상</h4><p>‘한 겹으로 보습 잠금’ 제형 소구 광고</p></div>
           <div class="reel"><div class="img vid v34"><span class="badge">REELS</span><video src="videos/rp_reel_review.mp4" poster="videos/rp_reel_review.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="실제 후기 릴스"></video></div><h4>실제 후기 릴스</h4><p>스마트스토어 후기를 활용한 숏폼</p></div>
           <div class="reel"><div class="img vid v34"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_ing.mp4" poster="videos/rp_ai_ing.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="성분 모션 영상"></video></div><h4>성분 모션 영상</h4><p>제형과 성분을 한 번에 보여주는 AI 영상</p></div>
-          <div class="reel"><div class="set" data-gallery><div class="img"><img src="images/rp_rev1.jpg" alt="실제 후기 캐러셀 1" loading="lazy"><span class="badge r">8장</span></div><div class="img" hidden><img src="images/rp_rev2.jpg" alt="실제 후기 캐러셀 2" loading="lazy"></div><div class="img" hidden><img src="images/rp_rev3.jpg" alt="실제 후기 캐러셀 3" loading="lazy"></div><div class="img" hidden><img src="images/rp_rev4.jpg" alt="실제 후기 캐러셀 4" loading="lazy"></div><div class="img" hidden><img src="images/rp_rev5.jpg" alt="실제 후기 캐러셀 5" loading="lazy"></div><div class="img" hidden><img src="images/rp_rev6.jpg" alt="실제 후기 캐러셀 6" loading="lazy"></div><div class="img" hidden><img src="images/rp_rev7.jpg" alt="실제 후기 캐러셀 7" loading="lazy"></div><div class="img" hidden><img src="images/rp_rev8.jpg" alt="실제 후기 캐러셀 8" loading="lazy"></div></div><h4>실제 후기 캐러셀</h4><p>카드뉴스 8장 · 눌러서 넘겨 보기</p></div>
-          <div class="reel"><div class="set" data-gallery><div class="img"><img src="images/rp_gift1.jpg" alt="선물 스토리 광고 1" loading="lazy"><span class="badge r">3장</span></div><div class="img" hidden><img src="images/rp_gift2.jpg" alt="선물 스토리 광고 2" loading="lazy"></div><div class="img" hidden><img src="images/rp_gift3.jpg" alt="선물 스토리 광고 3" loading="lazy"></div></div><h4>선물 스토리 광고</h4><p>메타 광고 소재 3장</p></div>
+          <div class="reel" data-gallery><div class="img car"><div class="track"><img src="images/rp_rev1.jpg" alt="실제 후기 캐러셀 1" loading="lazy"><img src="images/rp_rev2.jpg" alt="실제 후기 캐러셀 2" loading="lazy"><img src="images/rp_rev3.jpg" alt="실제 후기 캐러셀 3" loading="lazy"><img src="images/rp_rev4.jpg" alt="실제 후기 캐러셀 4" loading="lazy"><img src="images/rp_rev5.jpg" alt="실제 후기 캐러셀 5" loading="lazy"><img src="images/rp_rev6.jpg" alt="실제 후기 캐러셀 6" loading="lazy"><img src="images/rp_rev7.jpg" alt="실제 후기 캐러셀 7" loading="lazy"><img src="images/rp_rev8.jpg" alt="실제 후기 캐러셀 8" loading="lazy"></div><span class="zone l" aria-label="이전 사진"></span><span class="zone r" aria-label="다음 사진"></span><span class="cnt">1/8</span></div><h4>실제 후기 캐러셀</h4><p>카드뉴스 8장 · 오른쪽을 눌러 넘겨 보기</p></div>
+          <div class="reel" data-gallery><div class="img car"><div class="track"><img src="images/rp_gift1.jpg" alt="선물 스토리 광고 1" loading="lazy"><img src="images/rp_gift2.jpg" alt="선물 스토리 광고 2" loading="lazy"><img src="images/rp_gift3.jpg" alt="선물 스토리 광고 3" loading="lazy"></div><span class="zone l" aria-label="이전 사진"></span><span class="zone r" aria-label="다음 사진"></span><span class="cnt">1/3</span></div><h4>선물 스토리 광고</h4><p>메타 광고 소재 3장 · 오른쪽을 눌러 넘겨 보기</p></div>
           <div class="reel"><button type="button" class="more-tile" data-modal="m-rapha" aria-label="또 다른 콘텐츠 38종 보기"><span class="mt-bg" aria-hidden="true"><img src="images/rp_msg1.jpg" alt="" loading="lazy"><img src="images/rp_ai01.jpg" alt="" loading="lazy"><img src="images/rp_lab1.jpg" alt="" loading="lazy"><img src="images/rp_ai03.jpg" alt="" loading="lazy"></span><span class="mt-txt"><b>+38</b><em>또 다른 콘텐츠<br>38종 보기 →</em><small>카드뉴스 · 광고 소재 · AI 이미지 · 패키지</small></span></button><h4>PROPOSAL 전체 보기</h4><p>눌러서 작업물 41종을 한 번에 보기</p></div>
         </div>
         <div class="row-title sec"><b>02</b><span>주요 작업물 · BEFORE → AFTER</span><small>버튼을 눌러 기존 콘텐츠와 내가 만든 결과물을 하나씩 비교해 보세요</small></div>
@@ -1938,7 +1936,7 @@
     function target(e){
       var root=e.target.closest&&e.target.closest('[data-zoom]');if(!root)return null;
       var fr=e.target.closest('.ba-fr');if(fr){var im=e.target.tagName==='IMG'?e.target:null;return im}
-      var box=e.target.closest('.img');if(!box||!root.contains(box)||box.closest('.deck,.set'))return null;
+      var box=e.target.closest('.img');if(!box||!root.contains(box)||box.closest('.deck,.set,.car'))return null;
       return box.querySelector('video')||box.querySelector('img');
     }
     function size(el){
@@ -1991,29 +1989,6 @@
       chan.hidden=k==='2';
       dispatchEvent(new Event('resize'));
     })});
-  })();
-</script>
-<script>
-  // ----- Rapha&Co row 01: hovering a set (+8장 / +3장) spreads its pages sideways (desktop) -----
-  (function(){
-    if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
-    var fan=document.createElement('div');fan.className='fan';fan.setAttribute('aria-hidden','true');document.body.appendChild(fan);
-    function hide(){fan.classList.remove('on')}
-    document.querySelectorAll('.rp6 .set').forEach(function(set){
-      set.addEventListener('mouseenter',function(){
-        if(document.body.classList.contains('shield'))return;
-        var imgs=[].slice.call(set.querySelectorAll('.img img')),box=set.querySelector('.img:not([hidden])').getBoundingClientRect();
-        var n=imgs.length,gap=8,ar=box.height/box.width,h=Math.min(box.height*1.2,innerHeight*.7),w=h/ar,maxW=innerWidth-40;
-        if(n*w+(n-1)*gap>maxW){w=(maxW-(n-1)*gap)/n;h=w*ar}
-        var total=n*w+(n-1)*gap,cx=box.left+box.width/2,left=Math.max(20,Math.min(innerWidth-total-20,cx-total/2)),top=Math.max(10,Math.min(innerHeight-h-10,box.top+box.height/2-h/2));
-        fan.innerHTML='';
-        imgs.forEach(function(im){var c=document.createElement('img');c.src=im.currentSrc||im.src;c.alt='';c.style.width=w+'px';c.style.height=h+'px';fan.appendChild(c)});
-        fan.style.left=left+'px';fan.style.top=top+'px';fan.style.transformOrigin=(cx-left)+'px 50%';
-        fan.classList.remove('on');void fan.offsetWidth;fan.classList.add('on');
-      });
-      set.addEventListener('mouseleave',hide);
-    });
-    addEventListener('scroll',hide,{passive:true});document.addEventListener('mousedown',hide);
   })();
 </script>
 <div class="shield-note" aria-hidden="true">화면 캡처·저장이 제한된 포트폴리오입니다.<br>다시 보려면 화면을 클릭해 주세요.</div>
