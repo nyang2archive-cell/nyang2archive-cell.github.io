@@ -551,20 +551,20 @@
   .cp-tabs .cp-t small{font-size:12px;font-weight:600;color:var(--ink-3)}
   .cp-tabs .cp-go{margin-left:auto;font-style:normal;font-size:12px;font-weight:800;color:#fff;background:var(--rose-deep);padding:6px 11px;border-radius:99px;white-space:nowrap}
   .cp-tabs button:hover{transform:translateY(-3px);border-color:var(--rose-deep);box-shadow:0 16px 30px -16px rgba(150,60,90,.6)}
-  .cp-tabs button.on{background:linear-gradient(135deg,#E0795C,var(--rose-deep));border-color:transparent;color:#fff;box-shadow:0 16px 32px -14px rgba(200,80,90,.7)}
+  .cp-tabs button.on{background:linear-gradient(135deg,var(--rose-deep),#8E3756);border-color:transparent;color:#fff;box-shadow:0 16px 32px -14px rgba(142,55,86,.7)}
   .cp-tabs button.on b,.cp-tabs button.on .cp-t small{color:rgba(255,255,255,.88)}
   .cp-tabs button.on .cp-go{display:none}
   .cp-tabs button.on::after{content:"보는 중";margin-left:auto;font-size:12px;font-weight:800;background:rgba(255,255,255,.22);padding:6px 11px;border-radius:99px;white-space:nowrap}
   .cp-tabs:not(.touched) button:not(.on){animation:cpPulse 1.8s ease-in-out infinite}
   .cp-tabs:not(.touched) button:not(.on)+button:not(.on){animation-delay:.3s}
-  @keyframes cpPulse{0%,100%{box-shadow:0 10px 24px -16px rgba(150,60,90,.45),0 0 0 0 rgba(224,121,92,.45)}50%{box-shadow:0 10px 24px -16px rgba(150,60,90,.45),0 0 0 7px rgba(224,121,92,0)}}
+  @keyframes cpPulse{0%,100%{box-shadow:0 10px 24px -16px rgba(150,60,90,.45),0 0 0 0 rgba(176,74,106,.45)}50%{box-shadow:0 10px 24px -16px rgba(150,60,90,.45),0 0 0 7px rgba(176,74,106,0)}}
   [data-cp][hidden],.ba-chan[hidden]{display:none!important}
   #ba[data-cp]{margin-top:0}
-  .ba-chan .ba-note{background:#fff;border:1px solid var(--line);border-left:4px solid #E0795C;border-radius:12px;box-shadow:0 14px 30px -20px rgba(120,60,80,.4)}
+  .ba-chan .ba-note{background:#fff;border:1px solid var(--line);border-left:4px solid var(--rose-deep);border-radius:12px;box-shadow:0 14px 30px -20px rgba(120,60,80,.4)}
   .ba-chan .ba-note h5{font-size:11.5px;letter-spacing:.08em}
   .ba-chan .ba-note h5+ul{margin-top:6px}
   .ba-chan .ba-note ul+h5{margin-top:14px}
-  .ba-chan .ba-whyt{font-size:13px;color:var(--ink-2);line-height:1.6;margin-top:6px;background:#FDF1EC;border-radius:8px;padding:9px 11px}
+  .ba-chan .ba-whyt{font-size:13px;color:var(--ink-2);line-height:1.6;margin-top:6px;background:var(--pink-100);border-radius:8px;padding:9px 11px}
   .ba-chan .ba-whyt b{color:var(--ink)}
   @media (max-width:1000px){.cp-tabs .cp-go,.cp-tabs button.on::after{display:none}}
   @media (max-width:640px){.cp-tabs{gap:6px}.cp-tabs button{flex-direction:column;justify-content:center;text-align:center;gap:4px;padding:10px 4px;border-radius:12px}.cp-tabs button b{font-size:18px}.cp-tabs .cp-t{font-size:13px;align-items:center}.cp-tabs .cp-t small{display:none}}
@@ -935,7 +935,7 @@
           </div>
         </div>
         <style>
-          .ba{--coral:#E0795C;--coral-50:#FDF1EC;--gray:#8C8587;margin-top:26px;background:var(--pink-50);border-radius:14px;padding:34px 34px 30px}
+          .ba{--coral:#B04A6A;--coral-50:#FCEDF1;--gray:#8C8587;margin-top:26px;background:var(--pink-50);border-radius:14px;padding:34px 34px 30px}
           .ba-head{display:grid;grid-template-columns:minmax(240px,.8fr) 1.6fr;gap:34px;margin-bottom:26px}
           .ba-kicker{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--rose-deep)}
           .ba-head h3{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.95;font-size:clamp(34px,3.8vw,50px);margin-top:8px}
