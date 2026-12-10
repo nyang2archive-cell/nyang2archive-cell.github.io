@@ -544,6 +544,22 @@
   .zp small:empty{display:none}
   [data-zoom] .img,[data-zoom] .ba-fr img{cursor:zoom-in}
 
+  /* Rapha&Co: one comparison at a time */
+  .cp-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+  .cp-tabs button{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:10px 18px;font:inherit;font-size:14px;font-weight:700;color:var(--ink-2);cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+  .cp-tabs button b{font-family:var(--display);font-weight:400;font-size:16px;color:var(--rose)}
+  .cp-tabs button:hover{border-color:var(--rose-deep);color:var(--rose-deep)}
+  .cp-tabs button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+  .cp-tabs button.on b{color:var(--pink-300)}
+  [data-cp][hidden],.ba-chan[hidden]{display:none!important}
+  #ba[data-cp]{margin-top:0}
+  .ba-chan .ba-note{background:#fff;border:1px solid var(--line);border-left:4px solid #E0795C;border-radius:12px;box-shadow:0 14px 30px -20px rgba(120,60,80,.4)}
+  .ba-chan .ba-note h5{font-size:11.5px;letter-spacing:.08em}
+  .ba-chan .ba-note h5+ul{margin-top:6px}
+  .ba-chan .ba-note ul+h5{margin-top:14px}
+  .ba-chan .ba-whyt{font-size:13px;color:var(--ink-2);line-height:1.6;margin-top:6px;background:#FDF1EC;border-radius:8px;padding:9px 11px}
+  .ba-chan .ba-whyt b{color:var(--ink)}
+  @media (max-width:640px){.cp-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.cp-tabs button{justify-content:center;gap:4px;padding:8px 4px;font-size:12px}.cp-tabs button b{font-size:13px}}
   /* ===== PLATFORM ===== */
   .hdr nav a.nav-pf{color:#fff;background:var(--ink);display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:99px;margin:-7px 0;text-decoration:none!important;transition:background .15s}
   .hdr nav a.nav-pf:hover,.hdr nav a.nav-pf.active{background:var(--rose-deep);color:#fff}
@@ -791,25 +807,26 @@
           <div class="reel"><div class="img vid v34"><span class="badge">REELS</span><video src="videos/rp_reel_review.mp4" poster="videos/rp_reel_review.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="실제 후기 릴스"></video></div><h4>실제 후기 릴스</h4><p>스마트스토어 후기를 활용한 숏폼</p></div>
           <div class="reel"><div class="img vid v34"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_ing.mp4" poster="videos/rp_ai_ing.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="성분 모션 영상"></video></div><h4>성분 모션 영상</h4><p>제형과 성분을 한 번에 보여주는 AI 영상</p></div>
         </div>
-        <div class="row-title sec"><b>02</b><span>주요 작업물 · BEFORE → AFTER</span><small>기존 브랜드 콘텐츠와 내가 만든 결과물 비교 · 마우스를 올리면 크게 보여요</small></div>
+        <div class="row-title sec"><b>02</b><span>주요 작업물 · BEFORE → AFTER</span><small>버튼을 눌러 기존 콘텐츠와 내가 만든 결과물을 하나씩 비교해 보세요</small></div>
+        <div class="cp-tabs" role="tablist" aria-label="비교할 작업물"><button type="button" role="tab" class="on" aria-selected="true" data-cp-go="0"><b>01</b>메타 광고</button><button type="button" role="tab" aria-selected="false" data-cp-go="1"><b>02</b>인스타그램</button><button type="button" role="tab" aria-selected="false" data-cp-go="2"><b>03</b>상세페이지</button></div>
         <div class="ba ba-chan" data-zoom>
           <div class="ba-cmps">
-            <div class="ba-cmp">
+            <div class="ba-cmp" data-cp="0">
               <div class="ba-cmp-h"><b>01</b><h4>메타 광고 소재</h4><span class="ba-shift"><s>감성 · 선물 무드</s>→<em>효과 근거 · 후기</em></span></div>
               <div class="ba-g cg">
                 <div class="ba-s b"><span class="ba-lbl b">BEFORE · 기존 광고 3종</span><div class="deck sq" data-gallery><div class="img"><img src="images/rp_cmp_mb2.jpg" alt="기존 메타 광고 · 따뜻한 마음을 전하는 선물" loading="lazy"></div><div class="img"><img src="images/rp_cmp_mb3.jpg" alt="기존 메타 광고 · 일상 회복 선물 박스" loading="lazy"></div><div class="img"><img src="images/rp_cmp_mb1.jpg" alt="기존 메타 광고 · 일상 회복을 응원하는 마음" loading="lazy"></div></div><p class="ba-cap">"소중한 사람의 일상 회복을 응원하는 마음" 같은 감성·선물 문구 중심</p></div>
                 <span class="ba-arrow">→</span>
                 <div class="ba-s a"><span class="ba-lbl a">AFTER · 내가 만든 광고 3종</span><div class="deck sq" data-gallery><div class="img"><img src="images/rp_cmp_ma2.jpg" alt="성분 소구 광고 · 성분부터 보세요" loading="lazy"></div><div class="img ct"><img src="images/rp_cmp_ma3.jpg" alt="제형 소구 광고 · 한 겹으로 보습 잠금" loading="lazy"></div><div class="img"><img src="images/rp_cmp_ma1.jpg" alt="비포·애프터 광고 · 촉촉한 보습막" loading="lazy"></div></div><p class="ba-cap">비포·애프터 · 성분 · 제형으로 "왜 이 크림인지"를 보여주는 소재</p></div>
-                <div class="ba-note"><h5>바꾼 점</h5><ul><li>감성 문구 대신 <b>체험단 비포·애프터</b>와 <b>제형 클로즈업</b>으로 효과를 눈으로 보여줬어요.</li><li>특허 원료 2종 · 무향 · 약산성 · 비건 인증 · 자극시험 완료 등 <b>구매 판단 근거</b>를 한 장에 담았어요.</li><li>하단 띠 CTA로 <b>스마트스토어 구매 동선</b>을 바로 연결했어요.</li></ul><p class="ba-why"><b>왜?</b> 예민해진 피부의 고객은 선물 무드보다 "내 피부에 맞는지"를 먼저 확인하기 때문이에요.</p></div>
+                <div class="ba-note"><h5>바뀐 부분</h5><ul><li>감성 문구 대신 <b>체험단 비포·애프터</b>와 <b>제형 클로즈업</b>으로 효과를 눈으로 보여줬어요.</li><li>특허 원료 2종 · 무향 · 약산성 · 비건 인증 · 자극시험 완료 등 <b>구매 판단 근거</b>를 한 장에 담았어요.</li><li>하단 띠 CTA로 <b>스마트스토어 구매 동선</b>을 바로 연결했어요.</li></ul><h5>왜 바꿨나</h5><p class="ba-whyt">예민해진 피부의 고객은 선물 무드보다 <b>"내 피부에 맞는지"</b>를 먼저 확인하기 때문이에요.</p></div>
               </div>
             </div>
-            <div class="ba-cmp">
+            <div class="ba-cmp" data-cp="1" hidden>
               <div class="ba-cmp-h"><b>02</b><h4>인스타그램 채널</h4><span class="ba-shift"><s>행사 · 기록 피드</s>→<em>고객 질문 중심 정보 피드</em></span></div>
               <div class="ba-g cg">
                 <div class="ba-s b"><span class="ba-lbl b">BEFORE · 기존 공식 계정</span><div class="ba-frame ig"><div class="ba-scr"><img src="images/rp_cmp_ib.jpg" alt="기존 공식 인스타그램 계정" width="540" height="1500" loading="lazy"></div></div><p class="ba-cap">선물 준비 · 기사 · 세미나 · 입점 소식 등 브랜드 기록 위주의 피드</p></div>
                 <span class="ba-arrow">→</span>
                 <div class="ba-s a"><span class="ba-lbl a">AFTER · 내가 운영한 계정</span><div class="ba-frame ig"><div class="ba-scr"><img src="images/rp_cmp_ia.jpg" alt="내가 운영한 인스타그램 계정" width="540" height="1500" loading="lazy"></div></div><p class="ba-cap">판매처 · 자주 묻는 질문 · 임상 리포트 · 브랜드 스토리로 채운 피드</p></div>
-                <div class="ba-note"><h5>바꾼 점</h5><ul><li>하이라이트를 <b>제품 · FAQ · 만나는 곳 · REVIEW</b>로 정리해 처음 온 사람도 필요한 정보를 바로 찾게 했어요.</li><li>행사 기록 대신 <b>고객이 궁금해하는 정보</b>(판매처, 자주 묻는 질문, 임상 리포트)를 앞에 고정했어요.</li><li>베이지 · 코랄 톤과 같은 레이아웃으로 <b>피드 분위기를 통일</b>했어요.</li></ul></div>
+                <div class="ba-note"><h5>바뀐 부분</h5><ul><li>하이라이트를 <b>제품 · FAQ · 만나는 곳 · REVIEW</b>로 정리해 처음 온 사람도 필요한 정보를 바로 찾게 했어요.</li><li>행사 기록 대신 <b>고객이 궁금해하는 정보</b>(판매처, 자주 묻는 질문, 임상 리포트)를 앞에 고정했어요.</li><li>베이지 · 코랄 톤과 같은 레이아웃으로 <b>피드 분위기를 통일</b>했어요.</li></ul><h5>왜 바꿨나</h5><p class="ba-whyt">처음 들어온 사람이 <b>"어디서 사지? 나한테 맞을까?"</b>를 바로 확인할 수 있어야 팔로우와 구매로 이어지기 때문이에요.</p></div>
               </div>
             </div>
           </div>
@@ -923,7 +940,7 @@
             .ba-src{text-align:left}
           }
         </style>
-        <div class="ba" id="ba" data-zoom>
+        <div class="ba" id="ba" data-zoom data-cp="2" hidden>
           <div class="ba-head">
             <div>
               <div class="ba-kicker">DETAIL PAGE RENEWAL</div>
@@ -1735,6 +1752,20 @@
     addEventListener('scroll',function(){if(src)size(src)},{passive:true});
     document.addEventListener('mousedown',hide);
     addEventListener('blur',hide);
+  })();
+</script>
+<script>
+  // ----- Rapha&Co comparisons: one panel at a time -----
+  (function(){
+    var tabs=document.querySelectorAll('[data-cp-go]');if(!tabs.length)return;
+    var chan=document.querySelector('.ba-chan'),panels=document.querySelectorAll('[data-cp]');
+    tabs.forEach(function(t){t.addEventListener('click',function(){
+      var k=t.dataset.cpGo;
+      tabs.forEach(function(b){var on=b===t;b.classList.toggle('on',on);b.setAttribute('aria-selected',on)});
+      panels.forEach(function(p){p.hidden=p.dataset.cp!==k});
+      chan.hidden=k==='2';
+      dispatchEvent(new Event('resize'));
+    })});
   })();
 </script>
 <!-- ===== STORY INTRO (private share copy only; injected by 배포용_비공개버전_만들기.py) ===== -->
