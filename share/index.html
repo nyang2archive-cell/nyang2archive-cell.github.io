@@ -507,6 +507,8 @@
   .reels.rp3{align-items:start}
   .m-vids{align-items:start}
   .img.vid.nat video{object-fit:contain}
+  .img.vid.v34{aspect-ratio:3/4}
+  .img.vid.v34 video{object-fit:cover}
   .ba.ba-chan{margin-top:0;padding:22px 24px 22px}
   .ba-g.cg{grid-template-columns:1fr 26px 1fr .9fr}
   .cth{display:grid;gap:8px}
@@ -782,9 +784,9 @@
         </div>
         <div class="row-title"><b>01</b><span>광고 · 릴스 영상</span><small>메타 광고 1건 · 브랜드 릴스 · AI 영상</small></div>
         <div class="g3 reels rp3" data-zoom>
-          <div class="reel"><div class="img vid nat" style="aspect-ratio:1080/1440"><span class="badge">META AD</span><video src="videos/rp_meta_ad.mp4" poster="videos/rp_meta_ad.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="메타 광고 영상"></video></div><h4>메타 광고 영상</h4><p>‘한 겹으로 보습 잠금’ 제형 소구 광고</p></div>
-          <div class="reel"><div class="img vid nat" style="aspect-ratio:1080/1920"><span class="badge">REELS</span><video src="videos/rp_reel_review.mp4" poster="videos/rp_reel_review.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="실제 후기 릴스"></video></div><h4>실제 후기 릴스</h4><p>스마트스토어 후기를 활용한 숏폼</p></div>
-          <div class="reel"><div class="img vid nat" style="aspect-ratio:1440/1792"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_ing.mp4" poster="videos/rp_ai_ing.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="성분 모션 영상"></video></div><h4>성분 모션 영상</h4><p>제형과 성분을 한 번에 보여주는 AI 영상</p></div>
+          <div class="reel"><div class="img vid v34"><span class="badge">META AD</span><video src="videos/rp_meta_ad.mp4" poster="videos/rp_meta_ad.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="메타 광고 영상"></video></div><h4>메타 광고 영상</h4><p>‘한 겹으로 보습 잠금’ 제형 소구 광고</p></div>
+          <div class="reel"><div class="img vid v34"><span class="badge">REELS</span><video src="videos/rp_reel_review.mp4" poster="videos/rp_reel_review.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="실제 후기 릴스"></video></div><h4>실제 후기 릴스</h4><p>스마트스토어 후기를 활용한 숏폼</p></div>
+          <div class="reel"><div class="img vid v34"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_ing.mp4" poster="videos/rp_ai_ing.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="성분 모션 영상"></video></div><h4>성분 모션 영상</h4><p>제형과 성분을 한 번에 보여주는 AI 영상</p></div>
         </div>
         <div class="row-title sec"><b>02</b><span>주요 작업물 · BEFORE → AFTER</span><small>기존 브랜드 콘텐츠와 내가 만든 결과물 비교 · 마우스를 올리면 크게 보여요</small></div>
         <div class="ba ba-chan" data-zoom>
@@ -884,8 +886,6 @@
           .ba-steps button{border:1px solid var(--line);background:#fff;border-radius:99px;padding:6px 11px;font-size:12px;font-weight:700;color:var(--ink-2);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
           .ba-steps button.on{background:var(--coral);border-color:var(--coral);color:#fff}
           .ba-card{margin-top:12px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--coral);border-radius:12px;padding:16px 16px 14px;box-shadow:0 14px 30px -20px rgba(120,60,80,.4)}
-          .ba-card.pop{animation:baPop .45s cubic-bezier(.2,.7,.2,1)}
-          @keyframes baPop{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
           .ba-card-k{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--ink-3)}
           .ba-card-k b{color:var(--coral)}
           .ba-card h4{font-size:18px;font-weight:800;margin-top:4px;letter-spacing:-.01em}
@@ -900,6 +900,8 @@
           .ba-ref{font-size:11px;color:var(--ink-3);margin-top:8px}
           .ba-cgm{position:absolute;left:0;right:0;height:0;border-top:2px solid var(--coral);z-index:2;pointer-events:none}
           .ba-cgm span{position:absolute;left:6px;top:4px;font-size:10px;font-weight:800;padding:3px 8px;border-radius:99px;background:var(--coral);color:#fff;white-space:nowrap;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+          .ba-cgm.b{border-top-color:#6E6668}
+          .ba-cgm.b span{background:#6E6668}
           .ba-phones{align-items:start}
           @media (min-width:1001px){.ba-side{position:sticky;top:90px}}
           @media (max-width:1000px){
@@ -939,7 +941,7 @@
           <div class="ba-phones">
             <div class="ba-ph b">
               <span class="ba-lbl b">BEFORE · 기존</span>
-              <div class="ba-frame"><div class="ba-scr" data-ba="sb"><div class="ba-pg"><img src="images/rp_bf01.jpg" width="780" height="4127" alt="기존 상세페이지 1" loading="lazy" decoding="async"><img src="images/rp_bf02.jpg" width="780" height="5571" alt="기존 상세페이지 2" loading="lazy" decoding="async" data-review="2080"><img src="images/rp_bf03.jpg" width="780" height="5799" alt="기존 상세페이지 3" loading="lazy" decoding="async"><img src="images/rp_bf04.jpg" width="780" height="4671" alt="기존 상세페이지 4" loading="lazy" decoding="async"><img src="images/rp_bf05.jpg" width="780" height="5714" alt="기존 상세페이지 5" loading="lazy" decoding="async"><img src="images/rp_bf06.jpg" width="780" height="5911" alt="기존 상세페이지 6" loading="lazy" decoding="async"><img src="images/rp_bf07.jpg" width="780" height="7393" alt="기존 상세페이지 7" loading="lazy" decoding="async"></div></div></div>
+              <div class="ba-frame"><div class="ba-scr" data-ba="sb"><div class="ba-pg"><img src="images/rp_bf01.jpg" width="780" height="4127" alt="기존 상세페이지 1" loading="lazy" decoding="async" data-step="0" data-y="0"><img src="images/rp_bf02.jpg" width="780" height="5571" alt="기존 상세페이지 2" loading="lazy" decoding="async" data-review="2080" data-step="1" data-y="1075"><img src="images/rp_bf03.jpg" width="780" height="5799" alt="기존 상세페이지 3" loading="lazy" decoding="async"><img src="images/rp_bf04.jpg" width="780" height="4671" alt="기존 상세페이지 4" loading="lazy" decoding="async" data-step="2" data-y="0"><img src="images/rp_bf05.jpg" width="780" height="5714" alt="기존 상세페이지 5" loading="lazy" decoding="async"><img src="images/rp_bf06.jpg" width="780" height="5911" alt="기존 상세페이지 6" loading="lazy" decoding="async"><img src="images/rp_bf07.jpg" width="780" height="7393" alt="기존 상세페이지 7" loading="lazy" decoding="async"></div></div></div>
               <p>브랜드가 직접 묻고 답하는 <b>판매자의 목소리</b>로 시작</p>
             </div>
             <div class="ba-ph a">
@@ -958,7 +960,7 @@
                 <p class="ba-ref" data-c="ref"></p>
               </div>
               <label class="ba-sync"><input type="checkbox" data-ba="sync" checked> 두 화면 함께 스크롤</label>
-              <p class="ba-hint">핸드폰 화면을 스크롤하면 바뀐 부분이 나올 때마다 설명이 바뀌어요.</p>
+              <p class="ba-hint">핸드폰 화면을 스크롤하거나 위 버튼을 누르면 두 화면이 같은 부분으로 이동해요. 회색 표시는 기존의 문제, 주황 표시는 바뀐 부분이에요.</p>
             </div>
           </div>
           <p class="ba-src">근거 자료: SBS Biz 2025.11.26 기사 · 「매출을 높여주는 상세페이지 기획법」(뮤즈스튜디오, K-뷰티 부트캠프, 페이지 번호는 교안 기준)</p>
@@ -971,7 +973,6 @@
           function marks(scr){
             var pg=scr.firstElementChild,vh=scr.clientHeight;if(!vh)return null;
             pg.querySelectorAll('.ba-mark').forEach(function(m){m.remove()});
-            var s3=document.createElement('div');s3.className='ba-mark s3';s3.style.top=(vh*3)+'px';s3.innerHTML='<span>3스크롤</span>';pg.appendChild(s3);
             var im=pg.querySelector('img[data-review]');if(!im)return null;
             var y=im.offsetTop+(+im.dataset.review)*im.clientWidth/(+im.getAttribute('width'));
             var rv=document.createElement('div');rv.className='ba-mark rv';rv.style.top=y+'px';rv.innerHTML='<span>첫 후기</span>';pg.appendChild(rv);
@@ -981,48 +982,66 @@
             var b=marks(sb),a=marks(sa);
             if(b!=null){q('kb').textContent='약 '+Math.ceil(b)+'스크롤';}
             if(a!=null){q('ka').textContent=a<1?'첫 화면':Math.ceil(a)+'스크롤';}
-            stepMarks();step(true);
+            stepMarks();
           }
           var ST=[
-            {t:'첫 화면 3초',s:'제품 설명',e:'고객 평점',
+            {t:'첫 화면 3초',bt:'판매자 설명으로 시작',s:'제품 설명',e:'고객 평점',
              w:['"민감해진 피부 케어 솔루션"과 인증 배지로 열던 첫 화면을 <b>평점 4.94 / 5 · 리뷰 84건</b>으로 바꿨어요.','정지 이미지 대신 평점이 올라가는 <b>카운트업 GIF</b>를 넣었어요.','후기가 <b>첫 화면 바로 아래</b>에서 시작돼요. 기존에는 Q&amp;A를 지나 약 4번째 화면에서 나왔어요.'],
              y:'암 환자·보호자의 67.8%는 다른 환자의 경험을 먼저 찾아봐요. 판매자의 설명보다 <b>다른 고객이 매긴 숫자</b>가 첫 3초 안에 신뢰를 줘서, 바로 나가는 사람을 줄일 수 있어요.',
              r:'근거 · SBS Biz 2025.11.26 · 평점후기형 도입부 p.146 · 3초 법칙 p.185'},
-            {t:'타겟 정의',s:'누구나 사용 가능',e:'이런 분에게 추천',
+            {t:'타겟 정의',bt:'타겟 불분명',s:'누구나 사용 가능',e:'이런 분에게 추천',
              w:['"암경험자만 사용해야 하나요? NO"처럼 흐려졌던 타겟을 <b>체크리스트</b>로 바꿨어요.','<b>당사자</b>(치료로 건조·예민해진 피부, 냄새에 예민)와 <b>구매자</b>(가족·지인 선물)로 나눴어요.','히어로 카피도 "암 경험자를 위해 처음부터 다시 설계한"으로 타겟을 직접 불러요.'],
              y:'"누구나"는 결국 아무에게도 닿지 않아요. 직접 쓰는 사람과 <b>선물하는 가족</b> 모두가 "내 얘기"라고 느껴야 구매로 이어지기 때문이에요.',
              r:'근거 · 타겟 설정 p.74–79 · p.90'},
-            {t:'성분 설명',s:'NO·YES List 표',e:'한 문장 + GIF',
+            {t:'성분 설명',bt:'읽기 힘든 성분 표',s:'NO·YES List 표',e:'한 문장 + GIF',
              w:['NO List 12개 · YES List 11개 표를 <b>"뺄 것은 빼고, 필요한 것만"</b> 한 문장과 GIF로 줄였어요.','전성분과 특허 근거는 <b>그 뒤에</b> 두어 필요한 사람만 자세히 읽게 했어요.'],
              y:'긴 표는 읽히지 않고 넘겨져요. 예민한 피부의 고객이 가장 궁금한 "자극 성분이 없는지"를 <b>한눈에 기억</b>하게 하고, 확인하고 싶은 사람에게만 근거를 보여주려고요.',
              r:'근거 · 텍스트 피로도 p.85 · GIF 활용 p.33–34'}
           ];
           var card=ba.querySelector('.ba-card'),c=function(k){return card.querySelector('[data-c="'+k+'"]')},cur=-1,btns=ba.querySelectorAll('[data-step-go]');
-          function anchors(){return [].slice.call(sa.querySelectorAll('img[data-step]'))}
+          function pts(scr){
+            var max=scr.scrollHeight-scr.clientHeight;
+            return [].slice.call(scr.querySelectorAll('img[data-step]')).map(function(im){
+              return Math.min(max,im.offsetTop+(+im.dataset.y||0)*im.clientWidth/(+im.getAttribute('width')));
+            }).concat([max]);
+          }
           function stepMarks(){
-            sa.firstElementChild.querySelectorAll('.ba-cgm').forEach(function(m){m.remove()});
-            anchors().forEach(function(im,i){var m=document.createElement('div');m.className='ba-cgm';m.style.top=im.offsetTop+'px';m.innerHTML='<span>CHANGE 0'+(i+1)+' · '+ST[i].t+'</span>';sa.firstElementChild.appendChild(m)});
+            [[sa,'ba-cgm',function(i){return 'CHANGE 0'+(i+1)+' · '+ST[i].t}],[sb,'ba-cgm b',function(i){return '0'+(i+1)+' · '+ST[i].bt}]].forEach(function(x){
+              var scr=x[0],pg=scr.firstElementChild,p=pts(scr);
+              pg.querySelectorAll('.ba-cgm').forEach(function(m){m.remove()});
+              p.slice(0,-1).forEach(function(y,i){var m=document.createElement('div');m.className=x[1];m.style.top=y+'px';m.innerHTML='<span>'+x[2](i)+'</span>';pg.appendChild(m)});
+            });
           }
           function show(i){
             if(i===cur)return;cur=i;var d=ST[i];
             c('n').textContent='0'+(i+1);c('t').textContent=d.t;c('sh').innerHTML='<s>'+d.s+'</s>→<em>'+d.e+'</em>';
             c('what').innerHTML=d.w.map(function(x){return '<li>'+x+'</li>'}).join('');c('why').innerHTML=d.y;c('ref').textContent=d.r;
             btns.forEach(function(b,k){b.classList.toggle('on',k===i)});
-            card.classList.remove('pop');void card.offsetWidth;card.classList.add('pop');
           }
-          function step(force){
-            var line=sa.scrollTop+sa.clientHeight*.55,i=0;
-            anchors().forEach(function(im,k){if(im.offsetTop<=line)i=k});
-            if(force)cur=-1;show(i);
+          var jumping=false,jt=null;
+          function step(scr){
+            if(jumping)return;
+            var p=pts(scr),line=scr.scrollTop+scr.clientHeight*.45,i=0;
+            p.slice(0,-1).forEach(function(y,k){if(y<=line)i=k});
+            show(i);
           }
-          sa.addEventListener('scroll',step,{passive:true});
+          sa.addEventListener('scroll',function(){step(sa)},{passive:true});
+          sb.addEventListener('scroll',function(){if(!sync.checked)step(sb)},{passive:true});
+          // map a scroll position section by section, so the same change sits in view on both phones
+          function mapTo(f,t){
+            var pf=[0].concat(pts(f)),pt=[0].concat(pts(t)),y=f.scrollTop;
+            for(var k=1;k<pf.length;k++){if(y<=pf[k]||k===pf.length-1){var a=pf[k-1],b=pf[k],r=b>a?(y-a)/(b-a):0;return pt[k-1]+Math.max(0,Math.min(1,r))*(pt[k]-pt[k-1])}}
+            return 0;
+          }
           btns.forEach(function(b){b.addEventListener('click',function(){
-            var k=+b.dataset.stepGo,im=anchors()[k];if(!im)return;
-            sa.scrollTo({top:Math.max(0,im.offsetTop-(k?12:0)),behavior:'smooth'});show(k);
+            var k=+b.dataset.stepGo,ya=pts(sa)[k],yb=pts(sb)[k];if(ya==null)return;
+            jumping=true;clearTimeout(jt);show(k);
+            sa.scrollTo({top:ya,behavior:'smooth'});sb.scrollTo({top:yb,behavior:'smooth'});
+            jt=setTimeout(function(){jumping=false},900);
           })});
           show(0);
           if(window.ResizeObserver){new ResizeObserver(update).observe(sb);}else{addEventListener('load',update);addEventListener('resize',update);}
-          function link(f,t){f.addEventListener('scroll',function(){if(!sync.checked||lock)return;lock=true;t.scrollTop=f.scrollTop/f.clientHeight*t.clientHeight;requestAnimationFrame(function(){lock=false})},{passive:true})}
+          function link(f,t){f.addEventListener('scroll',function(){if(!sync.checked||lock||jumping)return;lock=true;t.scrollTop=mapTo(f,t);requestAnimationFrame(function(){lock=false})},{passive:true})}
           link(sb,sa);link(sa,sb);
         })();
         </script>
@@ -1540,8 +1559,8 @@
           <div class="img" title="욕실 창가 제품컷"><img src="images/rp_ai22.jpg" alt="욕실 창가 제품컷" loading="lazy"></div>
         </div>
         <div class="m-vids" style="margin-top:14px">
-          <div class="reel"><div class="img vid nat" style="aspect-ratio:834/1112"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_cap.mp4" poster="videos/rp_ai_cap.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="뚜껑 열리는 제품 영상"></video></div><h4>뚜껑 열리는 제품 영상</h4><p>AI 이미지로 만든 제품 모션</p></div>
-          <div class="reel"><div class="img vid nat" style="aspect-ratio:1440/1792"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_ing.mp4" poster="videos/rp_ai_ing.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="성분 모션 영상"></video></div><h4>성분 모션 영상</h4><p>성분과 제품을 잇는 AI 영상</p></div>
+          <div class="reel"><div class="img vid v34"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_cap.mp4" poster="videos/rp_ai_cap.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="뚜껑 열리는 제품 영상"></video></div><h4>뚜껑 열리는 제품 영상</h4><p>AI 이미지로 만든 제품 모션</p></div>
+          <div class="reel"><div class="img vid v34"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_ing.mp4" poster="videos/rp_ai_ing.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="성분 모션 영상"></video></div><h4>성분 모션 영상</h4><p>성분과 제품을 잇는 AI 영상</p></div>
         </div>
       </div>
       <div class="m-sec">
@@ -1553,7 +1572,7 @@
           <div><div class="img fit"><img src="images/rp_kakao1.jpg" alt="카카오톡 채널 메시지 기획" loading="lazy"></div><p class="cap">카카오톡 채널 메시지 기획</p></div>
         </div>
         <div class="m-vids" style="margin-top:14px">
-          <div class="reel"><div class="img vid nat" style="aspect-ratio:1080/1350"><span class="badge">PACKAGE</span><video src="videos/rp_box_unfold.mp4" poster="videos/rp_box_unfold.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="단상자 펼침 영상"></video></div><h4>단상자 펼침 영상</h4><p>전개도와 메시지를 보여주는 패키지 모션</p></div>
+          <div class="reel"><div class="img vid v34"><span class="badge">PACKAGE</span><video src="videos/rp_box_unfold.mp4" poster="videos/rp_box_unfold.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="단상자 펼침 영상"></video></div><h4>단상자 펼침 영상</h4><p>전개도와 메시지를 보여주는 패키지 모션</p></div>
         </div>
       </div>
     </div>
