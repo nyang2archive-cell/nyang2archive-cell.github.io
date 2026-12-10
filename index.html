@@ -822,13 +822,196 @@
           <div class="reel"><div class="img vid"><span class="badge">AI VIDEO</span><video src="videos/rp_ai_ing.mp4" poster="videos/rp_ai_ing.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="성분 모션 영상"></video></div><h4>성분 모션 영상</h4><p>제형과 성분을 한 번에 보여주는 AI 영상</p></div>
           <div class="reel"><div class="img vid dpr" data-dpv role="button" tabindex="0" aria-label="라파앤코 상세페이지 미리보기. 스크롤해서 보고, 클릭하면 설명과 전체 페이지가 열려요"><span class="badge">DETAIL PAGE</span><span class="badge r">SCROLL ↕</span><div class="dpr-scroll"><img src="images/rp_detail_strip.jpg" alt="라파앤코 상세페이지 전체 미리보기" loading="lazy"></div></div><h4>상세페이지 리뉴얼</h4><p>스크롤해서 보고, 클릭하면 설명이 열려요</p></div>
         </div>
-        <div class="row-title sec"><b>02</b><span>주요 작업물</span><small>광고 소재 · 단상자 · 채널 리뉴얼</small></div>
+        <div class="row-title sec"><b>02</b><span>주요 작업물</span><small>광고 소재 · 단상자 · 채널 · 상세페이지 리뉴얼</small></div>
         <div class="p2-media" data-gallery>
           <div><div class="img"><img src="images/rp_ad_magnifier.jpg" alt="메타 광고 소재" loading="lazy"></div><p class="cap">메타 광고 소재 · 성분 소구</p></div>
           <div><div class="img fit"><img src="images/rp_box_board.jpg" alt="타깃을 고려한 단상자 디자인" loading="lazy"></div><p class="cap">타깃을 고려한 단상자 디자인</p></div>
           <div><div class="img top"><img src="images/rp_before.jpg" alt="기존 인스타그램" loading="lazy"></div><p class="cap">Before · 기존 인스타그램</p></div>
           <div><div class="img top"><img src="images/rp_after.jpg" alt="운영 후 인스타그램" loading="lazy"></div><p class="cap">After · 운영 후 인스타그램</p></div>
         </div>
+        <style>
+          .ba{--coral:#E0795C;--coral-50:#FDF1EC;--gray:#8C8587;margin-top:26px;background:var(--pink-50);border-radius:14px;padding:34px 34px 30px}
+          .ba-head{display:grid;grid-template-columns:minmax(240px,.8fr) 1.6fr;gap:34px;margin-bottom:26px}
+          .ba-kicker{font-size:12px;font-weight:800;letter-spacing:.14em;color:var(--rose-deep)}
+          .ba-head h3{font-family:var(--display);font-weight:400;text-transform:uppercase;line-height:.95;font-size:clamp(34px,3.8vw,50px);margin-top:8px}
+          .ba-head h3 i{font-style:normal;color:var(--rose)}
+          .ba-head .ba-sub{margin-top:10px;font-size:14px;color:var(--ink-2);font-weight:500}
+          .ba-lead{font-size:16.5px;color:var(--ink-2);line-height:1.6}
+          .ba-lead b{color:var(--rose-deep)}
+          .ba-cite{font-size:11.5px;color:var(--ink-3);margin-top:6px}
+          .ba-kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+          .ba-kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 12px 11px}
+          .ba-kpi small{display:block;font-size:11.5px;color:var(--ink-3);font-weight:600}
+          .ba-kpi .v{display:flex;align-items:baseline;gap:6px;flex-wrap:wrap;margin-top:3px;font-size:13px;font-weight:700}
+          .ba-kpi .v s{color:var(--gray);text-decoration:none;font-weight:600}
+          .ba-kpi .v em{font-style:normal;color:var(--ink-3)}
+          .ba-kpi .v b{color:var(--rose-deep)}
+          .ba-t{display:flex;align-items:baseline;gap:10px;margin:30px 0 12px}
+          .ba-t span{font-size:14px;font-weight:800}
+          .ba-t span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--coral);margin-right:8px;vertical-align:2px}
+          .ba-t small{color:var(--ink-3);font-size:13.5px}
+          .ba-lbl{display:inline-flex;align-items:center;font-size:11px;font-weight:800;letter-spacing:.08em;padding:4px 10px;border-radius:99px}
+          .ba-lbl.b{background:#EFECEC;color:var(--gray)}
+          .ba-lbl.a{background:var(--coral);color:#fff}
+          .ba-phones{display:grid;grid-template-columns:1fr 1fr 1.05fr;gap:26px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:26px 26px 22px}
+          .ba-ph{text-align:center}
+          .ba-ph .ba-lbl{margin-bottom:12px}
+          .ba-frame{position:relative;width:min(262px,100%);margin:0 auto;padding:8px;border-radius:36px;background:#161314;box-shadow:0 24px 48px -22px rgba(120,60,80,.42)}
+          .ba-frame::before{content:"";position:absolute;top:14px;left:50%;transform:translateX(-50%);width:64px;height:18px;border-radius:12px;background:#161314;z-index:3}
+          .ba-scr{position:relative;aspect-ratio:246/520;border-radius:28px;overflow-y:auto;overscroll-behavior:contain;background:#fff;scrollbar-width:none}
+          .ba-scr::-webkit-scrollbar{display:none}
+          .ba-pg{position:relative}
+          .ba-scr img,.ba-fr img{display:block;width:100%;height:auto}
+          .ba-ph.b .ba-scr{filter:saturate(.75)}
+          .ba-mark{position:absolute;left:0;right:0;height:0;border-top:2px dashed;z-index:2;pointer-events:none}
+          .ba-mark span{position:absolute;right:6px;top:-11px;font-size:10px;font-weight:800;padding:2px 7px;border-radius:99px;color:#fff;white-space:nowrap}
+          .ba-mark.s3{border-color:rgba(22,19,20,.55)}.ba-mark.s3 span{background:var(--ink)}
+          .ba-mark.rv{border-color:var(--coral)}.ba-mark.rv span{background:var(--coral);left:6px;right:auto}
+          .ba-ph p{font-size:12.5px;color:var(--ink-2);margin-top:12px}
+          .ba-ph p b{color:var(--rose-deep)}
+          .ba-side h4{font-size:16px;font-weight:800;letter-spacing:-.01em}
+          .ba-side h4 em{font-style:normal;color:var(--coral)}
+          .ba-side ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px}
+          .ba-side li{background:var(--pink-50);border:1px solid var(--line);border-radius:10px;padding:11px 13px;font-size:13px;color:var(--ink-2);line-height:1.55}
+          .ba-side li b{display:block;font-size:13.5px;color:var(--ink);margin-bottom:2px}
+          .ba-sync{display:flex;align-items:center;gap:8px;margin-top:14px;font-size:12.5px;font-weight:700;color:var(--ink-2);cursor:pointer}
+          .ba-hint{font-size:11.5px;color:var(--ink-3);margin-top:6px}
+          .ba-cmps{display:grid;gap:14px}
+          .ba-cmp{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px 20px}
+          .ba-cmp-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+          .ba-cmp-h b{font-family:var(--display);font-weight:400;font-size:22px;color:var(--rose)}
+          .ba-cmp-h h4{font-size:16.5px;font-weight:800;letter-spacing:-.01em}
+          .ba-shift{margin-left:auto;font-size:12px;font-weight:700;color:var(--ink-3);display:flex;gap:6px;align-items:center}
+          .ba-shift s{text-decoration:none;color:var(--gray);background:#F3F1F1;padding:3px 9px;border-radius:99px}
+          .ba-shift em{font-style:normal;color:#fff;background:var(--coral);padding:3px 9px;border-radius:99px}
+          .ba-g{display:grid;grid-template-columns:.82fr 26px 1fr 1.05fr;gap:12px;align-items:start}
+          .ba-s .ba-lbl{margin-bottom:8px}
+          .ba-fr{height:360px;overflow-y:auto;overscroll-behavior:contain;border:1px solid var(--line);border-radius:10px;background:#fff;scrollbar-width:thin;scrollbar-color:var(--pink-300) transparent}
+          .ba-s.b .ba-fr{height:300px;filter:saturate(.7);opacity:.92}
+          .ba-cap{font-size:12px;color:var(--ink-3);margin-top:7px;line-height:1.45}
+          .ba-s.a .ba-cap{color:var(--ink-2);font-weight:600}
+          .ba-arrow{align-self:center;justify-self:center;width:26px;height:26px;border-radius:50%;background:var(--coral-50);color:var(--coral);display:grid;place-items:center;font-weight:900;font-size:13px;margin-top:20px}
+          .ba-note{background:var(--pink-50);border:1px solid var(--line);border-radius:10px;padding:14px 15px;align-self:stretch}
+          .ba-note h5{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--rose-deep)}
+          .ba-note ul{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:7px}
+          .ba-note li{position:relative;padding-left:14px;font-size:13.5px;color:var(--ink-2);line-height:1.55}
+          .ba-note li::before{content:"";position:absolute;left:0;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--coral)}
+          .ba-note li b{color:var(--ink)}
+          .ba-why{margin-top:12px;padding-top:10px;border-top:1px dashed var(--pink-300);font-size:12px;color:var(--ink-3)}
+          .ba-why b{color:var(--ink-2)}
+          .ba-src{font-size:11.5px;color:var(--ink-3);margin-top:14px;text-align:right}
+          @media (max-width:1000px){
+            .ba-head{grid-template-columns:1fr;gap:16px}
+            .ba-phones{grid-template-columns:1fr 1fr}.ba-side{grid-column:1/-1}
+            .ba-g{grid-template-columns:1fr 1fr}.ba-arrow{display:none}.ba-note{grid-column:1/-1}
+            .ba-s.b .ba-fr,.ba-fr{height:300px}
+          }
+          @media (max-width:640px){
+            .ba{padding:22px 12px 22px;margin-left:-4px;margin-right:-4px}
+            .ba-kpis{grid-template-columns:1fr}
+            .ba-phones{gap:12px;padding:16px 10px}
+            .ba-frame{padding:5px;border-radius:26px}.ba-frame::before{top:9px;width:44px;height:12px}
+            .ba-scr{border-radius:21px}
+            .ba-shift{margin-left:0}
+            .ba-src{text-align:left}
+          }
+        </style>
+        <div class="ba" id="ba">
+          <div class="ba-head">
+            <div>
+              <div class="ba-kicker">DETAIL PAGE RENEWAL</div>
+              <h3>Before <i>→</i> After</h3>
+              <div class="ba-sub">온코 베리어 크림 상세페이지 리뉴얼 · 공동 작업</div>
+            </div>
+            <div>
+              <p class="ba-lead"><b>공감설득형 → 평점후기형</b><br>암 환자·보호자의 <b>67.8%</b>가 다른 환자의 사례와 경험을 확인하려고 정보를 더 찾아봅니다. 그래서 평점과 후기를 첫 3스크롤 안으로 올렸습니다.</p>
+              <p class="ba-cite">출처: SBS Biz, 2025.11.26 · 대한종양내과학회 암 환자·보호자 255명 설문</p>
+              <div class="ba-kpis">
+                <div class="ba-kpi"><small>첫 화면</small><div class="v"><s>브랜드 설명</s><em>→</em><b>평점 4.94 / 5</b></div></div>
+                <div class="ba-kpi"><small>후기 첫 등장</small><div class="v"><s data-ba="kb">약 4스크롤</s><em>→</em><b data-ba="ka">첫 화면</b></div></div>
+                <div class="ba-kpi"><small>마무리</small><div class="v"><s>사용법</s><em>→</em><b>판매처 · FAQ · 주의사항</b></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="ba-t" style="margin-top:0"><span>첫 3스크롤 비교</span><small>핸드폰 안에서 전체 페이지를 스크롤해 볼 수 있어요</small></div>
+          <div class="ba-phones">
+            <div class="ba-ph b">
+              <span class="ba-lbl b">BEFORE · 기존</span>
+              <div class="ba-frame"><div class="ba-scr" data-ba="sb"><div class="ba-pg"><img src="images/rp_bf01.jpg" width="780" height="4127" alt="기존 상세페이지 1" loading="lazy" decoding="async"><img src="images/rp_bf02.jpg" width="780" height="5571" alt="기존 상세페이지 2" loading="lazy" decoding="async" data-review="2080"><img src="images/rp_bf03.jpg" width="780" height="5799" alt="기존 상세페이지 3" loading="lazy" decoding="async"><img src="images/rp_bf04.jpg" width="780" height="4671" alt="기존 상세페이지 4" loading="lazy" decoding="async"><img src="images/rp_bf05.jpg" width="780" height="5714" alt="기존 상세페이지 5" loading="lazy" decoding="async"><img src="images/rp_bf06.jpg" width="780" height="5911" alt="기존 상세페이지 6" loading="lazy" decoding="async"><img src="images/rp_bf07.jpg" width="780" height="7393" alt="기존 상세페이지 7" loading="lazy" decoding="async"></div></div></div>
+              <p>브랜드가 직접 묻고 답하는 <b>판매자의 목소리</b>로 시작</p>
+            </div>
+            <div class="ba-ph a">
+              <span class="ba-lbl a">AFTER · 리뉴얼</span>
+              <div class="ba-frame"><div class="ba-scr" data-ba="sa"><div class="ba-pg"><img src="images/rp_dp01.gif" width="860" height="989" alt="리뉴얼 상세페이지 1 평점" loading="lazy" decoding="async"><img src="images/rp_dp02.jpg" width="860" height="2610" alt="리뉴얼 상세페이지 2 실제 후기" loading="lazy" decoding="async" data-review="0"><img src="images/rp_dp03.jpg" width="860" height="619" alt="리뉴얼 상세페이지 3 추천 대상" loading="lazy" decoding="async"><img src="images/rp_dp04.jpg" width="860" height="1249" alt="리뉴얼 상세페이지 4 히어로" loading="lazy" decoding="async"><img src="images/rp_dp05.gif" width="860" height="1250" alt="리뉴얼 상세페이지 5 피부 고민" loading="lazy" decoding="async"><img src="images/rp_dp06.jpg" width="860" height="933" alt="리뉴얼 상세페이지 6 브랜드 메시지" loading="lazy" decoding="async"><img src="images/rp_dp07.jpg" width="860" height="950" alt="리뉴얼 상세페이지 7 5가지 맞춤" loading="lazy" decoding="async"><img src="images/rp_dp08.gif" width="860" height="1100" alt="리뉴얼 상세페이지 8 필요한 것만" loading="lazy" decoding="async"><img src="images/rp_dp09.jpg" width="860" height="1182" alt="리뉴얼 상세페이지 9 전성분" loading="lazy" decoding="async"><img src="images/rp_dp10.jpg" width="860" height="2200" alt="리뉴얼 상세페이지 10 제형" loading="lazy" decoding="async"><img src="images/rp_dp11.jpg" width="860" height="1255" alt="리뉴얼 상세페이지 11 사용법 만족도" loading="lazy" decoding="async"><img src="images/rp_dp12.jpg" width="860" height="953" alt="리뉴얼 상세페이지 12 핸드 컷" loading="lazy" decoding="async"><img src="images/rp_dp13.jpg" width="860" height="1500" alt="리뉴얼 상세페이지 13 용기" loading="lazy" decoding="async"><img src="images/rp_dp14.jpg" width="860" height="2200" alt="리뉴얼 상세페이지 14 안심" loading="lazy" decoding="async"><img src="images/rp_dp15.jpg" width="860" height="2925" alt="리뉴얼 상세페이지 15 마음" loading="lazy" decoding="async"><img src="images/rp_dp16.jpg" width="860" height="1050" alt="리뉴얼 상세페이지 16 판매처" loading="lazy" decoding="async"><img src="images/rp_dp17.jpg" width="860" height="1465" alt="리뉴얼 상세페이지 17 제품 정보 FAQ" loading="lazy" decoding="async"><img src="images/rp_dp18.jpg" width="860" height="274" alt="리뉴얼 상세페이지 18 주의사항" loading="lazy" decoding="async"><img src="images/rp_dp19.jpg" width="860" height="680" alt="리뉴얼 상세페이지 19 아웃트로" loading="lazy" decoding="async"></div></div></div>
+              <p>고객의 평점과 후기로 여는 <b>고객의 목소리</b></p>
+            </div>
+            <div class="ba-side">
+              <h4>3초·3스크롤 안에 <em>사회적 증거</em>를</h4>
+              <ul>
+                <li><b>첫 화면</b>BEFORE는 "민감해진 피부 케어 솔루션"과 인증 배지, AFTER는 평점 4.94점과 리뷰 84건이 먼저 보여요.</li>
+                <li><b>후기 위치</b>BEFORE는 Q&amp;A를 지나 <span data-ba="tb">약 4번째 화면</span>에서, AFTER는 <span data-ba="ta">첫 화면 하단</span>에서 후기가 시작돼요.</li>
+                <li><b>시선이 머무는 GIF</b>평점·피부 고민·성분 섹션의 정지 사진을 GIF로 바꿔, 스크롤하다 멈춰 보게 했어요.</li>
+              </ul>
+              <label class="ba-sync"><input type="checkbox" data-ba="sync" checked> 두 화면 함께 스크롤</label>
+              <p class="ba-hint">점선은 3스크롤 지점, 주황 점선은 첫 후기가 나오는 지점이에요.</p>
+            </div>
+          </div>
+          <div class="ba-t"><span>바뀐 점 3가지</span><small>왼쪽 기존, 오른쪽 리뉴얼 · 칸 안에서 스크롤돼요</small></div>
+          <div class="ba-cmps">
+            <div class="ba-cmp">
+              <div class="ba-cmp-h"><b>01</b><h4>첫 화면 3초</h4><span class="ba-shift"><s>제품 설명</s>→<em>고객 평점</em></span></div>
+              <div class="ba-g">
+                <div class="ba-s b"><span class="ba-lbl b">BEFORE</span><div class="ba-fr"><img src="images/rp_bf_hero.jpg" width="780" height="1350" alt="기존 상세페이지 첫 화면" loading="lazy" decoding="async"></div><p class="ba-cap">"민감해진 피부 케어 솔루션" + 인증 배지</p></div>
+                <span class="ba-arrow">→</span>
+                <div class="ba-s a"><span class="ba-lbl a">AFTER</span><div class="ba-fr"><img src="images/rp_dp01.gif" width="860" height="989" alt="리뉴얼 상세페이지 평점 GIF" loading="lazy" decoding="async"></div><p class="ba-cap">평점 4.94 / 5 · 84건 중 79건 5점 · 항목별 98%</p></div>
+                <div class="ba-note"><h5>바꾼 점</h5><ul><li>판매자 설명 대신 <b>고객이 매긴 숫자</b>로 첫 화면을 열었어요.</li><li>정지 이미지를 평점이 올라가는 <b>카운트업 GIF</b>로 바꿔 첫 3초에 시선이 머물게 했어요.</li></ul><p class="ba-why"><b>근거</b> 평점후기형 도입부 p.146 · 3초 법칙 p.185</p></div>
+              </div>
+            </div>
+            <div class="ba-cmp">
+              <div class="ba-cmp-h"><b>02</b><h4>타겟 정의</h4><span class="ba-shift"><s>누구나 사용 가능</s>→<em>이런 분에게 추천</em></span></div>
+              <div class="ba-g">
+                <div class="ba-s b"><span class="ba-lbl b">BEFORE</span><div class="ba-fr"><img src="images/rp_bf_target.jpg" width="780" height="1005" alt="기존 상세페이지 누구나 사용 가능" loading="lazy" decoding="async"></div><p class="ba-cap">"암경험자만 사용해야 하나요? NO" · 타겟이 흐려짐</p></div>
+                <span class="ba-arrow">→</span>
+                <div class="ba-s a"><span class="ba-lbl a">AFTER</span><div class="ba-fr"><img src="images/rp_dp03.jpg" width="860" height="619" alt="리뉴얼 상세페이지 추천 대상" loading="lazy" decoding="async"></div><p class="ba-cap">당사자와 선물 구매자 체크리스트</p></div>
+                <div class="ba-note"><h5>바꾼 점</h5><ul><li><b>당사자</b>(치료로 건조·예민해진 피부, 냄새에 예민)와 <b>구매자</b>(가족·지인 선물)로 페르소나를 나눴어요.</li><li>히어로 카피도 "암 경험자를 위해 처음부터 다시 설계한"으로 타겟을 직접 불러요.</li></ul><p class="ba-why"><b>근거</b> 타겟 설정 p.74–79 · p.90</p></div>
+              </div>
+            </div>
+            <div class="ba-cmp">
+              <div class="ba-cmp-h"><b>03</b><h4>성분 설명</h4><span class="ba-shift"><s>NO·YES List 표</s>→<em>한 문장 + GIF</em></span></div>
+              <div class="ba-g">
+                <div class="ba-s b"><span class="ba-lbl b">BEFORE</span><div class="ba-fr"><img src="images/rp_bf_ingr.jpg" width="780" height="3120" alt="기존 상세페이지 NO YES 리스트" loading="lazy" decoding="async"></div><p class="ba-cap">NO List 12개 · YES List 11개 표</p></div>
+                <span class="ba-arrow">→</span>
+                <div class="ba-s a"><span class="ba-lbl a">AFTER</span><div class="ba-fr"><img src="images/rp_dp08.gif" width="860" height="1100" alt="리뉴얼 상세페이지 필요한 것만 GIF" loading="lazy" decoding="async"><img src="images/rp_dp09.jpg" width="860" height="1182" alt="리뉴얼 상세페이지 전성분" loading="lazy" decoding="async"></div><p class="ba-cap">"뺄 것은 빼고, 필요한 것만 담았습니다" GIF → 전성분·특허</p></div>
+                <div class="ba-note"><h5>바꾼 점</h5><ul><li>읽어야 하던 표 두 개를 <b>한 문장과 GIF</b>로 압축해 시선이 머물게 했어요.</li><li>전성분과 특허 근거는 <b>그 뒤에</b> 두어 필요한 사람만 읽게 했어요.</li></ul><p class="ba-why"><b>근거</b> 텍스트 피로도 p.85 · GIF 활용 p.33–34</p></div>
+              </div>
+            </div>
+          </div>
+          <p class="ba-src">근거 자료: SBS Biz 2025.11.26 기사 · 「매출을 높여주는 상세페이지 기획법」(뮤즈스튜디오, K-뷰티 부트캠프, 페이지 번호는 교안 기준)</p>
+        </div>
+        <script>
+        (function(){
+          var ba=document.getElementById('ba');if(!ba)return;
+          var q=function(k){return ba.querySelector('[data-ba="'+k+'"]')};
+          var sb=q('sb'),sa=q('sa'),sync=q('sync'),lock=false;
+          function marks(scr){
+            var pg=scr.firstElementChild,vh=scr.clientHeight;if(!vh)return null;
+            pg.querySelectorAll('.ba-mark').forEach(function(m){m.remove()});
+            var s3=document.createElement('div');s3.className='ba-mark s3';s3.style.top=(vh*3)+'px';s3.innerHTML='<span>3스크롤</span>';pg.appendChild(s3);
+            var im=pg.querySelector('img[data-review]');if(!im)return null;
+            var y=im.offsetTop+(+im.dataset.review)*im.clientWidth/(+im.getAttribute('width'));
+            var rv=document.createElement('div');rv.className='ba-mark rv';rv.style.top=y+'px';rv.innerHTML='<span>첫 후기</span>';pg.appendChild(rv);
+            return y/vh;
+          }
+          function update(){
+            var b=marks(sb),a=marks(sa);
+            if(b!=null){q('kb').textContent='약 '+Math.ceil(b)+'스크롤';q('tb').textContent='약 '+Math.ceil(b)+'번째 화면';}
+            if(a!=null){q('ka').textContent=a<1?'첫 화면':Math.ceil(a)+'스크롤';q('ta').textContent=a<1?'첫 화면 하단':Math.ceil(a)+'번째 화면';}
+          }
+          if(window.ResizeObserver){new ResizeObserver(update).observe(sb);}else{addEventListener('load',update);addEventListener('resize',update);}
+          function link(f,t){f.addEventListener('scroll',function(){if(!sync.checked||lock)return;lock=true;t.scrollTop=f.scrollTop/f.clientHeight*t.clientHeight;requestAnimationFrame(function(){lock=false})},{passive:true})}
+          link(sb,sa);link(sa,sb);
+        })();
+        </script>
         <style>
           .reel .img.vid.dpr{background:#fff;cursor:pointer}
           .dpr-scroll{position:absolute;inset:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--pink-300) transparent}
