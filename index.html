@@ -505,6 +505,8 @@
   @media (max-width:900px){.cafe-pair{grid-template-columns:1fr;gap:0}}
   .g3.ins .img.fit img{background:#fff}
   @media (max-width:1000px){.g6{grid-template-columns:repeat(3,1fr)}}
+  .g6.reels.one{grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;align-items:start}
+  @media (max-width:1000px){.g6.reels.one{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:clamp(128px,22%,170px);gap:10px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;padding-bottom:10px}.g6.reels.one .reel{scroll-snap-align:start}}
   @media (max-width:720px){.g6{gap:10px}.g3.ins{grid-template-columns:1fr}.p-head .p-left .results,.p-head .p-left .stats{margin-top:16px}}
 
   /* first screen: scrolling past the hero opens only after a folder (or a menu link) is clicked */
@@ -890,15 +892,14 @@
             <div class="links"><a class="lnk" href="https://www.instagram.com/chaenyzzi/reels/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>chaenyzzi</a></div>
           </div>
         </div>
-        <div class="g6 reels four">
+        <div class="g6 reels one">
           <div class="reel"><div class="img vid nat" style="aspect-ratio:406/720"><span class="badge">REELS 01</span><video src="videos/reels01.mp4" poster="videos/reels01.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="챌린지 유행의 시작"></video></div><h4>챌린지 유행의 시작</h4><p>인형 키링으로 풀어낸 10초 트렌드형 숏폼</p></div>
           <div class="reel"><div class="img vid nat" style="aspect-ratio:406/720"><span class="badge">REELS 02</span><video src="videos/reels02.mp4" poster="images/rl_poster2.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="10초 립 추천 릴스"></video></div><h4>10초 립 추천 릴스</h4><p>뷰티 제품 추천 숏폼</p></div>
           <div class="reel"><div class="img vid nat" style="aspect-ratio:406/720"><span class="badge">REELS 03</span><video src="videos/reels04.mp4" poster="images/rl_poster4.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="아이폰 음성 촬영 꿀팁 릴스"></video></div><h4>아이폰 음성 촬영 꿀팁</h4><p>저장을 부르는 정보형 숏폼</p></div>
           <div class="reel"><div class="img vid nat" style="aspect-ratio:406/720"><span class="badge">REELS 04</span><video src="videos/reels03.mp4" poster="images/rl_poster3.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="무쌍 메이크업 POV 릴스"></video></div><h4>무쌍 메이크업 POV 릴스</h4><p>트렌드 밈을 활용한 뷰티 숏폼</p></div>
           <div class="reel"><div class="img vid nat" style="aspect-ratio:406/720"><span class="badge">REELS 05</span><video src="videos/reels05.mp4" poster="images/rl_poster5.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="이디야 X 리락쿠마 굿즈 언박싱 릴스"></video></div><h4>이디야 X 리락쿠마 굿즈 언박싱</h4><p>출시 당일 정보 전달형 숏폼</p></div>
           <div class="reel"><div class="img vid nat" style="aspect-ratio:406/720"><span class="badge">REELS 06</span><video src="videos/reels06.mp4" poster="videos/reels06.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="카피바라 체험 정보 릴스"></video></div><h4>3,500원 카피바라 체험</h4><p>가성비 나들이 정보형 숏폼</p></div>
-          <div class="reel"><div class="img vid nat" style="aspect-ratio:406/720"><span class="badge">NEW · REELS 07</span><video src="videos/reels07.mp4" poster="images/rl_poster7.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="무쌍이 도우인 메이크업 한다면 릴스"></video></div><h4>무쌍이 도우인 메이크업 한다면</h4><p>트랜지션으로 보여준 메이크업 숏폼</p></div>
-          <div class="reel"><div class="img vid nat" style="aspect-ratio:406/720"><span class="badge">NEW · REELS 08</span><video src="videos/reels08.mp4" poster="images/rl_poster8.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="피치빔 인생 하이라이터 추천 릴스"></video></div><h4>피치빔 인생 하이라이터 추천</h4><p>파일럿 릴스로 반응을 먼저 본 제품 추천 숏폼</p></div>
+          <div class="reel"><div class="img vid nat" style="aspect-ratio:406/720"><span class="badge">NEW · REELS 07</span><video src="videos/reels08.mp4" poster="images/rl_poster8.jpg" controls controlslist="nodownload noplaybackrate" disablepictureinpicture playsinline preload="none" aria-label="피치빔 인생 하이라이터 추천 릴스"></video></div><h4>피치빔 인생 하이라이터 추천</h4><p>파일럿 릴스로 반응을 먼저 본 제품 추천 숏폼</p></div>
         </div>
         <div class="row-title sec"><b>+</b><span>릴스 인사이트</span><small>트렌드형은 보내기, 정보형은 저장</small></div>
         <div class="g3 ins keep" data-gallery>
